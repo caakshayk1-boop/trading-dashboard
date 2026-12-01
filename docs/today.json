@@ -1,5 +1,5 @@
 {
- "build_id": "20261201T090221",
+ "build_id": "20261201T182356",
  "date": "2026-12-01",
  "date_str": "Tuesday, December 01 2026",
  "picks": [
@@ -531,14 +531,20 @@
   ]
  },
  "data_health": {
-  "worst": "STALE",
-  "current": 11,
+  "worst": "DEGRADED",
+  "current": 10,
   "total": 12,
   "degraded": [
    {
+    "dataset": "Stock screen",
+    "status": "DEGRADED",
+    "age": "2h old",
+    "note": "397 of 992 names priced a session behind"
+   },
+   {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "12 days old",
+    "age": "13 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1087,46 +1093,75 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-01",
-   "age_days": 0.0,
+   "age_days": 0.4,
    "is_fallback": false
   },
   "smart_reads": [
    {
     "source": "Livemint Opinion",
     "cat": "money",
-    "title": "RBI should continue measured policy tightening",
-    "link": "https://www.livemint.com/opinion/rbi-should-continue-measured-policy-tightening-11796030651644.html",
-    "summary": "The key question for the RBI MPC is how durable the current high-growth, high-inflation combination is likely to prove and, accordingly, how deep monetary tightening should be.",
+    "title": "Stronger-than-expected growth momentum points to a front-loaded 50bps rate hike",
+    "link": "https://www.livemint.com/opinion/columns/india-gdp-growth-momentum-rbi-repo-rate-50bps-hike-cpi-inflation-11796109184130.html",
+    "summary": "While current developments warrant a 50-basis-point hike, the stance is forward-looking in nature, and rate hikes beyond the December 2026 policy would remain contingent on inflation-related developments.",
     "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T00:30:26+00:00"
-   },
-   {
-    "source": "ET Opinion",
-    "cat": "money",
-    "title": "ET India Ascends Summit: GTA VI offers a lesson in making FTA gains last, says Standard Chartered exec",
-    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/et-india-ascends-summit-why-gta-vi-is-valuable-for-india-reveals-standard-chartered-exec/articleshow/136307130.cms",
-    "summary": "India is experiencing significant foreign direct investment growth, particularly from companies already operating within the country. Effective implementation of free trade agreements is essential for long-term economic benefits and capital flow. The Indian banking sector must reform to support heightened investment ne",
-    "date": "Nov 30, 2026",
-    "_sort": "2026-11-30T20:24:55+00:00",
+    "_sort": "2026-12-01T10:19:52+00:00",
     "smart": {
      "what_happened": [
-      "Foreign direct investment in India is rising sharply, especially from firms already present in the market.",
-      "Standard Chartered executives say effective free\u2011trade\u2011agreement implementation and banking sector reforms are needed to sustain the capital inflows."
+      "Current economic data indicate stronger\u2011than\u2011expected growth momentum.",
+      "Policymakers view this as justification for a front\u2011loaded 50\u2011basis\u2011point rate increase, with any hikes after December 2026 dependent on inflation\u2011related developments."
      ],
-     "why_it_matters": "Sustained FDI can boost India's long\u2011term economic growth by bringing in capital, technology, and jobs, but without efficient free\u2011trade\u2011agreement execution and a reformed banking system, the country may fail to fully capture these benefits, limiting the durability of the investment surge.",
-     "what_to_watch": "Monitor the Indian government's next steps on free\u2011trade\u2011agreement implementation and any announced reforms to the banking sector over the coming months.",
-     "headline": "India sees strong FDI growth and calls for banking reforms",
-     "read_seconds": 26
+     "why_it_matters": "A 50\u2011basis\u2011point rate hike signals tighter monetary policy earlier than previously expected, which can affect borrowing costs, corporate financing, and investor sentiment across markets. The conditional nature of any further hikes after December 2026 ties future policy moves to inflation trends, adding uncertainty to long\u2011term rate outlooks.",
+     "what_to_watch": "Watch for inflation\u2011related developments that could trigger additional rate hikes after December 2026.",
+     "headline": "Growth momentum suggests front\u2011loaded 50 basis point rate hike",
+     "read_seconds": 20
     }
    },
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "Upcoming AIF for HNIs: InvestoXpert, SKI Capital to raise up to  \u20b9500 cr to invest in housing projects - Latest details",
-    "link": "https://www.livemint.com/money/personal-finance/upcoming-aif-for-hnis-investoxpert-ski-capital-to-raise-up-to-rs-500-cr-to-invest-in-housing-projects-latest-details-11796062499077.html",
-    "summary": "The proposed fund, IXP Real Estate Fund 1, will primarily invest in residential developments across North India, including the National Capital Region (NCR) and select Tier 1 and Tier 2 cities",
+    "title": "RBI House Price Index rises to 120.50 in Q2 FY27: What it reveals and how should homebuyers look at city-wise trends",
+    "link": "https://www.livemint.com/money/personal-finance/rbi-house-price-index-rises-to-120-50-in-q2-fy27-what-it-reveals-and-how-should-homebuyers-look-at-city-wise-trends-11796115197099.html",
+    "summary": "The RBI's Q2 FY27 House Price Index shows a 5.5% annual rise in housing prices, led by Jaipur, Lucknow and Kanpur. Real estate experts explain what city-wise trends indicate and how homebuyers can use the data to make informed purchase decisions.",
+    "date": "Dec 01, 2026",
+    "_sort": "2026-12-01T10:11:40+00:00"
+   },
+   {
+    "source": "Economic Times",
+    "cat": "money",
+    "title": "I am 77. Should I exit SCSS and PMVVY and invest Rs 30 lakh for my 46-year old son with no income?",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/i-am-77-should-i-exit-scss-and-pmvvy-and-invest-rs-30-lakh-for-my-46-year-old-son-with-no-income/articleshow/136318128.cms",
+    "summary": "ET Wealth Reader's Query: I am 77 and have invested Rs 30 lakh in the Senior Citizens\u2019 Savings Scheme and Pradhan Mantri Vaya Vandana Yojana. After my demise, these schemes will end. My son, 46, my sole inheritor, is unmarried and has no income. Should I exit these schemes now and invest in suitable long-term instrumen",
+    "date": "Dec 01, 2026",
+    "_sort": "2026-12-01T07:20:49+00:00",
+    "smart": {
+     "what_happened": [
+      "A 77-year-old investor has Rs 30\u202flakh in the Senior Citizens\u2019 Savings Scheme and Pradhan Mantri Vaya Vandana Yojana.",
+      "He wants to know whether to exit these schemes now and invest the amount for his 46\u2011year\u2011old son who has no income."
+     ],
+     "why_it_matters": "The query highlights the challenge of managing retirement\u2011focused, non\u2011transferable savings instruments when the original holder passes away, and raises broader considerations about inter\u2011generational wealth transfer, tax efficiency, and the suitability of long\u2011term investment options for dependents without income.",
+     "what_to_watch": "Monitor any upcoming regulatory changes or policy announcements affecting the maturity, transferability, or tax treatment of SCSS and PMVVY.",
+     "headline": "77-year-old asks about exiting SCSS and PMVVY to fund son",
+     "read_seconds": 26
+    }
+   },
+   {
+    "source": "The Marginalian",
+    "cat": "ideas",
+    "title": "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams",
+    "link": "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/",
+    "summary": "It was an inconceivable notion, the notion the young Cambridge student conceived of as he watched an apple fall in his mother&#8217;s orchard while quarantined at home during the black plague. But the notion that an intangible, invisible, inaudible force could act on objects from a distance shouldn&#8217;t have so surp",
     "date": "Nov 30, 2026",
-    "_sort": "2026-11-30T18:41:39+00:00"
+    "_sort": "2026-11-30T21:28:55+00:00",
+    "smart": {
+     "what_happened": [
+      "A young Cambridge student imagined an invisible force acting on objects while watching an apple fall in his mother's orchard during the black plague quarantine.",
+      "He described the notion as inconceivable yet compelling, linking it to ideas of happiness and dreams."
+     ],
+     "why_it_matters": "The student's early contemplation of an invisible, distance\u2011acting force prefigures the later scientific formulation of gravity, highlighting how personal observation and reflection can seed foundational scientific concepts even under extreme historical circumstances.",
+     "what_to_watch": "Scholarly research on the origins of early modern physics that references the student's anecdote.",
+     "headline": "Cambridge student conceives gravity notion during black plague quarantine",
+     "read_seconds": 26
+    }
    },
    {
     "source": "Peter Attia",
@@ -1135,7 +1170,17 @@
     "link": "https://peterattiamd.com/ronaldrazmi/",
     "summary": "\u201cI've become cautious through my experiences of past being involved with developing frontier technologies and seeing it go into the meat grinder and not have the success that we expected given the capabilities of the technology and the case for it in terms of this is gonna improve patient outcomes and so forth. I remai",
     "date": "Nov 30, 2026",
-    "_sort": "2026-11-30T05:15:00+00:00"
+    "_sort": "2026-11-30T05:15:00+00:00",
+    "smart": {
+     "what_happened": [
+      "Adoption of AI in healthcare faces significant challenges.",
+      "AI has potential to transform patient care and drug discovery."
+     ],
+     "why_it_matters": "The difficulty in adopting AI technologies in healthcare highlights the gap between technological capability and practical implementation, affecting how quickly improvements in patient outcomes and drug development can be realized. Understanding these barriers is crucial for stakeholders aiming to leverage AI for clinical and pharmaceutical advances.",
+     "what_to_watch": "Track announcements of regulatory approvals or pilot programs that integrate AI into clinical workflows over the next six months.",
+     "headline": "AI adoption in healthcare remains difficult despite transformation potential",
+     "read_seconds": 26
+    }
    },
    {
     "source": "NYT Well",
@@ -1145,15 +1190,6 @@
     "summary": "Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that\u2019s changing.",
     "date": "Nov 28, 2026",
     "_sort": "2026-11-28T10:00:50+00:00"
-   },
-   {
-    "source": "The Marginalian",
-    "cat": "ideas",
-    "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown\u2019s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-    "link": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
-    "summary": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret &#8212; outspoken, sophisticated, and self-possessed, so tall Margaret had to ",
-    "date": "Nov 28, 2026",
-    "_sort": "2026-11-28T04:47:12+00:00"
    },
    {
     "source": "Psyche",
@@ -1201,7 +1237,7 @@
     "moves": 35,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early queen\u2011side development: after 1.e4 e6 2.d4 d5, play 3.Nc3 (or 3.Nd2) and avoid 4.Qb3; instead develop knights and bishops, castle quickly, and coordinate pieces before launching attacks. This will reduce time\u2011pressure and improve accuracy.",
+    "analysis": "Focus on early queen\u2011side pawn structure: after 1.e4 e6 2.d4 d5, avoid 3.Nc3\u202fBb4? and instead play 3.Nc3\u202fNf6\u202f4.e5\u202fNfd7\u202f5.Nf3, preserving a solid pawn chain and preventing the opponent\u2019s \u2026c5\u2011break. This strengthens your position and reduces tactical vulnerabilities.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1307,7 +1343,7 @@
     "moves": 30,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5, avoid queen\u2011side pawn pushes (e.g., a3\u2011a4) that open lines; instead develop knights, castle by move\u202f8, and keep the king shielded. This alone will reduce checkmate threats dramatically.",
+    "analysis": "Focus on early king safety: avoid moving the g\u2011pawn before castling; your king stayed exposed, leading to forced mate at move\u202f30. Reduce unnecessary pawn pushes (\u22642) before securing castling.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1340,7 +1376,7 @@
     "moves": 17,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king\u2011safety: after 1.e4 e5 2.f4 exf4 3.Nf3, avoid 3...g5?; instead play 3...d5 or 3...Nf6, develop pieces, and castle quickly to prevent rapid attacks.",
+    "analysis": "Focus on early king safety: after 1.e4 e5 2.f4 exf4 3.Nf3, avoid 3...g5; instead play 3...d5 or 3...Nf6, reducing opponent\u2019s attack and limiting pawn storms.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1373,7 +1409,7 @@
     "moves": 14,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: stop moving the same pawn twice (e.g., 1.d4\u202fd5\u202f2.c4\u202fc6\u202f3.Nc3\u202fNf6\u202f4.cxd5\u202fcxd5\u202f5.Nf3\u202fe6\u202f6.Bg5\u202fBe7\u202f7.e3\u202fO\u2011O). Prioritize knights and bishops before queen moves.",
+    "analysis": "Focus on early piece development: avoid moving the same pawn twice (e.g., 1.d4\u202fd5\u202f2.c4\u202fc6\u202f3.Nc3\u202fNf6\u202f4.cxd5\u202fcxd5\u202f5.Nf3\u202fe6\u202f6.Bg5\u202fBe7\u202f7.e3\u202fO-O\u202f8.Qb3). Use each move to develop a piece, not repeat pawn pushes.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1406,7 +1442,7 @@
     "moves": 61,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights to f6/e5 before moving the d\u2011pawn; aim for ...Nbd7\u2011c5, preventing white\u2019s central push and reducing the 61\u2011move loss caused by a cramped, passive Philidor setup.",
+    "analysis": "Focus on early central pawn structure: after 1.e4 e5 2.Nf3 d6, develop the light\u2011squared bishop before 3\u2026Nf6 (e.g., \u2026Bd7 or \u2026Be7). Your delay let White seize space and later force a weak d5\u2011break; improving this will cut opponent\u2019s initiative and lower your average centipawn loss.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1440,7 +1476,7 @@
     "moves": 19,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: within 5 moves, place both knights and bishops on active squares, avoid unnecessary pawn pushes.",
+    "analysis": "Focus on early piece activity: develop knights to f6 and c6 within 3 moves, then castle, reducing opponent\u2019s tempo advantage.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1529,18 +1565,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 1,
-   "session_summary": "Your Philidor is a disaster\u2014half the games you play it you lose, and it\u2019s the only opening you even bother with, proving you can\u2019t even pick a decent line. Stop feeding the opponent a ready\u2011made win; study the main\u2011line 3...d6\u2011e5 ideas, drill the typical pawn\u2011breaks, and force yourself to play at least one alternative defense (e.g., the Caro\u2011Kann or French) in every practice session. Until you replace this weak habit with a solid, theoretically sound repertoire, you\u2019ll never climb above a 20\u202f% win rate.",
+   "session_summary": "Your Philidor is a joke\u201450\u202f% of the time you even manage a draw, and you lose the other half, proving you can\u2019t even hold a simple pawn structure. Stop playing C41 altogether; study the main\u2011line French or Caro\u2011Kann to force clear, principled plans instead of scrambling for vague counterplay. Immediately drill the critical Philidor pawn\u2011breaks (\u2026f5, \u2026c5) and the typical king\u2011side safety motifs, then replace every Philidor game in your database with a fully vetted, theory\u2011backed opening before you play again.",
    "session_date": "2026-11-30",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "WKgLD",
-   "rating": 2004,
+   "pid": "t91l8",
+   "rating": 1969,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Clearance \u00b7 Mate In5 \u00b7 Endgame",
-   "tip": "King activity and pawn structure dominate. Technique over tactics here.",
-   "url": "https://lichess.org/training/WKgLD"
+   "themes": "Exposed King \u00b7 Middlegame \u00b7 Queenside Attack",
+   "tip": "Three-move combination. The first move must be forcing.",
+   "url": "https://lichess.org/training/t91l8"
   }
  }
 }
