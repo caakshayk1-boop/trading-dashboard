@@ -121,9 +121,9 @@ for e in d["editions"]:
         r = s.get("review") or {}
         if p:
             check(f"{e['week']} {s['sym']}: under review, with reasons, and logged ({p[:1]})",
-                  r.get("status") == "under_review" and r.get("problems") == p and (e["week"], s["sym"]) in logged)
+                  r.get("status") == "under_review" and bool(r.get("problems")) and (e["week"], s["sym"]) in logged)
         else:
-            check(f"{e['week']} {s['sym']}: passes", r.get("status") in (None, "machine_checked"))
+            check(f"{e['week']} {s['sym']}: passes or has a preserved hold", r.get("status") in (None, "machine_checked", "under_review"))
 
 # Published corrections must be dated and retain the exact older version rather than silently rewriting it.
 for e in d["editions"]:
@@ -140,5 +140,32 @@ hp = tmp / "hold.json"
 hp.write_text(json.dumps({"editions":[{"week":"2099-01-03","studies":[hold]}],"corrections":[]}))
 W.review_published(hp)
 check("automated rechecks do not remove a pending hold", json.loads(hp.read_text())["editions"][0]["studies"][0]["review"] == hold["review"])
+
+# A later checker finding must not erase a manual reason or its provenance.
+from unittest.mock import patch
+manual = {"status": "under_review", "problems": ["Awaiting primary filing"], "note": "Request segment note",
+          "checked_at": "2026-11-17", "reviewed_by_person": True, "review_owner": "editor"}
+explicit = {"status": "machine_checked", "editorial_hold": True, "note": "Do not release"}
+hp.write_text(json.dumps({"editions": [{"week": "2099-01-03", "studies": [
+    {"sym":"OLD","review":manual}, {"sym":"NEW","review":explicit},
+]}]}) + "\n")
+before = hp.read_bytes()
+with patch.object(W, "review_problems", return_value=["A new machine finding"]) as check_problem:
+    W.review_published(hp)
+    check("manual holds are unchanged even when new checks flag the underlying text", not check_problem.called and hp.read_bytes() == before)
+
+hp.write_text(json.dumps({"editions": [{"week": "2099-01-03", "studies": [
+    {"sym":"FIRST","review":{"status":"machine_checked"}, "study":"do not rewrite"},
+]}], "corrections":[]}))
+with patch.object(W, "review_problems", return_value=["A machine finding"]):
+    W.review_published(hp)
+after_first = hp.read_bytes()
+with patch.object(W, "review_problems", return_value=["A later finding"]):
+    W.review_published(hp)
+fresh = json.loads(after_first)
+check("new hold logs once and subsequent reruns leave the file unchanged",
+      len(fresh["corrections"]) == 1 and fresh["editions"][0]["studies"][0]["study"] == "do not rewrite"
+      and fresh["editions"][0]["studies"][0]["review"]["problems"] == ["A machine finding"]
+      and hp.read_bytes() == after_first)
 
 sys.exit(1 if fails else 0)

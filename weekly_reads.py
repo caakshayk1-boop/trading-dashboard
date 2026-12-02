@@ -650,28 +650,39 @@ def review_published(path: Path = None) -> int:
     path = path or OUT
     d = json.loads(path.read_text())
     today = date.today().isoformat()
-    corr = d.setdefault("corrections", [])
+    corr = d.get("corrections") or []
     logged = {(c.get("week"), c.get("sym")) for c in corr}
-    marked = 0
+    added = 0
+    kept = 0
+    changed = False
     for e in d.get("editions") or []:
         for s_ in e.get("studies") or []:
-            probs = review_problems(s_)
             original_review = s_.get("review") or {}
             prev = original_review.get("status")
-            if original_review.get("editorial_hold") or (prev == "under_review" and not probs):
-                # Clearing an editorial hold requires a correction record, not a
-                # machine recheck that happens not to recognize its reason.
+            # Legacy holds predate editorial_hold. Preserve the entire record,
+            # even when automation now flags something else or agrees with it.
+            if original_review.get("editorial_hold") or prev == "under_review":
+                kept += 1
                 continue
-            s_["review"] = {"status": "under_review" if probs else "machine_checked", "problems": probs,
-                            "checked_at": today if probs or prev != "machine_checked" else (s_.get("review") or {}).get("checked_at", today),
-                            "reviewed_by_person": False}
+            probs = review_problems(s_)
+            review = {"status": "under_review" if probs else "machine_checked", "problems": probs,
+                      "checked_at": today if probs or prev != "machine_checked" else original_review.get("checked_at", today),
+                      "reviewed_by_person": False}
+            if review != original_review:
+                s_["review"] = review
+                changed = True
             if probs:
-                marked += 1
-                if (e.get("week"), s_.get("sym")) not in logged:
-                    corr.insert(0, {"date": today, "week": e.get("week"), "sym": s_.get("sym"), "status": "under_review",
+                added += 1
+                key = (e.get("week"), s_.get("sym"))
+                if key not in logged:
+                    corr.insert(0, {"date": today, "week": key[0], "sym": key[1], "status": "under_review",
                                     "issue": "; ".join(probs), "action": "Marked under review. A corrected study will be published as a new version; this text is kept unchanged."})
-    path.write_text(json.dumps(d, indent=2), encoding="utf-8")
-    log.info(f"review: {marked} published studies under review")
+                    d["corrections"] = corr
+                    logged.add(key)
+                    changed = True
+    if changed:
+        path.write_text(json.dumps(d, indent=2), encoding="utf-8")
+    log.info(f"review: preserved {kept} existing holds, placed {added} new holds")
     return 0
 
 
