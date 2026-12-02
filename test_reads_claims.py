@@ -68,6 +68,23 @@ check("a ROCE above 100% is not a share of observations",
 check("royalties billed quarterly in a music business are not fund fees",
       not claim_problems("Royalties are billed quarterly to the platforms."))
 
+check("35.7% ROCE restated as three rupees per rupee is caught",
+      bool(claim_problems("ROCE of 35.7% means over three rupees of operating profit for every rupee of capital.")))
+check("42.8% ROCE restated as more than a rupee is caught",
+      bool(claim_problems("ROCE of 42.8% creates more than a rupee of operating profit for each rupee of capital.")))
+check("each-rupee-first ROCE error is caught",
+      bool(claim_problems("ROCE is 61.9%, so each rupee of capital generates almost two rupees of operating profit.")))
+check("accurate paise and decimal rupees pass",
+      not claim_problems("ROCE of 61.9% means 61.9 paise of operating profit per rupee. ROCE of 38.9% means about 0.39 rupees of operating profit for each rupee of capital."))
+check("valid rounded fractions and distinct benchmarks pass",
+      not claim_problems("ROCE of 48.8% means almost half a rupee of profit for each rupee invested. ROCE above 20% is a useful comparison; at more than 100% the firm earns more than a rupee of operating profit per rupee."))
+check("real cost confusion is caught",
+      bool(claim_problems("An EBIT margin of 37% means 37 paise covers operating costs for every rupee of sales.")))
+check("actual cost complement is not mistaken for EBIT",
+      not claim_problems("With an EBIT margin of 37%, 63 paise covers operating costs on each revenue rupee."))
+check("accurate output and ten-rupee basis pass",
+      not claim_problems("EBIT margin is 37%: 37 paise is operating profit on every rupee of sales. An EBIT margin of 14.6% means 1.46 rupees of operating profit for each 10 rupees of sales."))
+
 from weekly_reads import review_problems  # noqa: E402
 check("an asset manager's 'capital employed' story needs primary review",
       bool(review_problems({"study": "Capital employed rose as fund flows grew.", "sector": "Financial Services", "name": "SBI Funds Management Ltd."})))
@@ -107,5 +124,21 @@ for e in d["editions"]:
                   r.get("status") == "under_review" and r.get("problems") == p and (e["week"], s["sym"]) in logged)
         else:
             check(f"{e['week']} {s['sym']}: passes", r.get("status") in (None, "machine_checked"))
+
+# Published corrections must be dated and retain the exact older version rather than silently rewriting it.
+for e in d["editions"]:
+    for study in e["studies"]:
+        if study.get("corrected_on"):
+            prior = study.get("previous_versions") or []
+            row = next((x for x in d["corrections"] if x["week"] == e["week"] and x["sym"] == study["sym"]), {})
+            check(f"{e['week']} {study['sym']}: corrected version retained and logged",
+                  bool(prior) and prior[-1]["version"] + 1 == study["version"] and prior[-1]["study"] != study["study"]
+                  and prior[-1]["superseded_on"] == study["corrected_on"] == row.get("corrected_on"))
+hold = {"study": "No wording issues found.", "sym": "HOLD",
+        "review": {"status":"under_review", "problems":["Awaiting primary source"]}}
+hp = tmp / "hold.json"
+hp.write_text(json.dumps({"editions":[{"week":"2099-01-03","studies":[hold]}],"corrections":[]}))
+W.review_published(hp)
+check("automated rechecks do not remove a pending hold", json.loads(hp.read_text())["editions"][0]["studies"][0]["review"] == hold["review"])
 
 sys.exit(1 if fails else 0)
