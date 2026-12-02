@@ -102,6 +102,8 @@ def fmt(v, unit="", dp=1):
         return f"Rs {v:,.0f} cr"
     if unit == "%":
         return f"{v:.{dp}f}%"
+    if unit == "pp":
+        return f"{v:.{dp}f} percentage points"
     if unit == "x":
         return f"{v:.{dp}f}x"
     return f"{v:,.{dp}f}"
@@ -239,7 +241,7 @@ def dossier(r: dict) -> tuple[str, list[float]]:
         ("EBITDA CAGR", n(r.get("ebitda_cagr")), "%", 1),
         ("EPS CAGR", n(r.get("eps_cagr")), "%", 1),
         ("Profit growth, latest year", n(r.get("pat_yoy")), "%", 1),
-        ("Margin change year on year", n(r.get("margin_delta")), "%", 2),
+        ("Margin change year on year", n(r.get("margin_delta")), "pp", 2),
         ("Debt to equity", n(r.get("de")), "x", 2),
         ("Interest cover", n(r.get("icover")), "x", 1),
         ("Effective tax rate", n(r.get("tax")), "%", 1),
@@ -482,6 +484,57 @@ def _num(x: str):
         return _WORDS.get(x.lower())
 
 
+_RATIO_SUBJECT = re.compile(r"\b(?:ROCE|ROE|return on capital employed|return on equity|(?:EBIT|net profit|operating) margin)\b", re.I)
+_RUPEES_PER_RUPEE = re.compile(
+    r"\b(\d+(?:\.\d+)?|a|an|one|two|three|four|five|six|seven|eight|nine|ten)\s+rupees?"
+    r"\s+of\s+(?:operating\s+)?profit\b[^.]{0,90}\b(?:for (?:each|every)|per)\s+rupee\b", re.I)
+_RUPEE_FIRST = re.compile(
+    r"\b(?:each|every)\s+rupee\b[^.]{0,90}?"
+    r"\b(\d+(?:\.\d+)?|a|an|one|two|three|four|five|six|seven|eight|nine|ten)\s+rupees?"
+    r"\s+of\s+(?:operating\s+)?profit\b", re.I)
+_COST_GLOSS = re.compile(
+    r"\b(\d+(?:\.\d+)?)"
+    r"\s+paise\s+(?:covers?|pays? for|go(?:es)? (?:to|toward))\s+(?:the\s+)?operating costs\b", re.I)
+
+
+def _ratio_amount_problems(sent: str) -> list[str]:
+    """Narrow checks: explicit profit per single rupee, and EBIT confused with operating costs."""
+    result = []
+    for m in [*_RUPEES_PER_RUPEE.finditer(sent), *_RUPEE_FIRST.finditer(sent)]:
+        # Use the nearest metric before the gloss, not a second rate in the
+        # sentence (typically a median or another profit metric).
+        subjects = list(_RATIO_SUBJECT.finditer(sent, 0, m.start()))
+        if not subjects:
+            continue
+        p = re.match(r"[^.;]{0,48}?(\d+(?:\.\d+)?)\s*%", sent[subjects[-1].end():m.start()])
+        if not p:
+            continue
+        if (m.group(1).lower() in ("a", "an") and
+                re.search(r"(?:half|quarters? of|thirds? of|fifths? of|tenths? of)\s+$", sent[max(0,m.start(1)-24):m.start(1)], re.I)):
+            # The article belongs to a fraction ("half a rupee"), not 1.
+            continue
+        amount = 1 if m.group(1).lower() in ("a", "an") else _num(m.group(1))
+        if amount is None:
+            continue
+        expected = float(p.group(1)) / 100
+        before = sent[max(subjects[-1].end(),m.start(1)-13):m.start(1)]
+        # A higher/lower bound can be valid without being a close rounded value.
+        if re.search(r"(?:more than|over|at least)\s*$",before,re.I):
+            compatible = expected >= amount
+        elif re.search(r"(?:less than|under)\s*$",before,re.I):
+            compatible = expected <= amount
+        else:
+            compatible = abs(expected-amount) <= max(.05, abs(expected)*.08)
+        if not compatible:
+            result.append(f"{p.group(1)}% does not equal {m.group(1)} rupee(s) of profit per rupee")
+    if re.search(r"\bEBIT margin\b", sent, re.I):
+        ebit = re.search(r"\bEBIT margin\b[^.;]{0,35}?(\d+(?:\.\d+)?)\s*%", sent, re.I)
+        cost = _COST_GLOSS.search(sent)
+        if ebit and cost and abs(float(ebit.group(1))-float(cost.group(1))) <= 1.0:
+            result.append("EBIT margin is operating profit as a share of revenue, not operating costs")
+    return result
+
+
 _ALLEGATION = re.compile(
     r"manipulat|fraud|siphon|round[- ]?trip|window[- ]?dress|cook(?:ed|ing) the books|"
     r"embezzl|money laundering|accounting trick", re.I)
@@ -502,6 +555,8 @@ def claim_problems(text: str) -> list[str]:
         if float(m.group(1)) >= 100:
             out.append(f"'{m.group(0)}' is impossible for a share of observations")
     for sent in re.split(r"(?<=[.!?\n])\s+", t):
+        for clause in sent.split(";"):
+            out.extend(_ratio_amount_problems(clause))
         pm = re.search(r"(\d+)(?:st|nd|rd|th)\s+percentile", sent, re.I)
         if pm:
             p = int(pm.group(1))
@@ -531,7 +586,13 @@ def claim_problems(text: str) -> list[str]:
         if pz and pcts:
             for m in pz:
                 v = _num(m.group(1))
-                if v is not None and not any(abs(v - p_) <= max(1.5, p_ * 0.05) for p_ in pcts):
+                # Explicit cost wording can legitimately describe the complement
+                # of an EBIT margin, rather than restate the margin itself.
+                ebit = re.search(r"\bEBIT margin\b[^.;]{0,35}?(\d+(?:\.\d+)?)\s*%", sent, re.I)
+                complement = (v is not None and ebit is not None
+                              and _COST_GLOSS.match(sent, m.start()) is not None
+                              and abs(v - (100-float(ebit.group(1)))) <= 1)
+                if v is not None and not complement and not any(abs(v - p_) <= max(1.5, p_ * 0.05) for p_ in pcts):
                     out.append(f"'{m.group(0)}' does not restate any percentage in the sentence ({', '.join(f'{x:g}%' for x in pcts)})")
         # A percentile is a RANK. Below 50 is below the median and says nothing about the average.
         pm2 = re.search(r"(\d+)\s*(?:st|nd|rd|th|%)?\s*percentile", sent, re.I)
@@ -595,7 +656,12 @@ def review_published(path: Path = None) -> int:
     for e in d.get("editions") or []:
         for s_ in e.get("studies") or []:
             probs = review_problems(s_)
-            prev = (s_.get("review") or {}).get("status")
+            original_review = s_.get("review") or {}
+            prev = original_review.get("status")
+            if original_review.get("editorial_hold") or (prev == "under_review" and not probs):
+                # Clearing an editorial hold requires a correction record, not a
+                # machine recheck that happens not to recognize its reason.
+                continue
             s_["review"] = {"status": "under_review" if probs else "machine_checked", "problems": probs,
                             "checked_at": today if probs or prev != "machine_checked" else (s_.get("review") or {}).get("checked_at", today),
                             "reviewed_by_person": False}
