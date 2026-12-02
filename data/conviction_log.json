@@ -6744,69 +6744,70 @@
  },
  {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:35:25+05:30",
+  "generated_at": "2026-12-02T22:46:02+05:30",
   "picks": [
+   {
+    "sym": "IGIL",
+    "sector": "Basic Materials",
+    "price": 493.75,
+    "score": 84.6,
+    "reasons": [
+     "ROCE 42%",
+     "Piotroski 7/9",
+     "+46% over three months",
+     "1% off its high"
+    ],
+    "view": "ROCE 42%, Piotroski 7/9, up 46% over three months, trading 1% below its high."
+   },
    {
     "sym": "MCX",
     "sector": "Financial Services",
-    "price": 4100.7,
-    "score": 85.88,
+    "price": 3930.0,
+    "score": 69.3,
     "reasons": [
      "ROCE 59%",
      "Piotroski 7/9",
-     "+23% over three months",
-     "at a 52-week high"
+     "+18% over three months",
+     "4% off its high"
     ],
-    "view": null
+    "view": "ROCE 59%, Piotroski 7/9, up 18% over three months, 4% below its high."
    },
    {
-    "sym": "LAURUSLABS",
-    "sector": "Healthcare",
-    "price": 2573.7,
-    "score": 74.9,
+    "sym": "MACPOWER",
+    "sector": "Industrials",
+    "price": 2555.8,
+    "score": 68.4,
     "reasons": [
+     "ROCE 26%",
      "Piotroski 8/9",
-     "+36% over three months",
-     "at a 52-week high",
-     "\u20b9730 cr traded"
+     "+27% over three months",
+     "1% off its high"
     ],
-    "view": null
+    "view": "ROCE"
    },
    {
-    "sym": "CUPID",
-    "sector": "Consumer Defensive",
-    "price": 419.95,
-    "score": 72.23,
-    "reasons": [
-     "ROCE 29%",
-     "+48% over three months",
-     "0% off its high",
-     "\u20b91429 cr traded"
-    ],
-    "view": null
-   },
-   {
-    "sym": "PHOENIXLTD",
-    "sector": "Real Estate",
-    "price": 2331.6,
-    "score": 67.72,
-    "reasons": [
-     "+21% over three months",
-     "at a 52-week high",
-     "\u20b9375 cr traded"
-    ],
-    "view": null
-   },
-   {
-    "sym": "ICIL",
+    "sym": "KALYANKJIL",
     "sector": "Consumer Cyclical",
-    "price": 641.6,
-    "score": 67.58,
+    "price": 710.95,
+    "score": 66.31,
     "reasons": [
+     "ROCE 21%",
      "Piotroski 7/9",
-     "+51% over three months",
-     "4% off its high",
-     "\u20b9659 cr traded"
+     "+16% over three months",
+     "2% off its high"
+    ],
+    "view": null
+   },
+   {
+    "sym": "GLENMARK",
+    "sector": "Healthcare",
+    "price": 2912.4,
+    "score": 62.83,
+    "reasons": [
+     "ROCE 21%",
+     "Piotroski 8/9",
+     "+16% over three months",
+     "1% off its high"
     ],
     "view": null
    }

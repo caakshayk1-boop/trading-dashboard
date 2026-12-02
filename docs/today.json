@@ -1,7 +1,7 @@
 {
- "build_id": "20261202T090218",
- "date": "2026-12-02",
- "date_str": "Wednesday, December 02 2026",
+ "build_id": "20261203T011506",
+ "date": "2026-12-03",
+ "date_str": "Thursday, December 03 2026",
  "picks": [
   {
    "symbol": "APP",
@@ -531,20 +531,14 @@
   ]
  },
  "data_health": {
-  "worst": "DEGRADED",
-  "current": 10,
+  "worst": "STALE",
+  "current": 11,
   "total": 12,
   "degraded": [
    {
-    "dataset": "Stock screen",
-    "status": "DEGRADED",
-    "age": "17h old",
-    "note": "397 of 992 names priced a session behind"
-   },
-   {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "13 days old",
+    "age": "14 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1094,10 +1088,66 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-02",
-   "age_days": 0.0,
+   "age_days": 0.7,
    "is_fallback": false
   },
   "smart_reads": [
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "Mutual fund recommendations by AI: Can investors trust automated advice to choose funds and build the right portfolio?",
+    "link": "https://www.livemint.com/money/personal-finance/mutual-fund-recommendations-by-ai-can-investors-trust-automated-advice-to-choose-funds-and-build-the-right-portfolio-11796225121347.html",
+    "summary": "AI tools are increasingly influencing how young Indians learn about mutual funds and investments. But can investors trust AI-generated fund recommendations? Experts explain the risks of outdated information, unsuitable advice and why human guidance still matters.",
+    "date": "Dec 02, 2026",
+    "_sort": "2026-12-02T17:09:51+00:00",
+    "smart": {
+     "what_happened": [
+      "AI tools are increasingly influencing how young Indians learn about mutual funds and investments.",
+      "Experts warn that AI-generated fund recommendations may contain outdated information, unsuitable advice, and highlight the continued importance of human guidance."
+     ],
+     "why_it_matters": "Reliance on AI for fund selection raises concerns about the accuracy and suitability of advice, which could affect investment outcomes for a growing segment of retail investors in India. Understanding these risks is crucial for investors who might otherwise base portfolio decisions on automated recommendations without professional oversight.",
+     "what_to_watch": "watch for further expert analysis on the reliability of AI-generated mutual fund recommendations",
+     "headline": "AI tools give mutual fund recommendations to Indian investors",
+     "read_seconds": 21
+    }
+   },
+   {
+    "source": "Livemint Opinion",
+    "cat": "money",
+    "title": "Warren Buffett: The Wisdom of Keeping Things Simple",
+    "link": "https://www.livemint.com/opinion/warren-buffett-the-wisdom-of-keeping-things-simple-11796211720686.html",
+    "summary": "Warren Buffett's investment philosophy went beyond picking winning stocks. His lessons on common sense, independent thinking, patience and simplicity continue to shape generations of investors.",
+    "date": "Dec 02, 2026",
+    "_sort": "2026-12-02T16:05:54+00:00",
+    "smart": {
+     "what_happened": [
+      "Warren Buffett's investment philosophy emphasized common sense, independent thinking, patience and simplicity.",
+      "Those lessons continue to shape generations of investors."
+     ],
+     "why_it_matters": "Buffett's focus on simple, disciplined decision\u2011making offers a counterpoint to complex, data\u2011driven strategies, reminding investors that long\u2011term success often stems from basic principles rather than elaborate models.",
+     "what_to_watch": "Monitor the content of Buffett's next annual shareholder letter for further emphasis on simplicity.",
+     "headline": "Warren Buffett emphasizes simplicity in investing",
+     "read_seconds": 20
+    }
+   },
+   {
+    "source": "NYT Well",
+    "cat": "health",
+    "title": "She Was Expected to Die as a Toddler. She\u2019s 13 Now.",
+    "link": "https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html",
+    "summary": "Emma Larson was diagnosed with spinal muscular atrophy as a baby. A new drug came in time to save her life, but not early enough for her to be unaffected by the disease.",
+    "date": "Dec 02, 2026",
+    "_sort": "2026-12-02T10:00:23+00:00"
+   },
+   {
+    "source": "The Marginalian",
+    "cat": "ideas",
+    "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
+    "link": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
+    "summary": "\"Here lies the paradox of solitude. Look long and hard enough at yourself in isolation and suddenly you will see the rest of humanity staring back.\"",
+    "date": "Dec 02, 2026",
+    "_sort": "2026-12-02T04:11:30+00:00"
+   },
    {
     "source": "Scott Young",
     "cat": "habits",
@@ -1105,16 +1155,17 @@
     "link": "https://www.scotthyoung.com/blog/2026/12/01/understanding-is-memory-in-disguise/",
     "summary": "The biggest mistake I made in my early writing about learning was arguing that rote memorization was the enemy of understanding. Here's why I was wrong.\nThe post Understanding is Memory in Disguise appeared first on Scott H Young.",
     "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T23:46:51+00:00"
-   },
-   {
-    "source": "Livemint",
-    "cat": "money",
-    "title": "NPS rules revised from Dec 1: Know about new scheme names, revised PoP charges, digital account exemptions and more",
-    "link": "https://www.livemint.com/money/personal-finance/nps-rules-revised-from-dec-1-know-about-new-scheme-names-revised-pop-charges-digital-account-exemptions-and-more-11796149217704.html",
-    "summary": "The Pension Fund Regulatory and Development Authority (PFRDA) announced four key changes to the National Pension System to be effective from December 1, 2026. A circular dated November 2, 2026, was shared previously.",
-    "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T18:30:56+00:00"
+    "_sort": "2026-12-01T23:46:51+00:00",
+    "smart": {
+     "what_happened": [
+      "The author previously argued that rote memorization was the enemy of understanding.",
+      "He now says that memorization can be a component of understanding."
+     ],
+     "why_it_matters": "The shift highlights that memory techniques may complement comprehension rather than hinder it, influencing how educators and learners design study methods and curricula.",
+     "what_to_watch": "Future posts by Scott H. Young on learning strategies for evidence of how he applies this revised perspective.",
+     "headline": "Scott H. Young revises view on memorization and understanding",
+     "read_seconds": 20
+    }
    },
    {
     "source": "ET Opinion",
@@ -1123,17 +1174,7 @@
     "link": "https://economictimes.indiatimes.com/opinion/et-commentary/indias-micro-entrepreneurs-hold-key-to-growth-and-jobs/articleshow/136342567.cms",
     "summary": "While micro entrepreneurs might be small individually, collectively, they are a driving force of the Indian economy. The MSME sector is the second-largest employment generator after agriculture, employing over 375 mn people, and contributing 31.1% of GDP, 35.4% of manufacturing output, and 48.58% of exports. They are a",
     "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T17:29:49+00:00",
-    "smart": {
-     "what_happened": [
-      "Micro, small and medium enterprises employ over 375 million people, the second\u2011largest source of jobs after agriculture.",
-      "The sector contributes 31.1% of GDP, 35.4% of manufacturing output and 48.58% of exports."
-     ],
-     "why_it_matters": "The scale of employment and output from micro entrepreneurs shows their central role in India's economic expansion and job creation, making them a critical focus for policy and investment aimed at sustaining growth and reducing unemployment.",
-     "what_to_watch": "Monitor the Indian government's next policy announcements affecting MSME financing and regulatory support.",
-     "headline": "Micro entrepreneurs drive Indian growth and employment",
-     "read_seconds": 26
-    }
+    "_sort": "2026-12-01T17:29:49+00:00"
    },
    {
     "source": "Psyche",
@@ -1142,44 +1183,7 @@
     "link": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
     "summary": "Don\u2019t overlook this ageless source of wonder: wherever you live, an astronomer\u2019s tips can help you soak it all in- by Peter AllanRead on Psyche",
     "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T11:00:00+00:00",
-    "smart": {
-     "what_happened": [
-      "Peter Allan wrote an article on how to enjoy the night sky.",
-      "The piece emphasizes using astronomer advice to enhance stargazing."
-     ],
-     "why_it_matters": "Understanding and applying expert guidance can increase public engagement with astronomy, potentially boosting interest in related educational programs, tourism to dark\u2011sky sites, and demand for astronomical equipment.",
-     "what_to_watch": "Upcoming releases of new stargazing apps or telescope accessories mentioned in future articles.",
-     "headline": "Astronomer tips help appreciate night sky",
-     "read_seconds": 20
-    }
-   },
-   {
-    "source": "Livemint Opinion",
-    "cat": "money",
-    "title": "Stronger-than-expected growth momentum points to a front-loaded 50bps rate hike",
-    "link": "https://www.livemint.com/opinion/columns/india-gdp-growth-momentum-rbi-repo-rate-50bps-hike-cpi-inflation-11796109184130.html",
-    "summary": "While current developments warrant a 50-basis-point hike, the stance is forward-looking in nature, and rate hikes beyond the December 2026 policy would remain contingent on inflation-related developments.",
-    "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T10:19:52+00:00"
-   },
-   {
-    "source": "NYT Well",
-    "cat": "health",
-    "title": "Flu Cases Are Rising in the U.S. Here\u2019s What to Expect This Season.",
-    "link": "https://www.nytimes.com/2026/12/01/well/flu-season-cases-symptoms-tests.html",
-    "summary": "With the virus circulating nationwide, we asked experts about symptoms, testing and who is most at risk.",
-    "date": "Dec 01, 2026",
-    "_sort": "2026-12-01T10:03:31+00:00"
-   },
-   {
-    "source": "The Marginalian",
-    "cat": "ideas",
-    "title": "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams",
-    "link": "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/",
-    "summary": "It was an inconceivable notion, the notion the young Cambridge student conceived of as he watched an apple fall in his mother&#8217;s orchard while quarantined at home during the black plague. But the notion that an intangible, invisible, inaudible force could act on objects from a distance shouldn&#8217;t have so surp",
-    "date": "Nov 30, 2026",
-    "_sort": "2026-11-30T21:28:55+00:00"
+    "_sort": "2026-12-01T11:00:00+00:00"
    },
    {
     "source": "Peter Attia",
@@ -1218,7 +1222,7 @@
     "moves": 37,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Strengthen your time management: aim to move within 15\u202fseconds on non\u2011critical moves; practice faster pattern recognition to avoid time\u2011loss.",
+    "analysis": "Focus on time management: allocate ~15\u202fseconds per move after opening; avoid long calculations on simple queen\u2011pawn structures to prevent timeout.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1236,6 +1240,14 @@
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/02",
+      "wins": 3,
+      "losses": 1,
+      "draws": 0,
+      "total": 4,
+      "pct": 75
+     },
      {
       "day": "12/01",
       "wins": 3,
@@ -1283,14 +1295,6 @@
       "draws": 1,
       "total": 24,
       "pct": 42
-     },
-     {
-      "day": "11/25",
-      "wins": 4,
-      "losses": 10,
-      "draws": 1,
-      "total": 15,
-      "pct": 27
      }
     ],
     "_yest_counts": {
@@ -1324,7 +1328,7 @@
     "moves": 44,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop the light\u2011squared bishop before \u2026c6, and castle by move\u202f9 to avoid cramped Philidor structures and tactical threats.",
+    "analysis": "Focus on early piece activity: after 1.e4 e5 2.Nf3 d6, develop the knight to f6 before playing \u2026c6/\u2026Be7; avoid passive pawn pushes that let White seize space. Improve by 20\u202f%\u202f\u2013 aim for at least 30\u202f%\u202fmore central control in the first ten moves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1358,7 +1362,7 @@
     "moves": 33,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen; avoid unnecessary queen moves (e.g., 4\u2026Qd8). This cuts ACPL and boosts accuracy.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., 4.Nf3, 5.Bc4) to avoid losing tempo and prevent opponent\u2019s rapid attack.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1391,7 +1395,7 @@
     "moves": 45,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: stop moving the same minor piece repeatedly (you played 8.Nf3\u2011e5\u2011c4\u2011e5). Aim for \u22642 moves per piece in the opening, saving ~15\u202fseconds per move and reducing tactical oversights.",
+    "analysis": "**Improvement (20 words):**\u202fReduce early queen\u2011side pawn pushes; develop knights before bishops, castle within 8 moves, and avoid unnecessary piece exchanges.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1425,7 +1429,7 @@
     "moves": 30,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: stop moving the same pawn twice; aim to complete kingside development by move\u202f8 and castle by move\u202f10.",
+    "analysis": "Study typical D00 structures; avoid leaving your queen exposed\u2014move it before 10\u2026Qb6, and always develop knights before pushing c\u2011 or e\u2011pawns.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1462,7 +1466,7 @@
     "moves": 15,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: stop moving the same knight twice (moves\u202f2\u20134) and bring the queen\u2019s bishop out before castling; aim for <30\u202fACPL.",
+    "analysis": "Focus on early piece development: avoid moving the same knight twice; aim for Nf6, Bf5, and castle by move\u202f8 to reduce opponent\u2019s central control.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1495,7 +1499,7 @@
     "moves": 39,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 5\u2026Qb6). Faster central control reduces unnecessary queen moves, cutting average move time by ~3\u202fseconds.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen; your queen\u2019s premature sortie on move\u202f6 cost ~15\u202fcentipawns and delayed castling. Optimize development to reduce ACPL.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1523,6 +1527,14 @@
    "icon": "\u274c",
    "score": "3/7",
    "trend": [
+    {
+     "day": "12/02",
+     "wins": 3,
+     "losses": 1,
+     "draws": 0,
+     "total": 4,
+     "pct": 75
+    },
     {
      "day": "12/01",
      "wins": 3,
@@ -1570,14 +1582,6 @@
      "draws": 1,
      "total": 24,
      "pct": 42
-    },
-    {
-     "day": "11/25",
-     "wins": 4,
-     "losses": 10,
-     "draws": 1,
-     "total": 15,
-     "pct": 27
     }
    ],
    "weak_op": "D00 Queen's Pawn Game (1/3 = 33% WR)",
@@ -1585,14 +1589,14 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 2,
-   "session_summary": "Your reliance on the antiquated D00 Queen\u2019s Pawn Game is killing you\u2014 you lose two\u2011thirds of those matches, proving you have no grasp of modern central control. Switch to the C41 Philidor Defense as your primary weapon, but study its key pawn\u2011breaks (\u2026c5 and \u2026f5) and practice rapid piece development to convert the 67\u202f% success rate into a consistent winning edge. From now on, eliminate every opening that yields below 50\u202f% and spend the next 48\u202fhours drilling the Philidor\u2019s main lines until you can play them without thinking.",
+   "session_summary": "Your reliance on the antiquated D00 Queen\u2019s Pawn Game is bleeding you dry\u2014 at a 33\u202f% win rate you\u2019re practically handing points to anyone who answers the move; drop it immediately and replace it with a solid, theory\u2011backed system like the London or a Classical French. The only glimpse of competence comes from your occasional success with the C41 Philidor, yet you\u2019re still playing it inconsistently; study the main\u2011line pawn structures and master the typical counter\u2011attacks before you even think about opening a new repertoire. From now on, allocate at least 30\u202fminutes per session to drilling the first 10 moves of your chosen openings and run a daily 15\u2011move \u201ccritical\u2011position\u201d drill to force yourself out of the habit of passive, unprepared play.",
    "session_date": "2026-12-01",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "hXNHy",
-   "rating": 1977,
+   "rating": 1848,
    "level": "\ud83d\udd34 stretch",
    "themes": "Endgame \u00b7 Long \u00b7 Deflection",
    "tip": "King activity and pawn structure dominate. Technique over tactics here.",
