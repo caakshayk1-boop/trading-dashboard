@@ -146,6 +146,12 @@ if __name__ == "__main__":
 # the format every signal-seller uses; the sample size and the drawdown are
 # what make this one falsifiable.
 
+def render_edition_share(out_path: str, now) -> bool:
+    """Keep the daily share image without asserting any ledger performance."""
+    return render_share(out_path, None, None, None, None,
+                        f"Edition · {now.strftime('%d %b %Y')}")
+
+
 def render_share(out_path: str, expectancy, closed, win_rate,
                  max_dd, period: str = "") -> bool:
     """The performance card. Returns False rather than raising — a missing
@@ -177,7 +183,13 @@ def render_share(out_path: str, expectancy, closed, win_rate,
         # at 128px: that renders as a long horizontal bar and reads as a broken
         # image rather than as "no data". Say it in words, at a size that looks
         # deliberate.
-        if expectancy is None:
+        figures_unavailable = all(
+            value is None for value in (expectancy, closed, win_rate, max_dd))
+        if figures_unavailable:
+            d.text((72, 196), "PERFORMANCE FIGURES UNAVAILABLE", font=f_big, fill=MUTED)
+            d.text((76, 268), "This edition does not include ledger performance.",
+                   font=f_small, fill=DIM)
+        elif expectancy is None:
             d.text((72, 196), "NOT MEASURED YET", font=f_big, fill=MUTED)
             d.text((76, 268), "no closed trades in this window", font=f_small, fill=DIM)
         else:
@@ -185,18 +197,19 @@ def render_share(out_path: str, expectancy, closed, win_rate,
             d.text((72, 176), f"{expectancy:+.3f}R", font=f_huge, fill=colour)
             d.text((76, 322), "EXPECTANCY PER CLOSED TRADE", font=f_small, fill=MUTED)
 
-        d.line([(72, 396), (W - 72, 396)], fill=LINE, width=2)
+        if not figures_unavailable:
+            d.line([(72, 396), (W - 72, 396)], fill=LINE, width=2)
 
-        cols = [
-            (str(closed if closed is not None else "—"), "CLOSED TRADES"),
-            ("—" if win_rate is None else f"{win_rate:.1f}%", "WIN RATE"),
-            ("—" if max_dd is None else f"{max_dd:.1f}R", "MAX DRAWDOWN"),
-        ]
-        x = 72
-        for value, label in cols:
-            d.text((x, 428), value, font=f_big, fill=TEXT)
-            d.text((x, 490), label, font=f_tiny, fill=DIM)
-            x += 352
+            cols = [
+                (str(closed if closed is not None else "—"), "CLOSED TRADES"),
+                ("—" if win_rate is None else f"{win_rate:.1f}%", "WIN RATE"),
+                ("—" if max_dd is None else f"{max_dd:.1f}R", "MAX DRAWDOWN"),
+            ]
+            x = 72
+            for value, label in cols:
+                d.text((x, 428), value, font=f_big, fill=TEXT)
+                d.text((x, 490), label, font=f_tiny, fill=DIM)
+                x += 352
 
         d.text((72, 556), "Every signal published when it fired. Losses included.",
                font=f_small, fill=MUTED)
