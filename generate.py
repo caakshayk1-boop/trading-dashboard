@@ -1390,30 +1390,11 @@ def generate() -> None:
         )
         print(f"[generate] {'✅' if ok else '⚠️ '} social card")
 
-        # The share card. It MUST quote the same figures the site publishes,
-        # so it reads /api/stats — the exact endpoint the Performance section
-        # renders from — rather than recomputing from `alerts`.
-        #
-        # Recomputing locally looked simpler and was wrong: `alerts` is the
-        # last 200 rows, /api/stats scores a different population, and a card
-        # whose expectancy disagrees with the page it links to is worse than no
-        # card. One number, one source.
-        _exp = _dd = _wr = _closed = None
-        try:
-            import urllib.request as _u
-            _st = json.loads(_u.urlopen(
-                "https://news.askakshay.com/api/stats", timeout=20).read())
-            _h = _st.get("headline") or {}
-            _exp, _wr = _h.get("expectancy_r"), _h.get("win_rate")
-            _closed, _dd = _h.get("trades"), _h.get("max_drawdown_r")
-        except Exception as _e:                               # noqa: BLE001
-            print(f"[generate] ⚠️  share card figures unavailable: {_e}")
-        ok2 = og_card.render_share(
-            str(out_dir / "share.png"), _exp, _closed, _wr, _dd,
-            f"as of {now.strftime('%d %b %Y')}",
-        )
-        print(f"[generate] {'✅' if ok2 else '⚠️ '} share card"
-              f"{f' ({_exp:+.3f}R over {_closed})' if _exp is not None else ' (no figures)'}")
+        # The retired news endpoint cannot supply the Performance section's
+        # ledger-wide figures. The local alerts cover a different population;
+        # do not substitute those numbers, even if the OG card can show them.
+        ok2 = og_card.render_edition_share(str(out_dir / "share.png"), now)
+        print(f"[generate] {'✅' if ok2 else '⚠️ '} share card (performance figures omitted)")
     except Exception as e:
         print(f"[generate] ⚠️  og card skipped: {e}")
 
