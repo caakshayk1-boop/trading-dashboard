@@ -35,6 +35,10 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      published_sha: ${{ steps.commit.outputs.published_sha }}
+      edition_week: ${{ steps.commit.outputs.edition_week }}
+      edition_changed: ${{ steps.commit.outputs.edition_changed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -114,3 +118,32 @@ jobs:
           git commit -F /tmp/weekly-reads-message
           git push origin HEAD:refs/heads/main
           echo "published_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  digest:
+    # Keep the existing Saturday workflow/recipient. Only a genuinely new
+    # committed week may start delivery; Spotlight-only commits are not sends.
+    # Alpha's normal Saturday deploy may land after the write job's 45m window.
+    needs: write
+    if: ${{ github.ref == 'refs/heads/main' && needs.write.outputs.edition_changed == 'true' && needs.write.outputs.published_sha != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check digest formatting, publication and receipt controls offline
+        run: python -m unittest test_weekly_reads_digest
+      - name: Verify the live Weekly Studies edition, then send once
+        env:
+          WEEKLY_EDITION: ${{ needs.write.outputs.edition_week }}
+          WEEKLY_ARCHIVE_SHA: ${{ needs.write.outputs.published_sha }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          git config user.name "Akshay Kumar Kothari"
+          git config user.email "265732525+caakshayk1-boop@users.noreply.github.com"
+          python weekly_reads_digest.py --week "$WEEKLY_EDITION" --published-sha "$WEEKLY_ARCHIVE_SHA" --wait-seconds 6000
