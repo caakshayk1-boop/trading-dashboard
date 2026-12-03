@@ -2,9 +2,11 @@
 import copy
 import json
 import unittest
+from datetime import datetime, timezone
 from unittest.mock import Mock, patch
 
 import weekly_reads_digest as d
+import weekly_spotlight as producer
 
 
 WEEK = "2026-12-05"
@@ -189,6 +191,40 @@ class Tests(unittest.TestCase):
             store.save(expected, written)
         store.path.write_text.assert_not_called()
         store.git.assert_not_called()
+
+    def test_producer_to_public_alpha_to_delivery_is_compatible_offline(self):
+        previous, ed, _ = cases(False)
+        ed["studies"][0]["sym"] = "LONGFORM"
+        ed["studies"][0]["review"] = {"status": "machine_checked"}
+        ed["edition_sha256"] = producer.digest({k: v for k, v in ed.items() if k != "edition_sha256"})
+        filing = {"title": "Fictional issuer filing", "url": "https://issuer.site/research/filing.pdf#page=4"}
+        sources = [{**filing, "kind": "issuer-filing", "locator": "Page 4, consolidated statements"}]
+        story = {"week": WEEK, "sym": "FICT", "name": "Fictional Company", "sector": "Industrial",
+                 "title": "What changed in the filing?", "summary": "Compare the company’s revenue and cash receipts.",
+                 "metrics": [{"figure": figure, "context": context, "source": filing}
+                             for figure, context in [("₹43 cr", "Quarterly revenue"), ("+5%", "Quarterly year-on-year growth"),
+                                                     ("₹9 cr", "Half-year operating cash flow")]],
+                 "evidence": "The filing reports the two periods separately.",
+                 "counterpoint": "The balance sheet does not allocate receivables by product.",
+                 "checkpoint": {"text": "Check the next regulatory filing.", "source": filing}}
+        row = {"case": story, "primary_sources": sources,
+               "proof": {"kind": "owner-approved", "attested_by": "Fictional QA reviewer",
+                         "checked_at": "2026-12-04T12:00:00Z",
+                         "content_sha256": producer.digest({"case": story, "primary_sources": sources})}}
+        status, archive = producer.plan(previous, {"schema": producer.SCHEMA, "candidates": [row]},
+                                        datetime(2026, 12, 5, 5, tzinfo=timezone.utc))
+        self.assertEqual(status, "staged for publication")
+        card, = archive["spotlights"]
+        self.assertEqual(card["evidence_sha256"], producer.digest(row))  # Opaque published identity, not recomputed over display fields.
+        source = Mock(side_effect=[json.dumps(archive).encode(), html(ed, card)])
+        live_ed, live_card = d.verified_content(source, SHA, WEEK, 0)
+        self.assertEqual(live_card, card)
+        d.assert_same_current(archive, WEEK, live_ed["edition_sha256"], live_card["evidence_sha256"])
+        receipt_store, sender = GitMemory(), TelegramMemory([("accepted", 91)])
+        d.deliver(WEEK, SHA, live_ed["edition_sha256"], d.format_digest(live_ed, live_card), receipt_store, sender)
+        self.assertIn("spotlight-" + WEEK, sender.calls[0])
+        self.assertIn("LONGFORM", sender.calls[0])
+        self.assertEqual(len(sender.calls), 1)
 
     def test_telegram_ack_must_be_explicit_and_bound_to_existing_recipient(self):
         tg = d.Telegram("test", "-123")
