@@ -62,7 +62,7 @@ class Tests(unittest.TestCase):
         get = Mock(side_effect=[json.dumps(artifact).encode(), html(ed, spot)])
         self.assertEqual(d.verified_content(get, SHA, WEEK, 0), (ed, spot))
         self.assertEqual(get.call_args_list[0].args[0], d.PINNED_FEED.format(sha=SHA))
-        self.assertTrue(get.call_args_list[1].args[0].startswith(d.ALPHA_READS + "?"))
+        self.assertEqual(get.call_args_list[1].args[0], d.ALPHA_READS)
 
     def test_stale_edition_stale_spotlight_wrong_anchor_or_duplicate_are_not_public_proof(self):
         artifact, ed, spot = cases()
@@ -160,6 +160,8 @@ class Tests(unittest.TestCase):
     def test_fresh_main_must_still_match_public_version_and_not_be_on_hold(self):
         artifact, ed, spot = cases()
         d.assert_same_current(artifact, WEEK, ed["edition_sha256"], spot["evidence_sha256"])
+        with self.assertRaisesRegex(d.Held, "unique current edition"):
+            d.assert_same_current({**artifact, "editions": [ed, copy.deepcopy(ed)]}, WEEK, ed["edition_sha256"], spot["evidence_sha256"])
         with self.assertRaisesRegex(d.Held, "no longer carries"):
             d.assert_same_current(artifact, WEEK, ed["edition_sha256"], "b" * 64)
         ed["studies"][0]["review"] = {"status": "under_review", "editorial_hold": True}

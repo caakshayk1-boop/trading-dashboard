@@ -80,7 +80,8 @@ jobs:
 
       - name: Stage the weekly Research Spotlight when verified evidence qualifies
         env:
-          ALLOW_INDEPENDENT_VERIFICATION: ${{ vars.SPOTLIGHT_ALLOW_INDEPENDENT_VERIFICATION }}
+          # Verified evidence may qualify automatically. Set the repository variable to '0' to require owner approval.
+          ALLOW_INDEPENDENT_VERIFICATION: ${{ vars.SPOTLIGHT_ALLOW_INDEPENDENT_VERIFICATION || '1' }}
         run: |
           args=()
           if [ "${ALLOW_INDEPENDENT_VERIFICATION:-}" = 1 ]; then

@@ -61,6 +61,8 @@ def selected(archive: dict, week: str):
     editions = archive.get("editions")
     if archive.get("ok") is not True or not isinstance(editions, list) or not editions:
         raise Held("published archive has no current edition")
+    if sum(isinstance(e, dict) and e.get("week") == week for e in editions) != 1:
+        raise Held("published archive does not identify one unique current edition")
     edition = editions[0]
     if not isinstance(edition, dict) or edition.get("week") != week or not edition.get("studies"):
         raise Held("immutable archive does not name the current Saturday edition")
@@ -131,11 +133,10 @@ def verified_content(get: Callable, sha: str, week: str, wait: int, *, monotonic
         raise Held("the exact pushed archive was not publicly readable")
     edition, spotlight = selected(json.loads(fixed), week)
     stop = monotonic() + wait
-    # Signal an ordinary cache revalidation and isolate this immutable check
-    # from cached pages fetched by earlier attempts/editions.
-    check = ALPHA_READS + "?weekly_digest_check=" + edition["edition_sha256"][:16]
+    # Revalidate the canonical URL readers will actually land on, not a
+    # query-string variant that could be ahead of an edge-cached public page.
     while True:
-        html = get(check, limit=3_000_000)
+        html = get(ALPHA_READS, limit=3_000_000)
         if html and public_matches(html.decode("utf-8", errors="strict"), edition, spotlight):
             return edition, spotlight
         delay = min(30, stop - monotonic())
