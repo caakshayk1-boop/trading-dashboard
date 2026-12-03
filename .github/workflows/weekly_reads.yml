@@ -22,11 +22,6 @@ on:
   schedule:
     - cron: '30 2 * * 6'
   workflow_dispatch:
-    inputs:
-      force:
-        description: 'Rewrite this week even if it already exists'
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -37,6 +32,7 @@ concurrency:
 
 jobs:
   write:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -73,27 +69,48 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL_READS }}
-          FORCE_REWRITE: ${{ inputs.force && '1' || '' }}
-          # The digest goes out from the same step that writes the edition, so
-          # the bot can never announce a week the file does not contain. It
-          # fires only on a NEWLY written edition — a re-run returns early.
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python weekly_reads.py
 
+      - name: Check the Spotlight publication gate offline
+        run: python -m unittest test_weekly_spotlight
+
+      - name: Stage the weekly Research Spotlight when verified evidence qualifies
+        env:
+          ALLOW_INDEPENDENT_VERIFICATION: ${{ vars.SPOTLIGHT_ALLOW_INDEPENDENT_VERIFICATION }}
+        run: |
+          args=()
+          if [ "${ALLOW_INDEPENDENT_VERIFICATION:-}" = 1 ]; then
+            args+=(--allow-independent-verification)
+          fi
+          python weekly_spotlight.py "${args[@]}"
+
       - name: Commit the edition
+        id: commit
         run: |
           git config user.name  "Akshay Kumar Kothari"
           git config user.email "265732525+caakshayk1-boop@users.noreply.github.com"
           git add docs/weekly_reads.json
           git diff --staged --quiet && echo "nothing new" && exit 0
+          git show HEAD:docs/weekly_reads.json > /tmp/weekly-reads-before.json
           python - <<'PY'
-          import json, pathlib
-          d = json.loads(pathlib.Path("docs/weekly_reads.json").read_text())
-          e = (d.get("editions") or [{}])[0]
-          names = ", ".join(s["sym"] for s in e.get("studies") or [])
-          pathlib.Path("/tmp/msg").write_text(
-              f"data: weekly reads {e.get('week')} — {names} [skip ci]")
+          import json, os, pathlib
+          def read(name):
+              return json.loads(pathlib.Path(name).read_text(encoding="utf-8"))
+          old = read("/tmp/weekly-reads-before.json")
+          new = read("docs/weekly_reads.json")
+          editions = new["editions"]
+          week = editions[0]["week"]
+          changed = (sum(e.get("week") == week for e in editions) == 1
+                     and not any(e.get("week") == week for e in old["editions"]))
+          if changed:
+              names = ", ".join(s["sym"] for s in editions[0].get("studies") or [])
+              message = f"data: weekly reads {week} — {names} [skip ci]"
+          else:
+              message = f"data: weekly research Spotlight {week} [skip ci]"
+          pathlib.Path("/tmp/weekly-reads-message").write_text(message, encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"edition_week={week}\nedition_changed={str(changed).lower()}\n")
           PY
-          git commit -F /tmp/msg
-          git push
+          git commit -F /tmp/weekly-reads-message
+          git push origin HEAD:refs/heads/main
+          echo "published_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

@@ -46,6 +46,8 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
+from weekly_spotlight import digest as edition_digest, read_json, write_atomic
+
 log = logging.getLogger("weekly_reads")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
@@ -648,7 +650,7 @@ def review_published(path: Path = None) -> int:
     reasons, and logged once in the edition file's corrections list. Nothing is deleted and no prose is rewritten here:
     a correction is a new, versioned study, never an edit in place."""
     path = path or OUT
-    d = json.loads(path.read_text())
+    d = read_json(path)
     today = date.today().isoformat()
     corr = d.get("corrections") or []
     logged = {(c.get("week"), c.get("sym")) for c in corr}
@@ -681,7 +683,7 @@ def review_published(path: Path = None) -> int:
                     logged.add(key)
                     changed = True
     if changed:
-        path.write_text(json.dumps(d, indent=2), encoding="utf-8")
+        write_atomic(path, d)
     log.info(f"review: preserved {kept} existing holds, placed {added} new holds")
     return 0
 
@@ -877,16 +879,23 @@ def main() -> int:
     archive = {"editions": []}
     if OUT.exists():
         try:
-            archive = json.loads(OUT.read_text()) or archive
-        except Exception as e:                           # noqa: BLE001
-            log.warning(f"archive unreadable ({e}) — starting a new one")
+            archive = read_json(OUT)
+            if not isinstance(archive, dict) or not isinstance(archive.get("editions"), list):
+                raise ValueError("invalid edition list")
+            if any(not isinstance(e, dict) for e in archive["editions"]):
+                raise ValueError("invalid edition record")
+            if not isinstance(archive.get("spotlights", []), list):
+                raise ValueError("invalid Spotlight archive")
+        except (OSError, ValueError) as e:
+            log.error(f"archive unreadable ({e}) — refusing to replace it")
+            return 1
 
-    editions = archive.get("editions") or []
+    editions = archive["editions"]
     week = saturday_of(date.today())
     wk = week.isoformat()
 
-    if any(e.get("week") == wk for e in editions) and not os.environ.get("FORCE_REWRITE"):
-        log.info(f"edition for {wk} already written — nothing to do")
+    if any(e.get("week") == wk for e in editions):
+        log.info(f"edition for {wk} already written — append-only archive, nothing to do")
         return 0
 
     recent = set()
@@ -908,15 +917,18 @@ def main() -> int:
         log.error("no studies written")
         return 1
 
-    editions.insert(0, {
+    new_edition = {
         "week": wk,
         "written_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "studies": studies,
-    })
+    }
+    new_edition["edition_sha256"] = edition_digest(new_edition)
+    editions.insert(0, new_edition)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     kept = editions[:80]                 # roughly eighteen months of weekends
     weeks = {e.get("week") for e in kept}
     OUT.write_text(json.dumps({
+        **archive,
         "ok": True,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "cooldown_weeks": COOLDOWN_WEEKS,
@@ -926,10 +938,8 @@ def main() -> int:
     }, indent=2), encoding="utf-8")
     log.info(f"wrote {len(studies)} studies for {wk} to {OUT}")
 
-    # The digest goes out only for a NEWLY written edition. A re-run that
-    # finds the week already done returns above, so the bot cannot send the
-    # same Saturday twice.
-    send_to_telegram(editions[0])
+    # Publication and any digest delivery are separate. A local staged edition
+    # is not public yet; this writer never sends.
     return 0
 
 
