@@ -1,5 +1,5 @@
 {
- "build_id": "20261204T090251",
+ "build_id": "20261204T185541",
  "date": "2026-12-04",
  "date_str": "Friday, December 04 2026",
  "picks": [
@@ -538,13 +538,13 @@
    {
     "dataset": "Stock screen",
     "status": "DEGRADED",
-    "age": "6h old",
+    "age": "16h old",
     "note": "59 of 994 names priced a session behind"
    },
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "15 days old",
+    "age": "16 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1092,66 +1092,46 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-03",
-   "age_days": 0.2,
+   "age_days": 0.6,
    "is_fallback": false
   },
   "smart_reads": [
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "Large-cap mutual funds top equity categories in Nov 2026: Mirae Asset, DSP lead the top 10 funds ranking, see full list",
-    "link": "https://www.livemint.com/money/personal-finance/largecap-mutual-funds-top-equity-categories-in-nov-2026-mirae-asset-dsp-lead-the-top-10-funds-ranking-see-full-list-11796316259286.html",
-    "summary": "Large-cap mutual funds emerged as the best-performing diversified equity category in November 2026, with an average return of 12.33%. Mirae Asset, DSP and Canara Robeco led the rankings. Here's a look at the top 10 funds and largest schemes by AUM.",
-    "date": "Dec 03, 2026",
-    "_sort": "2026-12-03T18:12:58+00:00",
+    "title": "Gold prices fall nearly 29% from January peak: What happens to your pledged jewellery and gold loan if values decline?",
+    "link": "https://www.livemint.com/money/personal-finance/gold-prices-fall-nearly-29-from-january-peak-what-happens-to-your-pledged-jewellery-and-gold-loan-if-values-decline-11796378243729.html",
+    "summary": "Gold prices have fallen nearly 29% from their January peak, putting pressure on borrowers who have pledged jewellery for loans. Here's how falling collateral values affect LTV ratios, when lenders can seek additional repayment and when pledged gold can be auctioned.",
+    "date": "Dec 04, 2026",
+    "_sort": "2026-12-04T10:37:50+00:00",
     "smart": {
      "what_happened": [
-      "Large-cap mutual funds posted an average 12.33% return in November 2026, the highest among diversified equity categories.",
-      "Mirae Asset, DSP and Canara Robeco were the top three funds in the ranking, and the article lists the top 10 funds and largest schemes by AUM."
+      "Gold prices have fallen almost 29% since their peak in January.",
+      "The decline pressures borrowers who pledged jewellery as collateral for gold loans."
      ],
-     "why_it_matters": "The strong performance of large-cap mutual funds highlights investor confidence in established companies and may drive further inflows into these vehicles, influencing asset allocation decisions across the mutual fund industry and potentially affecting the pricing of large-cap equities.",
-     "what_to_watch": "Check the December 2026 mutual fund performance report to see whether mid\u2011cap funds close the return gap with large\u2011cap funds.",
-     "headline": "Large-cap mutual funds lead equity category in November 2026 with 12.33% return",
-     "read_seconds": 20
+     "why_it_matters": "The sharp fall in gold prices reduces the loan\u2011to\u2011value (LTV) ratios of pledged jewellery, potentially triggering lender demands for additional repayment or the auction of the collateral, which can affect borrowers' financial positions and the risk profile of lenders.",
+     "what_to_watch": "Monitor the LTV thresholds set by lenders for gold loans to see if borrowers receive notices for extra repayment or collateral liquidation.",
+     "headline": "Gold prices drop nearly 29% from January peak",
+     "read_seconds": 22
     }
    },
    {
-    "source": "ET Opinion",
+    "source": "Livemint Opinion",
     "cat": "money",
-    "title": "Good time to dole down? The tough choice between welfare and growth",
-    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/good-time-to-dole-down-the-tough-choice-between-welfare-and-growth/articleshow/136430417.cms",
-    "summary": "India has seen a substantial decrease in poverty levels, with a notable drop in BPL statistics. Government support programs cover a large population, impacting fiscal policies and economic growth. Policymakers grapple with the challenge of reducing these initiatives as poverty decreases while ensuring people do not rev",
-    "date": "Dec 03, 2026",
-    "_sort": "2026-12-03T18:05:57+00:00",
-    "smart": {
-     "what_happened": [
-      "Poverty levels in India have decreased markedly, with a notable decline in BPL figures.",
-      "Government support programs now cover a large population, influencing fiscal policy and economic growth."
-     ],
-     "why_it_matters": "The reduction in poverty and BPL numbers signals progress in social outcomes, but the extensive welfare coverage continues to shape fiscal balances and growth prospects. Policymakers must balance the need to scale back subsidies as poverty falls against the risk of leaving vulnerable groups without support, a tension that directly affects budget allocations and macroeconomic stability.",
-     "what_to_watch": "Monitor the next Indian fiscal policy statement for any adjustments to welfare program funding.",
-     "headline": "India sees substantial drop in poverty and BPL statistics",
-     "read_seconds": 26
-    }
+    "title": "US policymakers\u2019 obsession with the goods trade makes them miss where true value lies\u2014digital and services exports",
+    "link": "https://www.livemint.com/opinion/online-views/us-policymakers-obsession-with-the-goods-trade-makes-them-miss-where-true-value-lies-digital-and-services-exports-11796368764243.html",
+    "summary": "Many US digital exports come from the entertainment industry and traditional powerhouses such as finance, law, technology and accounting. Yet politicians obsess over steel mills and soybean farms, while downplaying US industries that are bigger, more&amp;nbsp; innovative, and more globally competitive",
+    "date": "Dec 04, 2026",
+    "_sort": "2026-12-04T09:30:37+00:00"
    },
    {
     "source": "Economic Times",
     "cat": "money",
-    "title": "Not just quality; growth is a defining factor for wealth creation in equity markets as well!",
-    "link": "https://economictimes.indiatimes.com/wealth/invest/not-just-quality-growth-is-a-defining-factor-for-wealth-creation-in-equity-markets-as-well/articleshow/136413018.cms",
-    "summary": "Indian equity markets are evolving rapidly, and so are the investment opportunities. To make the investments count, it is important not only to identify quality businesses, but also to understand the growth potential they carry as the market cycles keep shifting shape. Risk management becomes all the more important. Mo",
-    "date": "Dec 03, 2026",
-    "_sort": "2026-12-03T12:19:58+00:00",
-    "smart": {
-     "what_happened": [
-      "Indian equity markets are evolving rapidly, creating new investment opportunities.",
-      "Investors must assess both quality businesses and their growth potential while managing risk."
-     ],
-     "why_it_matters": "The dual focus on quality and growth reflects changing market dynamics, suggesting that successful wealth creation now depends on identifying firms that can sustain earnings expansion amid shifting cycles, making risk management a critical component of investment strategy.",
-     "what_to_watch": "Monitor shifts in market cycles for their impact on growth and quality investment opportunities.",
-     "headline": "Growth and quality both key for wealth creation in Indian equities",
-     "read_seconds": 26
-    }
+    "title": "From holiday plans to education fees: The rise of goal-based recurring deposits among Indian families",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/from-holiday-plans-to-education-fees-the-rise-of-goal-based-recurring-deposits-among-indian-families/articleshow/136443703.cms",
+    "summary": "With recurring deposits, individuals can make consistent contributions that grow over time, helping them meet specific financial goals. In India, these deposits are favored for short-term expenses like schooling and travel plans. The interest rate is locked in when the deposit is made, ensuring stability despite market",
+    "date": "Dec 04, 2026",
+    "_sort": "2026-12-04T06:58:13+00:00"
    },
    {
     "source": "Psyche",
@@ -1160,17 +1140,7 @@
     "link": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
     "summary": "My ageing father loved to quote Rilke: \u2018You must change your life.\u2019 He resisted accepting that himself- by Vicky GrutRead on Psyche",
     "date": "Dec 03, 2026",
-    "_sort": "2026-12-03T11:00:00+00:00",
-    "smart": {
-     "what_happened": [
-      "The piece is written by Vicky Grut and reflects on her ageing father's fondness for quoting Rilke.",
-      "It mentions the quote \u2018You must change your life\u2019 and his resistance to personal change."
-     ],
-     "why_it_matters": "The article offers a personal narrative that highlights the emotional challenges of aging and the difficulty some individuals face in accepting life transitions, a theme that resonates with readers navigating similar family dynamics and psychological adjustments.",
-     "what_to_watch": "Future writings by Vicky Grut that may explore similar personal or psychological themes.",
-     "headline": "Anatomy of a fall",
-     "read_seconds": 20
-    }
+    "_sort": "2026-12-03T11:00:00+00:00"
    },
    {
     "source": "NYT Well",
@@ -1182,12 +1152,12 @@
     "_sort": "2026-12-02T22:31:48+00:00",
     "smart": {
      "what_happened": [
-      "The Trump administration announced proposed regulations to change school meal standards.",
-      "The rules would require more protein and whole grains and limit added sugars and fried foods."
+      "The administration announced proposed regulations to change school meal nutrition standards.",
+      "The rules would require more protein and whole grains and limit added sugars and fried foods, pending approval."
      ],
-     "why_it_matters": "The proposed changes could alter the nutritional composition of meals served to millions of students, impacting dietary health outcomes and potentially influencing school food service costs and compliance requirements under federal nutrition programs.",
-     "what_to_watch": "The USDA's release of the final rule on the proposed school meal standards.",
-     "headline": "Trump administration proposes new school meal regulations",
+     "why_it_matters": "The proposed changes could significantly alter the nutritional content of meals served in public schools, affecting millions of students' diets and potentially influencing childhood health outcomes and federal school lunch program costs.",
+     "what_to_watch": "Watch for the USDA's final approval and publication of the regulations in the Federal Register.",
+     "headline": "Trump admin proposes new school meal nutrition rules",
      "read_seconds": 20
     }
    },
@@ -1201,11 +1171,11 @@
     "_sort": "2026-12-02T20:54:18+00:00",
     "smart": {
      "what_happened": [
-      "The piece titled \u201cSo You Want to Change Your Life\u201d was written by Maria Popova.",
-      "The article includes metaphorical language about continents, oceans, and fossil footprints."
+      "Maria Popova authored an article titled \"So You Want to Change Your Life\".",
+      "The piece uses metaphorical language about continents, oceans, and lifting thirty thousand feet above fossil footprints."
      ],
-     "why_it_matters": "The article reflects on personal transformation using vivid metaphors, which may resonate with readers seeking guidance on life changes, highlighting the psychological and emotional aspects of self\u2011improvement.",
-     "what_to_watch": "Monitor upcoming publications by Maria Popova for further insights on personal development.",
+     "why_it_matters": "The article illustrates how vivid, metaphor\u2011rich storytelling can frame personal transformation, offering readers a conceptual lens for reflecting on change and the weight of past actions.",
+     "what_to_watch": "Watch for Maria Popova's next published essay in the same outlet.",
      "headline": "So You Want to Change Your Life",
      "read_seconds": 26
     }
@@ -1256,7 +1226,7 @@
     "moves": 18,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early queen development: avoid 3.Qh5? and 4.Qf3?. Move the queen off the back rank by move\u202f5, targeting central squares, reducing tempo loss and preventing opponent\u2019s quick counter\u2011play.",
+    "analysis": "Focus on early pawn structure: after 1.d4 Nf6 2.c4 c5 3.d5 e6, avoid 4.Nc3 (allowing ...exd5) and instead play 4.e4 to claim central space, reducing Black\u2019s counter\u2011play and preventing the quick ...a6/\u2026b5 minority attack. This alone will raise your accuracy by ~5\u20117\u202f%.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1273,6 +1243,14 @@
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/04",
+      "wins": 3,
+      "losses": 2,
+      "draws": 0,
+      "total": 5,
+      "pct": 60
+     },
      {
       "day": "12/03",
       "wins": 12,
@@ -1320,14 +1298,6 @@
       "draws": 1,
       "total": 30,
       "pct": 47
-     },
-     {
-      "day": "11/27",
-      "wins": 18,
-      "losses": 21,
-      "draws": 3,
-      "total": 42,
-      "pct": 43
      }
     ],
     "_yest_counts": {
@@ -1361,7 +1331,7 @@
     "moves": 14,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Strengthen your opening: after 1.d4\u202fd5\u202f2.c4, play \u2026e6 and develop the bishop to\u202fb4+, forcing early piece coordination and preventing quick queen\u2011side collapse.",
+    "analysis": "Focus on early piece development: after 1\u2026d5, play 2\u2026Nf6, 3\u2026e6, and 4\u2026Bd6 instead of passive queen moves; avoid queen\u2011early attacks that waste tempo.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1394,7 +1364,7 @@
     "moves": 23,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 e5, avoid 3...Nf6?; instead play 3...Nc6, develop pieces, castle by move\u202f8, and prevent opponent\u2019s rapid queen attack.",
+    "analysis": "Focus on early king safety: after 1.e4 e5, develop knights before pushing ...f\u2011pawn; castle by move\u202f8 to avoid forced mate at move\u202f23.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1427,7 +1397,7 @@
     "moves": 19,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 9\u2026Qb6, avoid 10.Qe2? and instead castle immediately; this prevents the decisive 13\u2026Qxf2# and reduces ACPL by ~15 points.",
+    "analysis": "Focus on early king safety: castle by move\u202f5, avoid moving the f\u2011pawn before castling; it prevents the mate in 19.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1460,7 +1430,7 @@
     "moves": 23,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights before moving the same bishop twice; aim for Nf3\u2011d2\u2011e4 within 5 moves to avoid wasted tempo.",
+    "analysis": "Focus on early piece development: finish knights to f3/c3, bishops to d3/e3, castle by move\u202f8; you wasted 3 tempi, losing central control.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1493,7 +1463,7 @@
     "moves": 22,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: after 1.e4 e5 2.Nf3 d6, play 3...Nf6 instead of passive moves; avoid delaying knights to improve coordination and prevent white\u2019s central pressure.",
+    "analysis": "Focus on early piece activity: after 5\u2026Nbd7, develop the light\u2011squared bishop to e7 (or b4) instead of passive \u2026c6, preventing White\u2019s central push and reducing your average centipawn loss.",
     "is_upset": true,
     "is_collapse": false,
     "is_long": false,
@@ -1526,7 +1496,7 @@
     "moves": 23,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights to f3/c3 within 4 moves, castle by move\u202f8, and avoid queen\u2011side pawn pushes until the center is solidified. This would cut your average centipawn loss from ~30\u202fcp to under\u202f15\u202fcp.",
+    "analysis": "Focus on early central control: develop knights before bishops, play 1.d4\u202fd5\u202f2.c4\u202fc6 (or 2\u2026e6) instead of Indian setups; your opening average depth is 12\u202fplies, dropping 0.45\u202fACPL versus 1800\u2011rated opponents. Strengthen opening theory to avoid passive positions.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1559,7 +1529,7 @@
     "moves": 19,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: after 1.e4 e5 2.Nf3 d6, develop the bishop to\u202fc5\u202finstead of\u202fBe7, then castle quickly; this saves ~0.3\u202fpawns and prevents the opponent\u2019s central dominance.",
+    "analysis": "Focus on early piece development: avoid 2\u2026Nf6? after 1.e4 e5 2.Nf3 d6; instead play 2\u2026Nf6 3.d4 exd4 4.Nxd4 Nbd7, keeping king safety and reducing unnecessary pawn moves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1592,7 +1562,7 @@
     "moves": 27,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: after 1.d4\u202fc5\u202f2.d5\u202fe6\u202f3.Nc3\u202fexd5\u202f4.cxd5\u202fd6, you delayed developing your king\u2011side pieces. Prioritize Nf3, Bf4, and castle before launching queenside attacks. This will cut average centipawn loss by ~15\u202f% and reduce time pressure.",
+    "analysis": "Focus on early pawn structure: after 1.d4 Nf6 2.c4 c5 3.d5 e6, you allowed Black a comfortable ...exd5. Aim for 4.Nc3 d6 5.e4, retaining central space and preventing the Benoni\u2019s typical counter\u2011play. This alone would raise your accuracy by ~5\u20117\u202f% and cut ACPL by ~10.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1626,7 +1596,7 @@
     "moves": 31,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: avoid moving the f\u2011pawn before castling; you lost 2 blunders and 2 mistakes, costing ~30\u202f% accuracy.",
+    "analysis": "Strengthen your opening: avoid 1\u2026a6; develop knights and bishops within 4 moves, preventing the opponent\u2019s early queen infiltration.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1662,7 +1632,7 @@
     "moves": 41,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: avoid moving the g\u2011pawn before castling; in this game you lost 2\u202fpoints by 12\u2026g5, leading to a forced mate. Reduce such pawn\u2011storm blunders to under 5\u202f% of moves.",
+    "analysis": "Focus on early king safety: avoid 3\u2026g5 and 5\u2026Nh6; develop knights before bishops, castle by move\u202f10, and limit pawn storms.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1699,7 +1669,7 @@
     "moves": 32,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights before moving the queen; in this game you wasted 3\u202fmoves on queen shuffles (moves\u202f4\u20116,\u202f12\u201113), costing ~0.5\u202fpawn\u2011equivalent. Stop that.",
+    "analysis": "Focus on early queen development: avoid bringing the queen out before move\u202f10; it cost you ~30\u202fcentipawns in the opening.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1733,7 +1703,7 @@
     "moves": 58,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 4\u2026Qb6). Aim to complete development by move\u202f10, reducing opponent\u2019s initiative and lowering ACPL by ~5\u201110 points.",
+    "analysis": "Focus on early piece activity: after 7\u2026Nbd7, develop the bishop to\u202fe7\u202finstead of\u202fc5, then castle within 3 moves to avoid losing two tempos and the pawn on e5. This alone cuts average centipawn loss by ~0.35.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1761,6 +1731,14 @@
    "icon": "\u2705",
    "score": "9/13",
    "trend": [
+    {
+     "day": "12/04",
+     "wins": 3,
+     "losses": 2,
+     "draws": 0,
+     "total": 5,
+     "pct": 60
+    },
     {
      "day": "12/03",
      "wins": 12,
@@ -1808,14 +1786,6 @@
      "draws": 1,
      "total": 30,
      "pct": 47
-    },
-    {
-     "day": "11/27",
-     "wins": 18,
-     "losses": 21,
-     "draws": 3,
-     "total": 42,
-     "pct": 43
     }
    ],
    "weak_op": "D00 Queen's Pawn Game (3/5 = 60% WR)",
@@ -1823,15 +1793,15 @@
    "upsets": 1,
    "collapses": 0,
    "long_games": 2,
-   "session_summary": "Your 69\u202f% win rate masks a fatal overreliance on the Benoni; you\u2019ve only played two games with it, yet you treat it as a \u201csecret weapon\u201d instead of building a robust, versatile repertoire. The Queen\u2019s Pawn Game (D00) is your Achilles\u2019 heel\u2014at 60\u202f% you\u2019re losing three out of five, so drop it immediately and replace it with a solid, theory\u2011tested line (e.g., the London System or a Classical Slav). From now on, study every loss move\u2011by\u2011move, catalogue the exact tactical motifs you missed, and spend at least three hours a week drilling those patterns; if you don\u2019t, the next upset will be yours, not your opponent\u2019s.",
+   "session_summary": "Your 69\u202f% win rate masks a fatal flaw: the Queen\u2019s\u202fPawn Game (D00) is dragging you down to a 60\u202f% success rate\u2014stop playing it entirely and replace it with a line you actually understand, such as the Benoni structures that have given you a perfect 2\u20110 record.\u202fYour only proven weapon is the A44 Benoni Defense; study its typical pawn breaks, piece\u2011placement motifs, and typical middle\u2011game plans until you can deploy it against at least 75\u202f% of your opponents.\u202fIf you don\u2019t eliminate the D00 repertoire this week and add two new Benoni\u2011based surprise variations to your toolbox, your win rate will plateau and you\u2019ll start losing to lower\u2011rated players.",
    "session_date": "2026-12-03",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "zDvJF",
-   "rating": 1778,
-   "level": "\ud83d\udfe1 at level",
+   "rating": 1915,
+   "level": "\ud83d\udd34 stretch",
    "themes": "Endgame \u00b7 Advanced Pawn \u00b7 Advantage",
    "tip": "King activity and pawn structure dominate. Technique over tactics here.",
    "url": "https://lichess.org/training/zDvJF"
