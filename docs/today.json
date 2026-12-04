@@ -1,5 +1,5 @@
 {
- "build_id": "20261204T052122",
+ "build_id": "20261204T090251",
  "date": "2026-12-04",
  "date_str": "Friday, December 04 2026",
  "picks": [
@@ -538,7 +538,7 @@
    {
     "dataset": "Stock screen",
     "status": "DEGRADED",
-    "age": "2h old",
+    "age": "6h old",
     "note": "59 of 994 names priced a session behind"
    },
    {
@@ -551,25 +551,25 @@
  },
  "desk": {
   "chess": {
-   "title": "Tactics: Discovered Attack",
-   "body": "Moving one piece reveals an attack from another. The moved piece itself may also attack something. Discovered checks are devastating \u2014 the opponent must deal with the check while you capture elsewhere. Pattern: move a blocking piece with tempo, reveal a rook/bishop attack. Double attacks are impossible to fully defend.",
-   "index": 7,
+   "title": "Endgame: King Activity",
+   "body": "In the endgame, the king becomes a fighting piece. Centralise your king immediately. A king on e4 controls d3, d4, d5, e3, e5, f3, f4, f5 \u2014 8 squares. A king on a1 controls only 3. Rule: when queens are off the board, march your king to the centre. Opposition matters: two kings facing each other, one move apart \u2014 the side NOT to move has the opposition.",
+   "index": 8,
    "total": 20
   },
   "wisdom": {
-   "title": "Financial Peace = Emotional Peace",
-   "body": "Money stress is the #1 relationship killer. Getting to AED 30K/month isn't just ambition \u2014 it's removing a major source of family stress. Every step toward financial stability is a step toward being a calmer, more present parent and partner. The job hunt matters. The income matters. It's not selfish. It's foundational.",
-   "index": 9,
+   "title": "The Long Game of Parenting",
+   "body": "You won't remember 2026 as a year. You'll remember it as the year your daughter started talking, your first steps in Dubai, the grind that changed everything. Keep a journal. Even one line per day. In 10 years, you'll read it and understand why it was worth it.",
+   "index": 10,
    "total": 18
   },
   "book": {
    "book": "Zero to One",
    "author": "Peter Thiel",
-   "chapter": "Competition Is for Losers",
-   "lesson": "Thiel's most contrarian idea: competition is not virtuous. Monopoly is. Competitive markets destroy profit margins as businesses race to the bottom on price. A monopoly earns outsized profits because it has no competition. Google has 90%+ search market share and 25%+ net margins. A restaurant in a crowded market has 5% margins. Thiel argues: don't compete. Create something so different that you have no competition. Ask not 'how do I beat my competitors?' but 'how do I build something where there are no competitors?'",
-   "key_quote": "If you are competing, you are not monopolising. If you are not monopolising, you are not building a truly great business.",
-   "action": "Ask about your current work or business: who are my direct competitors? If you have many, that's a warning sign. Find the niche where you can be the only one.",
-   "index": 9,
+   "chapter": "Secrets: What Truth Do Very Few People Agree With You On?",
+   "lesson": "Every great business is built on a secret \u2014 a truth that most people don't see or believe yet. PayPal's secret: people would use the internet for payments before the internet was trusted. Airbnb's secret: people would stay in strangers' homes. Tesla's secret: electric cars could be desirable, not just practical. Thiel's question for every entrepreneur: 'What important truth do very few people agree with you on?' This is the diagnostic for whether you're building something genuinely new or just another incremental improvement on an existing idea.",
+   "key_quote": "The best companies are built on secrets. Secrets require that you do the uncomfortable work of thinking differently from the crowd.",
+   "action": "Write down one belief you hold about your industry or career that most people in your field would disagree with. Is there a business or career opportunity hidden in that belief?",
+   "index": 10,
    "total": 48,
    "crux": [
     "Progress is either 0\u21921 (new things) or 1\u2192n (copying). Copying does not create new value.",
@@ -606,102 +606,102 @@
   },
   "way": {
    "minimalism": {
-    "title": "The Deathbed Filter",
-    "body": "Nobody has ever wished for a larger television. Possessions almost never make the list of what mattered. Use that as a purchasing filter while there is still time to act on it.",
-    "action": "Name three things that would make your list. Spend accordingly.",
-    "index": 19,
+    "title": "Maintenance Is The Tell",
+    "body": "If you own more than you can maintain, you do not own it \u2014 you are storing it on its way to landfill. Count what you actually maintain.",
+    "action": "Identify one thing you own but never maintain. Decide: maintain it or release it.",
+    "index": 20,
     "total": 20,
     "label": "Minimalism"
    },
    "etiquette": {
-    "title": "Never Be The Loudest In The Room",
-    "body": "Volume signals insecurity, not authority. The person everyone leans in to hear holds the room. Competence rarely needs amplification.",
-    "action": "In your next meeting, speak one notch quieter than feels natural.",
-    "index": 5,
+    "title": "Praise Publicly, Correct Privately",
+    "body": "Reverse it and you buy resentment that outlasts the correction by years. This costs nothing and is violated constantly.",
+    "action": "Send one specific public thank-you today. Not generic \u2014 specific.",
+    "index": 6,
     "total": 20,
     "label": "Etiquette"
    },
    "stillness": {
-    "title": "Eat One Meal In Silence",
-    "body": "No phone, no screen, no conversation. Taste the food. Most meals are consumed while attention is elsewhere, which is why they satisfy so little.",
-    "action": "One meal today, fully attended.",
-    "index": 3,
+    "title": "Walk Without Input",
+    "body": "No podcast, no music, no call. Boredom is the raw material of original thought, and it has been almost entirely eliminated from modern life.",
+    "action": "Twenty minutes of walking with nothing in your ears.",
+    "index": 4,
     "total": 20,
     "label": "Stillness"
    },
    "model": {
-    "title": "Sunk Cost",
-    "body": "Money and time already spent are gone and should not influence the next decision. The only question is the value from here forward.",
-    "action": "Name one commitment you continue solely because of what it has already cost.",
-    "index": 15,
+    "title": "Pareto Principle",
+    "body": "80% of results come from 20% of inputs \u2014 and the distribution is often sharper than that. The work is identifying the 20%, which requires measuring rather than assuming.",
+    "action": "Find the 20% of your effort producing most of the result. Cut something from the rest.",
+    "index": 16,
     "total": 20,
     "label": "Mental Model"
    },
    "arabic": {
-    "script": "\u0639\u0641\u0648\u0627\u064b",
-    "translit": "'afwan",
-    "meaning": "You're welcome / excuse me",
-    "use": "Reply to shukran. Also used to apologise lightly or to interrupt.",
-    "index": 11,
+    "script": "\u0622\u0633\u0641",
+    "translit": "aasif",
+    "meaning": "Sorry",
+    "use": "aasifa if you are a woman. For genuine apology, not for bumping someone.",
+    "index": 12,
     "total": 30,
     "label": "Arabic"
    },
    "drill": {
-    "title": "Keyboard Only",
-    "body": "Work for ten minutes with no mouse. Excel and modelling speed is mostly navigation, and navigation is mostly shortcuts you have not learned yet.",
-    "action": "Ten minutes, mouse unplugged. Note every shortcut you had to look up.",
-    "index": 7,
+    "title": "Write The One-Line Summary",
+    "body": "Every analysis compresses to one sentence with a number in it. 'Margin fell 340bps because freight doubled.' If you cannot write that line, the analysis is not finished.",
+    "action": "Compress your most recent piece of work to one sentence with one number.",
+    "index": 8,
     "total": 20,
     "label": "Drill"
    },
    "health": {
-    "title": "Breathe Through Your Nose",
-    "body": "Nasal breathing improves oxygen uptake, filters air, and produces nitric oxide, which is a vasodilator. Mouth breathing during sleep correlates with poorer sleep quality and dental issues.",
-    "action": "Nasal-only breathing for one Zone 2 session. Pace will drop. That is the point.",
-    "index": 17,
+    "title": "Stress Is Physiological, Not Just Mental",
+    "body": "Chronic cortisol elevation drives visceral fat, impairs sleep, and suppresses immune function. The body does not distinguish financial stress from physical threat.",
+    "action": "Five minutes of slow exhale-biased breathing. Exhale twice as long as inhale.",
+    "index": 18,
     "total": 20,
     "label": "Health"
    }
   },
   "quote": {
-   "name": "Patrick Collison",
-   "quote": "Move with urgency and focus. The world rewards those who ship.",
-   "index": 82,
+   "name": "Tobi L\u00fctke",
+   "quote": "Entrepreneurship is a personal development vehicle. Build yourself, not just the company.",
+   "index": 83,
    "total": 96
   },
   "lesson": {
    "tradition": "Finance Wisdom",
-   "lesson": "Compound interest is the eighth wonder of the world. He who understands it, earns it. He who doesn't, pays it.",
-   "source": "Albert Einstein"
+   "lesson": "The stock market is a device for transferring money from the impatient to the patient.",
+   "source": "Warren Buffett"
   },
   "case": {
-   "title": "McDonald's: Real Estate, Not Burgers",
-   "story": "Ray Kroc's insight: McDonald's isn't a food company \u2014 it's a real estate company. Franchise owners pay rent on land McDonald's owns.",
-   "lesson": "The most valuable part of a business is often hidden. Always ask: what are we actually selling? Who really controls the profit pool in our industry?"
+   "title": "Infosys: The Global Delivery Model",
+   "story": "Narayana Murthy started Infosys with \u20b910,000 borrowed from his wife in 1981. Built the global delivery model \u2014 offshore talent, onshore management. Revenue: $18B+.",
+   "lesson": "Arbitrage is a legitimate business model. Take a global problem, apply local economics, execute flawlessly. Consistency beats creativity in services."
   },
   "fpna": {
-   "title": "CFO Communication",
-   "body": "Lead with the number, then variance, then reason, then action. '\u20b912Cr EBITDA, \u20b92Cr below plan, due to X, here's the fix.'",
-   "index": 14,
+   "title": "80/20 of Month-End",
+   "body": "20% of accounts drive 80% of variance. Focus commentary there. The rest is noise.",
+   "index": 15,
    "total": 20
   },
   "cfo": {
-   "title": "Power BI for Finance Leaders",
-   "body": "Build a CFO dashboard: P&L vs Budget, Cashflow waterfall, Working Capital trend, Revenue bridge. Link to ERP via DirectQuery. Refresh daily. Present this in interviews as your personal project. It shows initiative + technical skill + commercial sense.",
-   "index": 15,
+   "title": "FC Step 1: Own the Close",
+   "body": "Financial Controllers close the books \u2014 every month, clean, on time, no surprises. Speed + accuracy is the baseline. If close takes 10 days, get it to 5. Automate reconciliations. Build a close checklist and hit it every time.",
+   "index": 1,
    "total": 15
   },
   "money_hack": {
-   "title": "Tax-Loss Harvesting",
-   "body": "Book losses at year-end to offset LTCG. Reinvest post 30 days. Saves 10\u201315% tax."
+   "title": "EPF Power",
+   "body": "EPF gives 8.25% guaranteed, tax-free. Max out VPF if your employer allows."
   },
   "dubai": {
-   "title": "The IFRS 16 story they want",
-   "body": "Every UAE retail and logistics group is lease-heavy, so IFRS 16 is not a technical question \u2014 it is the whole job. Have one story ready: the portfolio size, the discount rate you used, how you handled the transition, and what broke.",
-   "targets": "If you have not run one, say so and describe the mechanics anyway. Bluffing gets caught in round two.",
-   "action_label": "Prep",
-   "action": "Write the story in 200 words. Say it out loud until it takes 90 seconds.",
-   "index": 7,
+   "title": "Recruiters worth the email",
+   "body": "Michael Page, Robert Half, Hays and Charterhouse run most of the AED 25\u201345K finance mandates. Cooper Fitch and Nathan HR sit closer to the local groups.",
+   "targets": "One consultant per firm. Four firms. Not forty applications.",
+   "action_label": "Message",
+   "action": "Two lines: what you do, what you want, salary expectation. Recruiters bin the essays.",
+   "index": 8,
    "total": 30
   },
   "daughter": {
@@ -711,7 +711,7 @@
    "band": "cruising",
    "born": "2025-12-25"
   },
-  "productivity": "Eat the frog: hardest task first, before checking any messages.",
+  "productivity": "2-minute rule: if it takes under 2 min, do it now. Don't queue it.",
   "father": [
    {
     "title": "Introduce water in an open cup",
@@ -821,8 +821,8 @@
    "week": 49,
    "year": 2026,
    "key": "2026-W49",
-   "weekday": 4,
-   "days_left": 3,
+   "weekday": 5,
+   "days_left": 2,
    "is_review_day": false
   },
   "podcasts": {
@@ -1092,7 +1092,7 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-03",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "is_fallback": false
   },
   "smart_reads": [
@@ -1106,12 +1106,12 @@
     "_sort": "2026-12-03T18:12:58+00:00",
     "smart": {
      "what_happened": [
-      "Large-cap mutual funds posted the highest average return of 12.33% among diversified equity categories in November 2026.",
-      "Mirae Asset, DSP and Canara Robeco were the leading funds in the top\u201110 ranking, with the largest schemes by AUM also listed."
+      "Large-cap mutual funds posted an average 12.33% return in November 2026, the highest among diversified equity categories.",
+      "Mirae Asset, DSP and Canara Robeco were the top three funds in the ranking, and the article lists the top 10 funds and largest schemes by AUM."
      ],
-     "why_it_matters": "The strong performance of large-cap funds signals robust investor demand for established, high\u2011market\u2011cap equities, which can influence asset allocation decisions across portfolios and may affect inflows into other equity segments. The prominence of Mirae Asset, DSP and Canara Robeco highlights the competitive advantage of firms with deep research capabilities and sizable capital bases, potentially shaping future market dynamics and fund manager market share.",
-     "what_to_watch": "The average return of large-cap mutual funds in December 2026 to see if the 12.33% performance trend continues.",
-     "headline": "Large-cap mutual funds top equity categories in Nov 2026",
+     "why_it_matters": "The strong performance of large-cap mutual funds highlights investor confidence in established companies and may drive further inflows into these vehicles, influencing asset allocation decisions across the mutual fund industry and potentially affecting the pricing of large-cap equities.",
+     "what_to_watch": "Check the December 2026 mutual fund performance report to see whether mid\u2011cap funds close the return gap with large\u2011cap funds.",
+     "headline": "Large-cap mutual funds lead equity category in November 2026 with 12.33% return",
      "read_seconds": 20
     }
    },
@@ -1125,12 +1125,12 @@
     "_sort": "2026-12-03T18:05:57+00:00",
     "smart": {
      "what_happened": [
-      "India has recorded a substantial decline in poverty, with a notable drop in BPL statistics.",
-      "Government support programmes now cover a large share of the population, influencing fiscal policy and growth prospects."
+      "Poverty levels in India have decreased markedly, with a notable decline in BPL figures.",
+      "Government support programs now cover a large population, influencing fiscal policy and economic growth."
      ],
-     "why_it_matters": "The reduction in poverty reduces the justification for expansive welfare spending, but cutting those programmes could strain fiscal balances and slow growth, placing policymakers in a dilemma between sustaining social safety nets and preserving economic momentum.",
-     "what_to_watch": "The next fiscal year's budget allocation for welfare programmes",
-     "headline": "India faces trade\u2011off between welfare cuts and economic growth",
+     "why_it_matters": "The reduction in poverty and BPL numbers signals progress in social outcomes, but the extensive welfare coverage continues to shape fiscal balances and growth prospects. Policymakers must balance the need to scale back subsidies as poverty falls against the risk of leaving vulnerable groups without support, a tension that directly affects budget allocations and macroeconomic stability.",
+     "what_to_watch": "Monitor the next Indian fiscal policy statement for any adjustments to welfare program funding.",
+     "headline": "India sees substantial drop in poverty and BPL statistics",
      "read_seconds": 26
     }
    },
@@ -1144,12 +1144,12 @@
     "_sort": "2026-12-03T12:19:58+00:00",
     "smart": {
      "what_happened": [
-      "Indian equity markets are evolving rapidly.",
-      "Investors are advised to assess both quality businesses and growth potential while managing risk."
+      "Indian equity markets are evolving rapidly, creating new investment opportunities.",
+      "Investors must assess both quality businesses and their growth potential while managing risk."
      ],
-     "why_it_matters": "The shift highlights that successful wealth creation in Indian equities now depends not only on identifying high\u2011quality companies but also on evaluating their growth prospects, making risk management a critical component of investment decisions as market cycles change.",
-     "what_to_watch": "Monitor upcoming Indian market cycle reports for changes in the balance between quality and growth emphasis.",
-     "headline": "Indian equity markets evolve, emphasizing quality and growth",
+     "why_it_matters": "The dual focus on quality and growth reflects changing market dynamics, suggesting that successful wealth creation now depends on identifying firms that can sustain earnings expansion amid shifting cycles, making risk management a critical component of investment strategy.",
+     "what_to_watch": "Monitor shifts in market cycles for their impact on growth and quality investment opportunities.",
+     "headline": "Growth and quality both key for wealth creation in Indian equities",
      "read_seconds": 26
     }
    },
@@ -1163,12 +1163,12 @@
     "_sort": "2026-12-03T11:00:00+00:00",
     "smart": {
      "what_happened": [
-      "The author notes her ageing father loved to quote Rilke\u2019s line \u201cYou must change your life.\u201d",
-      "She observes that he resisted accepting that advice for himself."
+      "The piece is written by Vicky Grut and reflects on her ageing father's fondness for quoting Rilke.",
+      "It mentions the quote \u2018You must change your life\u2019 and his resistance to personal change."
      ],
-     "why_it_matters": "The piece illustrates how personal reflections on aging and resistance to change can resonate with readers who grapple with similar familial dynamics, highlighting the emotional complexities that accompany the later stages of life.",
-     "what_to_watch": "Future articles by Vicky Grut on the Psyche platform for further personal essays.",
-     "headline": "Vicky Grut reflects on father's resistance to change",
+     "why_it_matters": "The article offers a personal narrative that highlights the emotional challenges of aging and the difficulty some individuals face in accepting life transitions, a theme that resonates with readers navigating similar family dynamics and psychological adjustments.",
+     "what_to_watch": "Future writings by Vicky Grut that may explore similar personal or psychological themes.",
+     "headline": "Anatomy of a fall",
      "read_seconds": 20
     }
    },
@@ -1182,12 +1182,12 @@
     "_sort": "2026-12-02T22:31:48+00:00",
     "smart": {
      "what_happened": [
-      "The Trump administration has drafted regulations to change school meal standards.",
-      "The proposed rules would require more protein and whole grains and limit added sugars and fried foods."
+      "The Trump administration announced proposed regulations to change school meal standards.",
+      "The rules would require more protein and whole grains and limit added sugars and fried foods."
      ],
-     "why_it_matters": "The changes could alter the nutritional content of meals served to millions of students, influencing dietary quality and health outcomes while also affecting school food service operations and federal nutrition program funding.",
-     "what_to_watch": "Watch for the USDA's final decision on the proposed school meal regulations.",
-     "headline": "Trump admin proposes new school meal nutrition rules",
+     "why_it_matters": "The proposed changes could alter the nutritional composition of meals served to millions of students, impacting dietary health outcomes and potentially influencing school food service costs and compliance requirements under federal nutrition programs.",
+     "what_to_watch": "The USDA's release of the final rule on the proposed school meal standards.",
+     "headline": "Trump administration proposes new school meal regulations",
      "read_seconds": 20
     }
    },
@@ -1201,12 +1201,12 @@
     "_sort": "2026-12-02T20:54:18+00:00",
     "smart": {
      "what_happened": [
-      "The article suggests you could put a continent between you and all you have ever been or done.",
-      "It also says you could lift off thirty thousand feet above the fossil footprints left by the mastodon of your mistakes."
+      "The piece titled \u201cSo You Want to Change Your Life\u201d was written by Maria Popova.",
+      "The article includes metaphorical language about continents, oceans, and fossil footprints."
      ],
-     "why_it_matters": "The piece uses vivid geographical and prehistoric metaphors to illustrate the magnitude of personal transformation, encouraging readers to envision large-scale shifts in perspective as a way to break from past patterns.",
-     "what_to_watch": "Future essays by Maria Popova that continue this theme of personal reinvention.",
-     "headline": "Maria Popova explores metaphorical paths to personal change",
+     "why_it_matters": "The article reflects on personal transformation using vivid metaphors, which may resonate with readers seeking guidance on life changes, highlighting the psychological and emotional aspects of self\u2011improvement.",
+     "what_to_watch": "Monitor upcoming publications by Maria Popova for further insights on personal development.",
+     "headline": "So You Want to Change Your Life",
      "read_seconds": 26
     }
    },
@@ -1256,7 +1256,7 @@
     "moves": 18,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early central control: after 1.d4\u202fc5\u202f2.d5\u202fNf6, play 3.c4 instead of 3.Nc3, preventing Black\u2019s \u2026e6\u2011d5 break and reducing tactical vulnerability.",
+    "analysis": "Focus on early queen development: avoid 3.Qh5? and 4.Qf3?. Move the queen off the back rank by move\u202f5, targeting central squares, reducing tempo loss and preventing opponent\u2019s quick counter\u2011play.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1361,7 +1361,7 @@
     "moves": 14,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.d4\u202fd5\u202f2.Nf3\u202fNf6\u202f3.c4\u202fe6\u202f4.Nc3\u202fc6\u202f5.e3\u202fBd6\u202f6.Bd3\u202fO\u2011O, you castled into a vulnerable pawn structure; instead develop pieces (\u2026Nbd7, \u2026Bb4) before committing the king, reducing tactical threats and avoiding the 14\u2011move loss.",
+    "analysis": "Strengthen your opening: after 1.d4\u202fd5\u202f2.c4, play \u2026e6 and develop the bishop to\u202fb4+, forcing early piece coordination and preventing quick queen\u2011side collapse.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1394,7 +1394,7 @@
     "moves": 23,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 e5\u202f2.Nf3 Nc6\u202f3.Bc4, develop knights before bishops\u2014play 3\u2026Nf6, castle by move\u202f8, and avoid queen\u2011side pawn pushes that expose your king. This alone cuts average centipawn loss by ~30\u202f%.",
+    "analysis": "Focus on early king safety: after 1.e4 e5, avoid 3...Nf6?; instead play 3...Nc6, develop pieces, castle by move\u202f8, and prevent opponent\u2019s rapid queen attack.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1427,7 +1427,7 @@
     "moves": 19,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: avoid moving the f\u2011pawn and exposing the diagonal; castle by move\u202f8 to prevent the 19\u2011move mate.",
+    "analysis": "Focus on early king safety: after 9\u2026Qb6, avoid 10.Qe2? and instead castle immediately; this prevents the decisive 13\u2026Qxf2# and reduces ACPL by ~15 points.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1460,7 +1460,7 @@
     "moves": 23,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights before bishops, castle by move\u202f8, and avoid queen\u2011side pawn pushes that leave the king exposed.",
+    "analysis": "Focus on early piece coordination: develop knights before moving the same bishop twice; aim for Nf3\u2011d2\u2011e4 within 5 moves to avoid wasted tempo.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1493,7 +1493,7 @@
     "moves": 22,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen; avoid 3\u2026Qb6 (move\u202f8) which wasted tempo and let White seize central control.",
+    "analysis": "Focus on early piece development: after 1.e4 e5 2.Nf3 d6, play 3...Nf6 instead of passive moves; avoid delaying knights to improve coordination and prevent white\u2019s central pressure.",
     "is_upset": true,
     "is_collapse": false,
     "is_long": false,
@@ -1526,7 +1526,7 @@
     "moves": 23,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early central control: develop knights before bishops, play 1.Nf3\u202fd5\u202f2.c4, and avoid premature queen moves that waste tempo.",
+    "analysis": "Focus on early piece coordination: develop knights to f3/c3 within 4 moves, castle by move\u202f8, and avoid queen\u2011side pawn pushes until the center is solidified. This would cut your average centipawn loss from ~30\u202fcp to under\u202f15\u202fcp.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1559,7 +1559,7 @@
     "moves": 19,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 4\u2026Qb6). Aim for \u22642\u202f% pawn\u2011structure weaknesses by move\u202f10.",
+    "analysis": "Focus on early piece activity: after 1.e4 e5 2.Nf3 d6, develop the bishop to\u202fc5\u202finstead of\u202fBe7, then castle quickly; this saves ~0.3\u202fpawns and prevents the opponent\u2019s central dominance.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1592,7 +1592,7 @@
     "moves": 27,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: after 1.d4\u202fc5\u202f2.d5\u202fe6, develop knights before pushing \u2026f5; avoid leaving d5 isolated\u2014maintain central tension to prevent opponent\u2019s decisive breakthrough.",
+    "analysis": "Focus on early pawn structure: after 1.d4\u202fc5\u202f2.d5\u202fe6\u202f3.Nc3\u202fexd5\u202f4.cxd5\u202fd6, you delayed developing your king\u2011side pieces. Prioritize Nf3, Bf4, and castle before launching queenside attacks. This will cut average centipawn loss by ~15\u202f% and reduce time pressure.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1626,7 +1626,7 @@
     "moves": 31,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Study early queen moves; avoid 1\u2026Qh4\u2011like blunders\u2014your queen was misplaced twice, costing ~30\u202f% of your accuracy. Focus on solid pawn\u2011center development.",
+    "analysis": "Focus on early king safety: avoid moving the f\u2011pawn before castling; you lost 2 blunders and 2 mistakes, costing ~30\u202f% accuracy.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1662,7 +1662,7 @@
     "moves": 41,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: avoid 7\u2026g5 and 15\u2026f5; both created weaknesses. Play 7\u2026e6, 15\u2026c6, then develop pieces, reducing blunders.",
+    "analysis": "Focus on early king safety: avoid moving the g\u2011pawn before castling; in this game you lost 2\u202fpoints by 12\u2026g5, leading to a forced mate. Reduce such pawn\u2011storm blunders to under 5\u202f% of moves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1699,7 +1699,7 @@
     "moves": 32,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights before moving the same bishop twice; aim for Nf3\u2013d2\u2013e4 within 5 moves, reducing average move\u2011time from 35\u202fs to \u226420\u202fs. This will cut your ACPL by ~10\u202fpts and prevent unnecessary queen\u2011side pawn pushes.",
+    "analysis": "Focus on early piece coordination: develop knights before moving the queen; in this game you wasted 3\u202fmoves on queen shuffles (moves\u202f4\u20116,\u202f12\u201113), costing ~0.5\u202fpawn\u2011equivalent. Stop that.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1733,7 +1733,7 @@
     "moves": 58,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early central tension: after 1.e4 e5\u202f2.Nf3 d6\u202f3.d4 exd4\u202f4.Nxd4, develop the queen\u2019s bishop to\u202fBc5\u202finstead of\u202fBe7, pressuring f2 and accelerating castling. This reduces passive maneuvering and cuts opponent\u2019s counter\u2011play, lowering your average centipawn loss by ~15\u202fpts.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 4\u2026Qb6). Aim to complete development by move\u202f10, reducing opponent\u2019s initiative and lowering ACPL by ~5\u201110 points.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1823,14 +1823,14 @@
    "upsets": 1,
    "collapses": 0,
    "long_games": 2,
-   "session_summary": "Your 69\u202f% win rate masks a fatal flaw: you keep playing the passive D00 Queen\u2019s\u202fPawn Game despite a 60\u202f% win rate that\u2019s well below your overall performance, and you never capitalize on the winning potential it offers. Switch immediately to aggressive, theory\u2011tested lines\u2014adopt the A44 Benoni structures you\u2019ve proven with (100\u202f% success) and replace every D00 move with a sharp Benoni or a well\u2011prepared d4\u2011c4\u2011e4 setup before your opponent can settle. Spend the next 48\u202fhours drilling the Benoni mainline (\u2026c5, \u2026e6, \u2026a6, \u2026b5) and scrapping the Queen\u2019s\u202fPawn Game from your repertoire, or your win rate will continue to crumble against stronger opposition.",
+   "session_summary": "Your 69\u202f% win rate masks a fatal overreliance on the Benoni; you\u2019ve only played two games with it, yet you treat it as a \u201csecret weapon\u201d instead of building a robust, versatile repertoire. The Queen\u2019s Pawn Game (D00) is your Achilles\u2019 heel\u2014at 60\u202f% you\u2019re losing three out of five, so drop it immediately and replace it with a solid, theory\u2011tested line (e.g., the London System or a Classical Slav). From now on, study every loss move\u2011by\u2011move, catalogue the exact tactical motifs you missed, and spend at least three hours a week drilling those patterns; if you don\u2019t, the next upset will be yours, not your opponent\u2019s.",
    "session_date": "2026-12-03",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "zDvJF",
-   "rating": 1513,
+   "rating": 1778,
    "level": "\ud83d\udfe1 at level",
    "themes": "Endgame \u00b7 Advanced Pawn \u00b7 Advantage",
    "tip": "King activity and pawn structure dominate. Technique over tactics here.",
