@@ -1,7 +1,7 @@
 {
- "build_id": "20261204T185541",
- "date": "2026-12-04",
- "date_str": "Friday, December 04 2026",
+ "build_id": "20261205T090222",
+ "date": "2026-12-05",
+ "date_str": "Saturday, December 05 2026",
  "picks": [
   {
    "symbol": "APP",
@@ -531,16 +531,10 @@
   ]
  },
  "data_health": {
-  "worst": "DEGRADED",
-  "current": 10,
+  "worst": "STALE",
+  "current": 11,
   "total": 12,
   "degraded": [
-   {
-    "dataset": "Stock screen",
-    "status": "DEGRADED",
-    "age": "16h old",
-    "note": "59 of 994 names priced a session behind"
-   },
    {
     "dataset": "Careers feed",
     "status": "STALE",
@@ -551,266 +545,265 @@
  },
  "desk": {
   "chess": {
-   "title": "Endgame: King Activity",
-   "body": "In the endgame, the king becomes a fighting piece. Centralise your king immediately. A king on e4 controls d3, d4, d5, e3, e5, f3, f4, f5 \u2014 8 squares. A king on a1 controls only 3. Rule: when queens are off the board, march your king to the centre. Opposition matters: two kings facing each other, one move apart \u2014 the side NOT to move has the opposition.",
-   "index": 8,
+   "title": "Endgame: Pawn Endgames",
+   "body": "If you're a pawn up in a king+pawn endgame, you usually win. Key concepts: 1. Opposition \u2014 control the square in front of your pawn. 2. The square of the pawn \u2014 if the opposing king can't enter the square, your pawn promotes. 3. Key squares \u2014 a pawn on e4's key squares are d6, e6, f6. Reach them with your king and you win.",
+   "index": 9,
    "total": 20
   },
   "wisdom": {
-   "title": "The Long Game of Parenting",
-   "body": "You won't remember 2026 as a year. You'll remember it as the year your daughter started talking, your first steps in Dubai, the grind that changed everything. Keep a journal. Even one line per day. In 10 years, you'll read it and understand why it was worth it.",
-   "index": 10,
+   "title": "Wisdom from Fathers Before You",
+   "body": "Your father had flaws. His father did too. But they also gave you things you don't yet see. The goal isn't to be a perfect father \u2014 it's to be a slightly more conscious one. Break the patterns you don't want to pass on. Keep the ones that built you. Each generation improves a little. That's legacy.",
+   "index": 11,
    "total": 18
   },
   "book": {
-   "book": "Zero to One",
-   "author": "Peter Thiel",
-   "chapter": "Secrets: What Truth Do Very Few People Agree With You On?",
-   "lesson": "Every great business is built on a secret \u2014 a truth that most people don't see or believe yet. PayPal's secret: people would use the internet for payments before the internet was trusted. Airbnb's secret: people would stay in strangers' homes. Tesla's secret: electric cars could be desirable, not just practical. Thiel's question for every entrepreneur: 'What important truth do very few people agree with you on?' This is the diagnostic for whether you're building something genuinely new or just another incremental improvement on an existing idea.",
-   "key_quote": "The best companies are built on secrets. Secrets require that you do the uncomfortable work of thinking differently from the crowd.",
-   "action": "Write down one belief you hold about your industry or career that most people in your field would disagree with. Is there a business or career opportunity hidden in that belief?",
-   "index": 10,
+   "book": "Good to Great",
+   "author": "Jim Collins",
+   "chapter": "The Hedgehog Concept: Do One Thing Brilliantly",
+   "lesson": "The fox knows many things. The hedgehog knows one big thing. Collins studied 1,435 Fortune 500 companies over 40 years to find which ones went from good to great. The great ones were all hedgehogs: they found the intersection of three circles \u2014 what they are deeply passionate about, what they can be the best in the world at, and what drives their economic engine. They focused there relentlessly and ignored everything else. Good-to-great companies didn't diversify into new businesses. They went deeper into their hedgehog concept until they dominated it.",
+   "key_quote": "Greatness comes from doing one thing so well that the world cannot ignore you.",
+   "action": "Draw your three circles: Passion / Best-in-world potential / Economic driver. Where they overlap is your hedgehog. Do you spend most of your time there?",
+   "index": 11,
    "total": 48,
    "crux": [
-    "Progress is either 0\u21921 (new things) or 1\u2192n (copying). Copying does not create new value.",
-    "The contrarian question: what important truth do very few people agree with you on?",
-    "Competition is for losers. Perfect competition drives profit to zero by definition.",
-    "Monopoly is the condition of every genuinely valuable business. All happy companies are different.",
-    "Four monopoly traits: proprietary technology, network effects, economies of scale, branding.",
-    "Proprietary tech must be 10x better than the alternative, not marginally better.",
-    "Start with a small market you can dominate, then expand. Big markets are a red flag.",
-    "Last-mover advantage beats first-mover. What matters is the last big cash flow.",
-    "Power law: one investment returns more than all others combined. This applies to careers too.",
-    "Definite optimism builds the future. Indefinite optimism just expects it to arrive.",
-    "Sales matters as much as product, and engineers systematically underrate it.",
-    "Seven questions every business must answer: engineering, timing, monopoly, people, distribution, durability, secret.",
-    "Secrets still exist. The belief that everything is known is why so little gets found.",
-    "Founders should ask: will this still be valuable in 10 years?"
+    "Good is the enemy of great. Most organisations never become great because they become good enough.",
+    "Level 5 Leadership: extreme personal humility combined with intense professional will.",
+    "First Who, Then What. Get the right people on the bus before setting direction.",
+    "Confront the brutal facts while never losing faith \u2014 the Stockdale Paradox.",
+    "The Hedgehog Concept: the intersection of what you're deeply passionate about, what you can be best in the world at, and what drives your economics.",
+    "One economic denominator \u2014 profit per X \u2014 clarifies the entire business.",
+    "A culture of discipline, not a tyrant imposing discipline.",
+    "Technology accelerates momentum; it never creates it.",
+    "The Flywheel: relentless pushing in a consistent direction until momentum compounds.",
+    "The Doom Loop is the opposite \u2014 new programmes, new directions, no accumulation.",
+    "Great companies had no miracle moment. Transformation looked dramatic only from outside.",
+    "Stop-doing lists matter more than to-do lists.",
+    "Compensation gets the right people on the bus; it does not motivate the wrong ones."
    ],
    "learnings": [
-    "If you're competing on the same axis as everyone else, the margin is already gone.",
-    "Small dominated market first. Broad ambition second.",
-    "Power laws mean concentration beats diversification for effort allocation.",
-    "Distribution is not an afterthought. A product nobody hears about does not exist."
+    "Who beats what. Wrong people make the right strategy fail.",
+    "Facing bad news early is a competitive advantage.",
+    "Momentum accumulates from consistent direction, not from bursts of intensity.",
+    "Greatness is mostly a series of unglamorous, consistent decisions."
    ],
    "examples": [
-    "PayPal targeted eBay power sellers \u2014 20,000 people \u2014 rather than 'online payments'. Domination first, expansion after.",
-    "Google has held roughly two-thirds of search since 2002 and prints margins that a competitive market would have erased.",
-    "Facebook started at one university with 100% of that market, then expanded campus by campus."
+    "Walgreens beat the market 15x from 1975\u20132000 by fixating on profit per customer visit \u2014 one metric, relentlessly.",
+    "Darwin Smith at Kimberly-Clark sold the paper mills \u2014 the company's historic core \u2014 to enter consumer paper against P&G. Shareholder returns beat the market 4x.",
+    "Nucor's flywheel: mini-mill technology \u2192 lower cost \u2192 market share \u2192 more mills. Same push for decades."
    ],
    "adapt": [
-    "The faceless FP&A page competes in a narrower niche than generic finance content. That narrowness is the asset.",
-    "10x, not 10%: a signals product must be clearly better than a free Telegram channel, not slightly.",
-    "Distribution for the Dubai search is the network, not the CV. Applications without referrals are 1\u2192n."
+    "Hedgehog: CA precision + FP&A + building with AI. That intersection is narrower and stronger than 'finance content'.",
+    "Brutal fact: 1H signals have no measurable edge. Faith: the daily equity engine does. Hold both.",
+    "Stop-doing list beats the roadmap. Deleting three TradeFlow pages was the flywheel push."
    ]
   },
   "way": {
    "minimalism": {
-    "title": "Maintenance Is The Tell",
-    "body": "If you own more than you can maintain, you do not own it \u2014 you are storing it on its way to landfill. Count what you actually maintain.",
-    "action": "Identify one thing you own but never maintain. Decide: maintain it or release it.",
-    "index": 20,
+    "title": "One In, One Out",
+    "body": "Nothing enters the house until something leaves it. Not a rule about tidiness \u2014 a rule about equilibrium. Without it, possessions only ever accumulate, because buying is a decision and discarding never is.",
+    "action": "Buy nothing today without naming what it replaces.",
+    "index": 1,
     "total": 20,
     "label": "Minimalism"
    },
    "etiquette": {
-    "title": "Praise Publicly, Correct Privately",
-    "body": "Reverse it and you buy resentment that outlasts the correction by years. This costs nothing and is violated constantly.",
-    "action": "Send one specific public thank-you today. Not generic \u2014 specific.",
-    "index": 6,
+    "title": "Punctuality Is A Statement About Whose Time Matters",
+    "body": "Being late says your time is worth more than theirs, whatever you intended. Arrive five minutes early and use the wait. Note that Gulf meetings may start late \u2014 you still arrive on time.",
+    "action": "Add 10 minutes of buffer to every appointment this week.",
+    "index": 7,
     "total": 20,
     "label": "Etiquette"
    },
    "stillness": {
-    "title": "Walk Without Input",
-    "body": "No podcast, no music, no call. Boredom is the raw material of original thought, and it has been almost entirely eliminated from modern life.",
-    "action": "Twenty minutes of walking with nothing in your ears.",
-    "index": 4,
+    "title": "The Evening Shutdown",
+    "body": "A defined end to the workday \u2014 review tomorrow's three priorities, close the laptop, say a phrase that marks the boundary. Without a ritual end, work bleeds into every remaining hour.",
+    "action": "Pick a shutdown phrase. Use it tonight.",
+    "index": 5,
     "total": 20,
     "label": "Stillness"
    },
    "model": {
-    "title": "Pareto Principle",
-    "body": "80% of results come from 20% of inputs \u2014 and the distribution is often sharper than that. The work is identifying the 20%, which requires measuring rather than assuming.",
-    "action": "Find the 20% of your effort producing most of the result. Cut something from the rest.",
-    "index": 16,
+    "title": "Map Is Not The Territory",
+    "body": "The model is a simplification and will be wrong at the edges. A financial model is a map. Treating its outputs as facts is how forecasts become fiction.",
+    "action": "Name the assumption in your current model most likely to be wrong.",
+    "index": 17,
     "total": 20,
     "label": "Mental Model"
    },
    "arabic": {
-    "script": "\u0622\u0633\u0641",
-    "translit": "aasif",
-    "meaning": "Sorry",
-    "use": "aasifa if you are a woman. For genuine apology, not for bumping someone.",
-    "index": 12,
+    "script": "\u0643\u064a\u0641 \u062d\u0627\u0644\u0643\u061f",
+    "translit": "kayf haalak?",
+    "meaning": "How are you?",
+    "use": "kayf haalik to a woman. In the Gulf you will also hear shloonak \u2014 more colloquial, warmer.",
+    "index": 13,
     "total": 30,
     "label": "Arabic"
    },
    "drill": {
-    "title": "Write The One-Line Summary",
-    "body": "Every analysis compresses to one sentence with a number in it. 'Margin fell 340bps because freight doubled.' If you cannot write that line, the analysis is not finished.",
-    "action": "Compress your most recent piece of work to one sentence with one number.",
-    "index": 8,
+    "title": "The Pre-Mortem",
+    "body": "Imagine the project failed. Write why. Doing this before starting surfaces risks that no optimistic planning session will ever reach.",
+    "action": "Pre-mortem your current priority. List three causes of death.",
+    "index": 9,
     "total": 20,
     "label": "Drill"
    },
    "health": {
-    "title": "Stress Is Physiological, Not Just Mental",
-    "body": "Chronic cortisol elevation drives visceral fat, impairs sleep, and suppresses immune function. The body does not distinguish financial stress from physical threat.",
-    "action": "Five minutes of slow exhale-biased breathing. Exhale twice as long as inhale.",
-    "index": 18,
+    "title": "Muscle Is A Glucose Sink",
+    "body": "Skeletal muscle disposes of most post-meal glucose. More muscle means better glycaemic control independent of diet \u2014 the metabolic argument for lifting, separate from strength.",
+    "action": "A short walk or 20 bodyweight squats after your largest meal.",
+    "index": 19,
     "total": 20,
     "label": "Health"
    }
   },
   "quote": {
-   "name": "Tobi L\u00fctke",
-   "quote": "Entrepreneurship is a personal development vehicle. Build yourself, not just the company.",
-   "index": 83,
+   "name": "Melinda Gates",
+   "quote": "A woman with a voice is by definition a strong woman.",
+   "index": 84,
    "total": 96
   },
   "lesson": {
    "tradition": "Finance Wisdom",
-   "lesson": "The stock market is a device for transferring money from the impatient to the patient.",
+   "lesson": "Risk comes from not knowing what you are doing.",
    "source": "Warren Buffett"
   },
   "case": {
-   "title": "Infosys: The Global Delivery Model",
-   "story": "Narayana Murthy started Infosys with \u20b910,000 borrowed from his wife in 1981. Built the global delivery model \u2014 offshore talent, onshore management. Revenue: $18B+.",
-   "lesson": "Arbitrage is a legitimate business model. Take a global problem, apply local economics, execute flawlessly. Consistency beats creativity in services."
+   "title": "OYO: Growth Before Foundation",
+   "story": "OYO expanded to 80+ countries in 5 years. No standardized product, operational chaos, $600M losses. Had to shut down hundreds of hotels and lay off 5,000 people.",
+   "lesson": "Blitzscaling works only if the unit economics work. Expand when you've proven the model, not before. Speed without structure is just expensive chaos."
   },
   "fpna": {
-   "title": "80/20 of Month-End",
-   "body": "20% of accounts drive 80% of variance. Focus commentary there. The rest is noise.",
-   "index": 15,
+   "title": "Cost Centre vs Profit Centre",
+   "body": "Cost centres are budgeted, profit centres are managed to a P&L. Knowing the difference changes how you frame every problem.",
+   "index": 16,
    "total": 20
   },
   "cfo": {
-   "title": "FC Step 1: Own the Close",
-   "body": "Financial Controllers close the books \u2014 every month, clean, on time, no surprises. Speed + accuracy is the baseline. If close takes 10 days, get it to 5. Automate reconciliations. Build a close checklist and hit it every time.",
-   "index": 1,
+   "title": "FC Step 2: IFRS Mastery",
+   "body": "IFRS 16 (leases), IFRS 9 (financial instruments), IFRS 15 (revenue recognition) \u2014 these are the FC's bread and butter in Dubai/GCC. Know them technically AND practically. Interviewers will test this. Study one standard per week.",
+   "index": 2,
    "total": 15
   },
   "money_hack": {
-   "title": "EPF Power",
-   "body": "EPF gives 8.25% guaranteed, tax-free. Max out VPF if your employer allows."
+   "title": "No Lifestyle Inflation",
+   "body": "Got a raise? Don't upgrade lifestyle. Invest the increment for 3 years."
   },
   "dubai": {
-   "title": "Recruiters worth the email",
-   "body": "Michael Page, Robert Half, Hays and Charterhouse run most of the AED 25\u201345K finance mandates. Cooper Fitch and Nathan HR sit closer to the local groups.",
-   "targets": "One consultant per firm. Four firms. Not forty applications.",
-   "action_label": "Message",
-   "action": "Two lines: what you do, what you want, salary expectation. Recruiters bin the essays.",
-   "index": 8,
+   "title": "Time your application to the budget cycle",
+   "body": "UAE groups build budgets September to November and hire FP&A ahead of it. January is the second window, funded by the new year's headcount. Ramadan and July\u2013August are dead.",
+   "targets": "That makes September the highest-yield month of the year to be applying.",
+   "action_label": "Plan",
+   "action": "Have the CV, LinkedIn and referral list finished by mid-August. Not started.",
+   "index": 9,
    "total": 30
   },
   "daughter": {
    "months": 11,
-   "days": 344,
+   "days": 345,
    "heading": "Eleven months old.",
    "band": "cruising",
    "born": "2025-12-25"
   },
-  "productivity": "2-minute rule: if it takes under 2 min, do it now. Don't queue it.",
+  "productivity": "Time-block your calendar. Unblocked time = wasted time.",
   "father": [
    {
-    "title": "Introduce water in an open cup",
-    "do": "Offer a few sips from a small open cup, held by you. Expect most of it to spill.",
-    "why": "Open-cup drinking develops different oral motor patterns than a bottle or spout. Starting now, badly, is easier than starting later, correctly."
+    "title": "Notice what she is not doing",
+    "do": "Once a week, check the milestone list rather than assuming.",
+    "why": "Sitting, transferring objects hand to hand, responding to her name, and babbling with consonants are the seven-month markers. Knowing the list means concerns get raised early, when intervention works best."
    },
    {
-    "title": "Massage after the bath",
-    "do": "Two minutes of firm, slow strokes on legs and back after bathing.",
-    "why": "Sustained touch by a father has measurable effects on infant stress response, and it gives you a reliable daily block of contact that is not feeding or settling."
+    "title": "Talk to her about your day",
+    "do": "Tell her what happened at work, in full sentences, as if she understands.",
+    "why": "The content is irrelevant and the exposure is not. It also forces you to articulate the day, which is a decent end-of-work ritual in its own right."
    }
   ],
   "life_wisdom": [
    {
     "tradition": "Jainism",
-    "term": "Samyak Charitra",
-    "translation": "Right conduct",
-    "teaching": "The third jewel, and deliberately placed after right perception and right knowledge \u2014 you cannot act well on a false picture.",
-    "apply": "When a decision feels hard, check whether it is genuinely a conduct problem or actually a perception problem you have not resolved. Most are the latter."
+    "term": "Ahimsa in speech",
+    "translation": "Non-violence applied to words",
+    "teaching": "Jain tradition treats harsh speech as a form of violence, listing it alongside physical harm rather than as a lesser category.",
+    "apply": "Review one message you sent under pressure this week. Would you send it unchanged now? The gap between those two versions is the practice."
    },
    {
     "tradition": "Buddhism",
-    "term": "Kalama Sutta",
-    "translation": "Test it yourself",
-    "teaching": "The Buddha told the Kalamas not to accept teaching on authority, tradition, or scripture \u2014 but to test whether it leads to benefit when practised.",
-    "apply": "Apply it to strategy advice, including from people senior to you. What is the evidence, and what would falsify it? Deference is not evidence."
+    "term": "Mudita",
+    "translation": "Sympathetic joy",
+    "teaching": "The third sublime state: genuine pleasure at another's success. Named separately because it is rarer and harder than compassion for suffering.",
+    "apply": "Pick the peer whose progress you find least comfortable and find the thing they did well. Envy is the most common emotion in a competitive finance function and the least admitted."
    }
   ],
   "spanish": [
    {
-    "word": "echar una mano",
-    "meaning": "to lend a hand",
-    "es": "\u00bfMe echas una mano con esto?",
-    "en": "Can you lend me a hand with this?",
-    "tag": "Idiom"
+    "word": "el presupuesto",
+    "meaning": "the budget",
+    "es": "\u00bfYa aprobaron el presupuesto?",
+    "en": "Has the budget been approved yet?",
+    "tag": "Business"
    },
    {
-    "word": "crecer",
-    "meaning": "to grow",
-    "es": "La empresa creci\u00f3 m\u00e1s r\u00e1pido de lo esperado.",
-    "en": "The company grew faster than expected.",
-    "tag": "Business"
+    "word": "ma\u00f1ana",
+    "meaning": "tomorrow / morning",
+    "es": "Nos vemos ma\u00f1ana por la ma\u00f1ana.",
+    "en": "See you tomorrow morning.",
+    "tag": "Everyday"
    }
   ],
   "vocab": [
    {
-    "word": "Corroborate",
-    "say": "kuh-ROB-uh-rayt",
-    "meaning": "To confirm with independent evidence.",
-    "example": "The stock count corroborates the system balance.",
-    "note": "Independence is the point. Two reports from the same system do not corroborate anything."
+    "word": "Exigency",
+    "say": "EK-si-juhn-see",
+    "meaning": "An urgent need or demand.",
+    "example": "Cash exigencies drove the decision, not strategy.",
+    "note": "Explains a decision made under pressure without excusing it."
    },
    {
-    "word": "Tantamount",
-    "say": "TAN-tuh-mownt",
-    "meaning": "Equivalent in effect to.",
-    "example": "Approving that is tantamount to reopening the budget.",
-    "note": "Names the real consequence of a decision people are framing as minor."
+    "word": "Salience",
+    "say": "SAY-lee-uhns",
+    "meaning": "The quality of being most noticeable or important.",
+    "example": "The salience of the cash line rose sharply after the covenant test.",
+    "note": "Noun form of salient. Useful when describing shifting board attention."
    }
   ],
   "speaking": {
-   "title": "The 3-sentence answer",
-   "drill": "Answer 'how was the quarter?' in exactly three sentences: the number, the driver, the outlook. Time it \u2014 under 20 seconds.",
-   "why": "Executives interrupt long answers. Give them a complete short one and they ask for more."
+   "title": "Slow the first line",
+   "drill": "Deliver your opening sentence at half your normal pace, then return to normal.",
+   "why": "Nerves speed up the first line, which is the one that sets whether people lean in."
   },
   "interview_tech": [
    {
-    "q": "Gross margin fell 180bps. Walk me through the bridge.",
-    "a": "Decompose into four drivers: mix \u2014 did the sales split shift toward lower-margin categories; price \u2014 did you discount more, measured as markdown as a percent of gross sales; cost \u2014 did landed cost rise from FX, freight or supplier price; and shrink/wastage. Quantify each in basis points so they sum to 180. The bridge is the answer, not the total. In retail the most common culprit is markdown depth on aged stock, which is really an buying error surfacing one season late.",
-    "who": "Target \u00b7 Tesco \u00b7 Max Fashion"
+    "q": "What is the difference between EBITDA and free cash flow, and which do you manage to?",
+    "a": "EBITDA ignores working capital movements, capex, tax and interest. A retailer can grow EBITDA while burning cash by stuffing stores with inventory and opening capital-hungry sites. Free cash flow = EBITDA \u2212 capex \u2212 change in working capital \u2212 tax \u2212 interest. Manage the business to free cash flow; report EBITDA because that is what lenders and multiples use. Where they diverge for more than two quarters, something structural is wrong.",
+    "who": "Berkshire \u00b7 Amazon \u00b7 Al-Futtaim"
    },
    {
-    "q": "Auditors propose an adjustment you disagree with. What do you do?",
-    "a": "Separate judgement from fact. If it is a factual error, show the evidence and it goes away. If it is a judgement \u2014 provisioning, impairment, lease term \u2014 set out your basis in a technical memo: the standard, the specific paragraph, the assumptions and their support. Escalate to the engagement partner if needed, and involve the audit committee chair early rather than late. If they still disagree and it is material, you record it. What you never do is trade an adjustment against a different one.",
-    "who": "Any listed group"
+    "q": "What breaks first when a retailer scales from 60 to 200 stores?",
+    "a": "Not the finance system \u2014 the master data and the operating cadence. Specifically: SKU and price master governance, because inconsistent data makes every report wrong; the supply chain's ability to replenish without central stock-outs; and the management reporting rhythm, because a weekly review that works for 60 stores becomes noise at 200 without exception-based reporting. Finance's job is to install store-level P&L discipline and exception thresholds before the growth, not after.",
+    "who": "Landmark Group \u00b7 Americana \u00b7 Alshaya"
    }
   ],
   "interview_soft": [
    {
-    "q": "Tell me about a time you had to say no to a business partner.",
-    "a": "Retail finance says no constantly \u2014 to a buy outside open-to-buy, a promotion that destroys margin, a headcount request without a business case. Pick one and show the method: you did not just refuse, you showed the number that made it a no, and you offered what would make it a yes. The best answers end with the partner coming back with a version you could approve, because that proves the relationship survived.",
-    "who": "Landmark Group \u00b7 P&G \u00b7 Mars"
+    "q": "What questions do you have for us?",
+    "a": "Never none. Ask things that reveal you are evaluating them: what does the first 12 months look like for whoever takes this; what is the finance function currently not able to answer that the board keeps asking; how is the relationship between finance and the commercial teams today; and why is the role open. The last one is the most informative and the least asked. Avoid salary and benefits at first interview.",
+    "who": "Universal"
    },
    {
-    "q": "What motivates you, besides money?",
-    "a": "Be concrete or it sounds rehearsed. Good answers name the specific texture of the work: seeing a decision you modelled play out in real numbers weeks later, building a team member into something they were not when they arrived, or the particular satisfaction of a clean close. Avoid 'challenge' and 'growth' unqualified. If money genuinely is a driver \u2014 Dubai, young family \u2014 it is fine to say it is one of several, and honest beats performed modesty.",
-    "who": "Universal"
+    "q": "Describe a situation where you had incomplete information and had to decide anyway.",
+    "a": "Forecasting and provisioning are full of these. Structure: what you knew, what you could not know in the time available, the cost of waiting, the assumption you took and why, and how you made the assumption visible rather than burying it. The mark of seniority is deciding with 70% of the information and saying explicitly what would change your mind \u2014 say that phrase.",
+    "who": "Amazon \u00b7 McKinsey \u00b7 Boards"
    }
   ],
   "cfo_field": [
    {
-    "q": "Explain a variance in one sentence or you do not understand it yet.",
-    "a": "'Margin is down 180bps: 120 from promotional depth in electronics, 40 from freight, 20 mix.' That is a CFO answer. A table of forty lines is a controller answer. The discipline is to decompose until the drivers are additive and then name the largest two. If you cannot make the bridge add up, you have a data problem, not a communication problem.",
-    "who": "The board-meeting test"
+    "q": "The offer is decided by the non-technical questions.",
+    "a": "Everyone shortlisted can do the technical work \u2014 that is why they were shortlisted. What separates the offer is whether the panel believes you can hold a room, disagree with a CEO without theatre, and be trusted with bad news. Prepare the failure story properly: what you decided, what it cost, what you changed afterwards. A candidate with no failure story reads as someone who has never owned a decision.",
+    "who": "Why strong CVs lose"
    },
    {
-    "q": "Working capital is where a retail CFO is actually judged.",
-    "a": "EBITDA gets the headline; the cash conversion cycle gets the board's attention. DIO + DSO \u2212 DPO. Retail is inventory-heavy and often near-zero DSO, so the fight is DIO against DPO. Cutting DIO from 95 to 80 days on AED 400M COGS releases roughly AED 16.4M of cash \u2014 permanently, without selling a single extra unit. That is a bigger number than most cost programmes deliver, and it does not need a headcount conversation.",
-    "who": "Landmark \u00b7 Alshaya \u00b7 GMG"
+    "q": "A forecast that is never wrong is a forecast nobody is using.",
+    "a": "Track forecast accuracy as a metric in its own right \u2014 absolute percentage error by month, by category. Under 5% at group level is good in retail; over 15% and the business has stopped believing you. But an FP&A team that is never wrong is sandbagging, and sandbagging is more expensive than error: it prices in a buffer everyone plans around, and the buffer compounds up the hierarchy.",
+    "who": "What separates FP&A from reporting"
    }
   ],
   "review": {
@@ -821,14 +814,131 @@
    "week": 49,
    "year": 2026,
    "key": "2026-W49",
-   "weekday": 5,
-   "days_left": 2,
-   "is_review_day": false
+   "weekday": 6,
+   "days_left": 1,
+   "is_review_day": true
   },
   "podcasts": {
    "ok": true,
-   "generated_at": "2026-12-03T21:22:34.076509+00:00",
+   "generated_at": "2026-12-05T01:03:14.600577+00:00",
    "episodes": [
+    {
+     "show": "WTF is (clips)",
+     "author": "Nikhil Kamath Clips",
+     "category": "Business",
+     "title": "\"Every Time I Come Back, India Is Better\" \u2013 Balaji Srinivasan",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=fTAlWHI45oU",
+     "takeaways": [
+      "Balaji Srinivasan is the founder of Network School, an angel investor, and author of *The Network State*.",
+      "Nikhil\u202fKamath is the co\u2011founder of Zerodha and the host of the \u201cWTF is\u201d and \u201cPeople By WTF\u201d podcasts."
+     ]
+    },
+    {
+     "show": "Zero1 by Zerodha",
+     "author": "Zero1 by Zerodha",
+     "category": "Money",
+     "title": "Escape the 9-5 trap",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=lGmnYJuOVRM",
+     "takeaways": [
+      "Welcome to the Zero to 1 series on investing & retiring early.",
+      "We\u2019ll start from the basics, set up your first SIP, build your first portfolio, and finally make a retire early (FIRE) plan that fits your life."
+     ]
+    },
+    {
+     "show": "Zerodha Varsity",
+     "author": "Zerodha Varsity",
+     "category": "Investing",
+     "title": "10 Salary related questions everyone has but is afraid to ask! | Ft. Prateek Singh",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=UBBDSrrdFFA",
+     "takeaways": [
+      "Over 2 crore Indians invest with Zerodha.",
+      "Open a free demat account in minutes and invest in stocks, mutual funds, ETFs, and bonds at 0 brokerage."
+     ]
+    },
+    {
+     "show": "Groww",
+     "author": "Groww",
+     "category": "Investing",
+     "title": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=oZT6wLR10q4",
+     "takeaways": [
+      "Discover 5 momentum stocks that have significantly outperformed the Nifty 500 over the last three months.",
+      "In this video, we explore a techno-fundamental stock selection approach that combines the Relative Strength (RS) indicator with fundamental analysis to identify stocks showing strong market momentum."
+     ]
+    },
+    {
+     "show": "Abhijit Chavda",
+     "author": "Abhijit Chavda",
+     "category": "Geopolitics",
+     "title": "#AskAbhijit 387: Ask Me Anything - Any Topic",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=rpqy1-5tq6M",
+     "takeaways": [
+      "Episode 387 of the #AskAbhijit show: Ask me your best questions in the Live Chat and Super Chat, and I shall answer them.",
+      "Dark Stars to Black Holes: The 250-Year Journey from Impossible Idea to Nobel Prize (The Black Hole Chronicles Book 1) 2."
+     ]
+    },
+    {
+     "show": "The Wire",
+     "author": "The Wire",
+     "category": "Politics",
+     "title": "THIS JUNGLE IS OURS: The fight for forest rights (Hindi)",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=biTV-BuI99o",
+     "takeaways": [
+      "Join The Wire's Youtube Membership and get exclusive content, member-only emojis, live interaction with The Wire's founders, editors and reporters and much more.",
+      "Memberships to The Wire Crew start at Rs 89/month."
+     ]
+    },
+    {
+     "show": "The Ranveer Show",
+     "author": "Ranveer Allahbadia",
+     "category": "Philosophy",
+     "title": "2027 Geopolitics WARNINGS : India Has OFFICIAL Enemies.",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=82cKudGri3I",
+     "takeaways": [
+      "The episode claims the next war will be fought with AI and compute.",
+      "It discusses India\u2019s nuclear and energy bets as part of its geopolitical outlook."
+     ]
+    },
+    {
+     "show": "Sadhguru",
+     "author": "Sadhguru",
+     "category": "Philosophy",
+     "title": "Romance, Procrastination & Toxic Families | Srinidhi Shetty & Sadhguru @Jain University #Youth&Truth",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=xqhhT2-EFN0",
+     "takeaways": [
+      "What does it mean to be truly young?",
+      "How to deal with toxic relationships?"
+     ]
+    },
+    {
+     "show": "Drishti IAS",
+     "author": "Drishti IAS",
+     "category": "Education",
+     "title": "Spread of Civilization in Eastern India | NCERT | Class 11 History, Chapter 21 | Drishti IAS",
+     "guest": "",
+     "published": "2026-12-04",
+     "link": "https://www.youtube.com/watch?v=5OXNZ0c6OYs",
+     "takeaways": [
+      "In this video, we explore Class 11 History (Old NCERT), Chapter 21 \u2013 \"Spread of Civilization in Eastern India (\u092a\u0942\u0930\u094d\u0935\u0940 \u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u0938\u092d\u094d\u092f\u0924\u093e \u0915\u093e \u092a\u094d\u0930\u0938\u093e\u0930)\" and understand the expansion of civilization in eastern India during ancient times.",
+      "We examine the historical developments, geographical factors and cultural transformations that contributed to the growth of settlements and society in this region."
+     ]
+    },
     {
      "show": "Figuring Out",
      "author": "Raj Shamani",
@@ -851,21 +961,8 @@
      "published": "2026-12-03",
      "link": "https://www.youtube.com/watch?v=Ci4EGFecEVI",
      "takeaways": [
-      "Your investing app can show a \u221239% XIRR even when the fund only dipped 4%.",
-      "Choosing the correct return metric (Absolute Return, CAGR, or XIRR) depends on whether you invested via a lump sum or a SIP and the holding period."
-     ]
-    },
-    {
-     "show": "Groww",
-     "author": "Groww",
-     "category": "Investing",
-     "title": "Stock Market Timings Changing from Dec 7: What You Must Know",
-     "guest": "",
-     "published": "2026-12-03",
-     "link": "https://www.youtube.com/watch?v=HudE6HdlGnE",
-     "takeaways": [
-      "SEBI's new stock market trading timings and F&O expiry settlement rules will come into effect from 7 December 2026.",
-      "In this video, we explain the new stock market closing timings, changes to the Closing Auction Session (CAS), revised F&O trading hours, and the new VWAP-based expiry settlement mechanism."
+      "Welcome to the Finology Academy of Mutual Funds!",
+      "In this episode, we decode the numbers behind mutual fund performance, explaining why your investing app might show a scary \u221239% XIRR on a simple 4% dip, how to pick the right return metric for lump sums versus SIPs, and how to use rolling returns and TRI benchmarks so cherry-picked numbers never mislead you."
      ]
     },
     {
@@ -882,19 +979,6 @@
      ]
     },
     {
-     "show": "The Wire",
-     "author": "The Wire",
-     "category": "Politics",
-     "title": "LIVE: Rajya Sabha Presses Button for 850 Lok Sabha MPs. Politics Undergoes a Reset",
-     "guest": "",
-     "published": "2026-12-03",
-     "link": "https://www.youtube.com/watch?v=2BytNgG9LQo",
-     "takeaways": [
-      "On December 3rd 2026, the Rajya Sabha voted in favour of the Delimition Bill with  177 Ayes and  65 Noes, clearing both house of Parliament.",
-      "The move proposes to increase the strength of the Lok Sabha from 543 to 850 seats, while the Rajya Sabha's strength will remain unchanged at 250."
-     ]
-    },
-    {
      "show": "ANI Podcast (clips)",
      "author": "ANI Podcast with Smita Prakash Clips",
      "category": "Politics",
@@ -903,20 +987,7 @@
      "published": "2026-12-03",
      "link": "https://www.youtube.com/watch?v=zNy6aA11FRk",
      "takeaways": [
-      "\u201cQuad is turning out to be a forum which is full of practical things\u201d: Ambassador Mohan Kumar #ANIPodcast #SmitaPrakash #MohanKumar #Quad #USA #America #Trump #Japan #SanaeTakaichi #India #PMModi #Australia #AnthonyAlbanese Tune in here: linktr.ee/podcastwithsmitaprakash"
-     ]
-    },
-    {
-     "show": "Drishti IAS",
-     "author": "Drishti IAS",
-     "category": "Education",
-     "title": "Life During the Gupta Period | NCERT | Class 11 History, Chapter 20 | Drishti IAS",
-     "guest": "",
-     "published": "2026-12-03",
-     "link": "https://www.youtube.com/watch?v=8GSvsyGJsfQ",
-     "takeaways": [
-      "This lecture will help you understand the social structure, caste system, position of women, education, religious practices, economic activities, trade, agriculture and cultural traditions of the Gupta period.",
-      "We also explore the growth of art, literature, science and knowledge traditions and their influence on Indian society."
+      "Quad is turning out to be a forum which is full of practical things, says Ambassador Mohan Kumar."
      ]
     },
     {
@@ -942,7 +1013,7 @@
      "link": "https://www.youtube.com/watch?v=Sdc-tRTgCxg",
      "takeaways": [
       "The markets are presenting a big buying opportunity.",
-      "The episode is not investment advice; listeners should do their own due diligence."
+      "The discussion is not investment advice; listeners should do their own due diligence."
      ]
     },
     {
@@ -954,8 +1025,8 @@
      "published": "2026-12-01",
      "link": "https://www.youtube.com/watch?v=snMExVEnm5U",
      "takeaways": [
-      "The episode reveals and reviews the real mutual fund portfolios of Team\u202fLLA.",
-      "It discusses the team\u2019s financial goals, monthly SIPs, savings, loans, spending habits, investment mistakes and portfolio performance."
+      "In this video, we reveal and review the real mutual fund portfolios of Team LLA.",
+      "From employees who have been investing for years to those who haven't even started investing in mutual funds, we discuss their financial goals, monthly SIPs, savings, loans, spending habits, investment mistakes and portfolio performance to understand what they are doing right and where they are going wrong."
      ]
     },
     {
@@ -967,8 +1038,8 @@
      "published": "2026-12-01",
      "link": "https://www.youtube.com/watch?v=4IjQ0kw1rdk",
      "takeaways": [
-      "Changing electoral boundaries can affect election outcomes even before any votes are cast.",
-      "Increasing parliamentary seats would create a financial burden for the country."
+      "The fastest and the most affordable way to upskill yourself in AI.",
+      "Next workshop happening on 27th December 2026 Can changing electoral boundaries change the outcome of an election even before a single vote is cast?"
      ]
     },
     {
@@ -980,34 +1051,8 @@
      "published": "2026-11-30",
      "link": "https://www.youtube.com/watch?v=XtvtzFF7-Ac",
      "takeaways": [
-      "The Modi government proposes increasing Lok\u202fSabha seats from 543 to 850.",
-      "Southern parties fear the bill could permanently shift political power from richer, more developed states to poorer states."
-     ]
-    },
-    {
-     "show": "Sadhguru",
-     "author": "Sadhguru",
-     "category": "Philosophy",
-     "title": "Poochun Kya? Youth and Truth Rap Song | Sadhguru",
-     "guest": "",
-     "published": "2026-11-30",
-     "link": "https://www.youtube.com/watch?v=6HjB-00Lx3c",
-     "takeaways": [
-      "Sadhguru delivers a solo podcast speaking straight to listeners on topics from the mystical to current affairs.",
-      "Save Soil is described as the world\u2019s largest people\u2019s movement, reaching 3.91\u202fbillion people."
-     ]
-    },
-    {
-     "show": "Abhijit Chavda",
-     "author": "Abhijit Chavda",
-     "category": "Geopolitics",
-     "title": "#AskAbhijit 386: ASI Achieved, Thiruparankundram, Putin, Xi, Krishna, Dinosaurs, CERN, Rigveda, ICBM",
-     "guest": "",
-     "published": "2026-11-29",
-     "link": "https://www.youtube.com/watch?v=DdQ4jWC9ijM",
-     "takeaways": [
-      "Episode 386 of the #AskAbhijit show: Ask me your best questions in the live chat and Superchat, and I shall answer them.",
-      "Dark Stars to Black Holes: The 250-Year Journey from Impossible Idea to Nobel Prize (The Black Hole Chronicles Book 1) 2."
+      "The Modi government wants to increase Lok\u202fSabha seats from 543 to 850.",
+      "Southern parties fear the bill could permanently shift political power from richer states to poorer ones."
      ]
     },
     {
@@ -1019,8 +1064,8 @@
      "published": "2026-11-29",
      "link": "https://www.youtube.com/watch?v=GSkaAVZVHEE",
      "takeaways": [
-      "Samdish travels to Bangalore to sit down with Sri\u202fSri\u202fRavi\u202fShankar at his ashram.",
-      "The conversation is described as less an interview and more a curious little dance between two sharp minds."
+      "Samdish travels to Bangalore to sit down with Sri Sri Ravi Shankar better known as Gurudev at his ashram.",
+      "What follows is less an interview and more a curious little dance between two sharp minds."
      ]
     },
     {
@@ -1035,84 +1080,51 @@
       "- Tap \"Add promo code\" at the bottom, enter K7MP2XR9QL4T, and hit Apply.",
       "Your 90-day Pro trial starts right away."
      ]
-    },
-    {
-     "show": "CA Rachana Ranade",
-     "author": "CA Rachana Phadke Ranade",
-     "category": "Investing",
-     "title": "Your Foreign Bank Account Can Cost You \u20b910 Lakh | FAST-DS 2026 Explained | CA Rachana Ranade",
-     "guest": "",
-     "published": "2026-11-28",
-     "link": "https://www.youtube.com/watch?v=u4Nno1EW2Wo",
-     "takeaways": [
-      "Penalty for not reporting foreign bank accounts, shares, or property can be \u20b910\u202flakh per year of default.",
-      "A one\u2011time correction opportunity is available until 31\u202fDecember\u202f2026 under the FAST\u2011DS scheme."
-     ]
-    },
-    {
-     "show": "Finance With Sharan",
-     "author": "Finance With Sharan",
-     "category": "Money",
-     "title": "Should You Still Do an MBA? AI, \u20b940 LPA Consulting Jobs & the Skills That Pay | Sumit Gandhi | FWS",
-     "guest": "",
-     "published": "2026-11-28",
-     "link": "https://www.youtube.com/watch?v=IC_aT8o3gbE",
-     "takeaways": [
-      "The conversation opens with the numbers behind India's MBA funnel.",
-      "Roughly three lakh people apply for about one lakh MBA seats, and Sumit estimates that only around 6,000 of those seats are at the 15 to 17 \"no-brainer\" schools: the top IIMs, SPJIMR, MDI, IIFT, FMS and a few others."
-     ]
-    },
-    {
-     "show": "Zero1 by Zerodha",
-     "author": "Zero1 by Zerodha",
-     "category": "Money",
-     "title": "Don\u2019t Buy Gold Without Watching This!",
-     "guest": "",
-     "published": "2026-11-27",
-     "link": "https://www.youtube.com/watch?v=ADaKZjI88vg",
-     "takeaways": [
-      "Gold prices have fallen 30% from their highs.",
-      "The video presents two strategies to help you decide whether to invest in gold."
-     ]
-    },
-    {
-     "show": "Zerodha Varsity",
-     "author": "Zerodha Varsity",
-     "category": "Investing",
-     "title": "What Happens to Your Finances If You Lose Your Job Tomorrow?",
-     "guest": "",
-     "published": "2026-11-27",
-     "link": "https://www.youtube.com/watch?v=nJDO0PAiE6g",
-     "takeaways": [
-      "What if your salary becomes \u20b90 tomorrow?",
-      "Your EMIs, rent and monthly expenses won't stop just because your income does."
-     ]
     }
    ],
    "shows": 20,
    "source": "each channel's public Atom feed",
-   "built_on": "2026-12-03",
-   "age_days": 0.6,
+   "built_on": "2026-12-05",
+   "age_days": 0.0,
    "is_fallback": false
   },
   "smart_reads": [
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "Gold prices fall nearly 29% from January peak: What happens to your pledged jewellery and gold loan if values decline?",
-    "link": "https://www.livemint.com/money/personal-finance/gold-prices-fall-nearly-29-from-january-peak-what-happens-to-your-pledged-jewellery-and-gold-loan-if-values-decline-11796378243729.html",
-    "summary": "Gold prices have fallen nearly 29% from their January peak, putting pressure on borrowers who have pledged jewellery for loans. Here's how falling collateral values affect LTV ratios, when lenders can seek additional repayment and when pledged gold can be auctioned.",
+    "title": "Sold jointly inherited property with siblings? ITAT clarifies the  \u20b950 lakh reassessment threshold for co-owners",
+    "link": "https://www.livemint.com/money/personal-finance/sold-jointly-inherited-property-with-siblings-itat-clarifies-the-50-lakh-reassessment-threshold-for-coowners-11796405173117.html",
+    "summary": "ITAT Mumbai quashed a tax reassessment after the department used the entire  \u20b993.5 lakh sale value of an inherited property to reopen one co-owner's assessment. The tribunal said the taxpayer's one-third share had to be considered.",
     "date": "Dec 04, 2026",
-    "_sort": "2026-12-04T10:37:50+00:00",
+    "_sort": "2026-12-04T17:54:54+00:00",
     "smart": {
      "what_happened": [
-      "Gold prices have fallen almost 29% since their peak in January.",
-      "The decline pressures borrowers who pledged jewellery as collateral for gold loans."
+      "ITAT Mumbai quashed a tax reassessment that used the full \u20b993.5\u202flakh sale value to reopen one co\u2011owner\u2019s assessment.",
+      "The tribunal ruled the co\u2011owner\u2019s tax liability must be limited to his one\u2011third share, noting the \u20b950\u202flakh reassessment threshold applies per co\u2011owner."
      ],
-     "why_it_matters": "The sharp fall in gold prices reduces the loan\u2011to\u2011value (LTV) ratios of pledged jewellery, potentially triggering lender demands for additional repayment or the auction of the collateral, which can affect borrowers' financial positions and the risk profile of lenders.",
-     "what_to_watch": "Monitor the LTV thresholds set by lenders for gold loans to see if borrowers receive notices for extra repayment or collateral liquidation.",
-     "headline": "Gold prices drop nearly 29% from January peak",
-     "read_seconds": 22
+     "why_it_matters": "The decision clarifies that the \u20b950\u202flakh reassessment threshold is applied to each co\u2011owner individually rather than to the total sale value of a jointly owned inherited property, preventing disproportionate tax exposure for minority owners and setting a precedent for future joint\u2011ownership tax assessments.",
+     "what_to_watch": "Future ITAT rulings on joint\u2011owner property sales to see if the per\u2011co\u2011owner \u20b950\u202flakh threshold is consistently applied.",
+     "headline": "ITAT Mumbai overturns reassessment of inherited property sale",
+     "read_seconds": 20
+    }
+   },
+   {
+    "source": "Aeon",
+    "cat": "ideas",
+    "title": "When I vanished",
+    "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+    "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed- by Webb WrightRead on Aeon",
+    "date": "Dec 04, 2026",
+    "_sort": "2026-12-04T11:00:00+00:00",
+    "smart": {
+     "what_happened": [
+      "The author describes a seizure that dissolved their sense of self while awareness remained",
+      "Years later a philosopher helped the author understand what they had glimpsed"
+     ],
+     "why_it_matters": "The piece illustrates how philosophical insight can aid individuals in making sense of profound neurological events, highlighting the intersection of personal health experiences with intellectual frameworks and potentially informing approaches to patient support and mental health discourse.",
+     "what_to_watch": "Future writings by the author or related commentary on the role of philosophy in interpreting neurological experiences",
+     "headline": "Philosopher assists author in interpreting seizure experience",
+     "read_seconds": 20
     }
    },
    {
@@ -1140,7 +1152,17 @@
     "link": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
     "summary": "My ageing father loved to quote Rilke: \u2018You must change your life.\u2019 He resisted accepting that himself- by Vicky GrutRead on Psyche",
     "date": "Dec 03, 2026",
-    "_sort": "2026-12-03T11:00:00+00:00"
+    "_sort": "2026-12-03T11:00:00+00:00",
+    "smart": {
+     "what_happened": [
+      "The author's ageing father frequently quoted Rilke's line \u201cYou must change your life.\u201d",
+      "He resisted accepting that advice for himself, according to the author."
+     ],
+     "why_it_matters": "The piece reflects on personal resistance to change, highlighting how even well\u2011known literary advice can be difficult to internalize, which may resonate with readers facing similar psychological challenges in decision\u2011making contexts.",
+     "what_to_watch": "Future writings by Vicky Grut for further exploration of personal change narratives.",
+     "headline": "Father quotes Rilke while resisting life change",
+     "read_seconds": 20
+    }
    },
    {
     "source": "NYT Well",
@@ -1152,32 +1174,13 @@
     "_sort": "2026-12-02T22:31:48+00:00",
     "smart": {
      "what_happened": [
-      "The administration announced proposed regulations to change school meal nutrition standards.",
-      "The rules would require more protein and whole grains and limit added sugars and fried foods, pending approval."
+      "The Trump administration announced proposed regulations for school meals.",
+      "The rules would require schools to serve more protein and whole grains and reduce added sugars and fried foods."
      ],
-     "why_it_matters": "The proposed changes could significantly alter the nutritional content of meals served in public schools, affecting millions of students' diets and potentially influencing childhood health outcomes and federal school lunch program costs.",
-     "what_to_watch": "Watch for the USDA's final approval and publication of the regulations in the Federal Register.",
-     "headline": "Trump admin proposes new school meal nutrition rules",
+     "why_it_matters": "Changing the nutritional standards for school meals could affect the health outcomes of millions of students and alter the purchasing patterns of food suppliers that serve the federal school lunch program.",
+     "what_to_watch": "Watch for the USDA's final rule publication in the Federal Register.",
+     "headline": "Trump administration proposes new school meal regulations",
      "read_seconds": 20
-    }
-   },
-   {
-    "source": "The Marginalian",
-    "cat": "ideas",
-    "title": "So You Want to Change Your Life",
-    "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-    "summary": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been &#160;&#160;&#160;&#160;&#160;or done and part it to become an ocean. You could lift off thirty thousand feet above the fossil footprints left by the mastodon of your mistakes, past the thick clouds, th",
-    "date": "Dec 02, 2026",
-    "_sort": "2026-12-02T20:54:18+00:00",
-    "smart": {
-     "what_happened": [
-      "Maria Popova authored an article titled \"So You Want to Change Your Life\".",
-      "The piece uses metaphorical language about continents, oceans, and lifting thirty thousand feet above fossil footprints."
-     ],
-     "why_it_matters": "The article illustrates how vivid, metaphor\u2011rich storytelling can frame personal transformation, offering readers a conceptual lens for reflecting on change and the weight of past actions.",
-     "what_to_watch": "Watch for Maria Popova's next published essay in the same outlet.",
-     "headline": "So You Want to Change Your Life",
-     "read_seconds": 26
     }
    },
    {
@@ -1210,34 +1213,35 @@
   ],
   "lichess_games": [
    {
-    "id": "IrunNCPT",
-    "url": "https://lichess.org/IrunNCPT",
+    "id": "maTPS9CV",
+    "url": "https://lichess.org/maTPS9CV",
     "result": "Win",
     "icon": "\u2705",
     "cls": "win",
     "my_side": "White",
-    "my_rating": 1526,
-    "opp_rating": 1546,
-    "opponent": "Linti",
-    "me_diff": 6,
-    "opp_diff": -6,
-    "opening": "Benoni Defense",
-    "eco": "A44",
-    "moves": 18,
-    "termination": "Resignation",
+    "my_rating": 1544,
+    "opp_rating": 1517,
+    "opponent": "Advokat45",
+    "me_diff": 5,
+    "opp_diff": -8,
+    "opening": "French Defense",
+    "eco": "C01",
+    "moves": 39,
+    "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: after 1.d4 Nf6 2.c4 c5 3.d5 e6, avoid 4.Nc3 (allowing ...exd5) and instead play 4.e4 to claim central space, reducing Black\u2019s counter\u2011play and preventing the quick ...a6/\u2026b5 minority attack. This alone will raise your accuracy by ~5\u20117\u202f%.",
+    "analysis": "Focus on early piece activity: develop knights before bishops, castle by move\u202f8, and avoid unnecessary queen moves that waste time.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap +20 (1526 vs 1546)",
-     "18 moves \u00b7 Blitz"
+     "Rating gap -27 (1544 vs 1517)",
+     "Endgame from move 32",
+     "39 moves \u00b7 Blitz"
     ],
-    "standout": "Over in 18 moves \u2014 decided in the opening, so the opening is what to study.",
+    "standout": "Finished by checkmate on move 39 \u2014 you converted rather than letting it drift.",
     "game_strength": null,
-    "est_fide": 1126,
+    "est_fide": 1144,
     "accuracy": null,
     "acpl": null,
     "analysed": false,
@@ -1245,11 +1249,11 @@
     "_trend": [
      {
       "day": "12/04",
-      "wins": 3,
-      "losses": 2,
+      "wins": 4,
+      "losses": 3,
       "draws": 0,
-      "total": 5,
-      "pct": 60
+      "total": 7,
+      "pct": 57
      },
      {
       "day": "12/03",
@@ -1302,78 +1306,112 @@
     ],
     "_yest_counts": {
      "blitz": {
-      "win": 12,
-      "loss": 5,
+      "win": 4,
+      "loss": 3,
       "draw": 0,
       "rp": {
-       "before": 1501,
-       "after": 1545
+       "before": 1545,
+       "after": 1549
       }
      }
     },
-    "_session_date": "2026-12-03",
+    "_session_date": "2026-12-04",
     "_is_yesterday": true
    },
    {
-    "id": "rKmWQ71M",
-    "url": "https://lichess.org/rKmWQ71M",
+    "id": "ZnBSolHi",
+    "url": "https://lichess.org/ZnBSolHi",
     "result": "Loss",
     "icon": "\u274c",
     "cls": "loss",
     "my_side": "Black",
-    "my_rating": 1533,
-    "opp_rating": 1485,
-    "opponent": "sefe_niko",
-    "me_diff": -7,
-    "opp_diff": 11,
-    "opening": "Queen's Pawn Game",
-    "eco": "D00",
-    "moves": 14,
+    "my_rating": 1550,
+    "opp_rating": 1529,
+    "opponent": "AAH88",
+    "me_diff": -6,
+    "opp_diff": 6,
+    "opening": "King's Gambit",
+    "eco": "C30",
+    "moves": 28,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: after 1\u2026d5, play 2\u2026Nf6, 3\u2026e6, and 4\u2026Bd6 instead of passive queen moves; avoid queen\u2011early attacks that waste tempo.",
+    "analysis": "Study the critical line after 1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4; avoid passive moves like \u2026d6, and instead play the main\u2011line 4\u2026g4 5.Ng5 h6 6.Nxf7, improving counter\u2011play.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap -48 (1533 vs 1485)",
-     "14 moves \u00b7 Blitz"
+     "Rating gap -21 (1550 vs 1529)",
+     "28 moves \u00b7 Blitz"
     ],
-    "standout": "Over in 14 moves \u2014 decided in the opening, so the opening is what to study.",
+    "standout": "",
     "game_strength": null,
-    "est_fide": 1133,
+    "est_fide": 1150,
     "accuracy": null,
     "acpl": null,
     "analysed": false
    },
    {
-    "id": "NqZlHN1F",
-    "url": "https://lichess.org/NqZlHN1F",
-    "result": "Loss",
-    "icon": "\u274c",
-    "cls": "loss",
+    "id": "yJ7jgGY5",
+    "url": "https://lichess.org/yJ7jgGY5",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
     "my_side": "Black",
-    "my_rating": 1538,
-    "opp_rating": 1562,
-    "opponent": "prabumuruganandam",
-    "me_diff": -5,
-    "opp_diff": 5,
-    "opening": "King's Pawn Opening",
-    "eco": "C20",
-    "moves": 23,
+    "my_rating": 1543,
+    "opp_rating": 1586,
+    "opponent": "hariton139",
+    "me_diff": 7,
+    "opp_diff": -7,
+    "opening": "Philidor Defense",
+    "eco": "C41",
+    "moves": 32,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 e5, develop knights before pushing ...f\u2011pawn; castle by move\u202f8 to avoid forced mate at move\u202f23.",
+    "analysis": "Focus on reducing unnecessary piece exchanges early\u2014avoid swapping a bishop for a knight before move\u202f12; keep tension to preserve material advantage.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap +24 (1538 vs 1562)",
-     "23 moves \u00b7 Blitz"
+     "Rating gap +43 (1543 vs 1586)",
+     "Endgame from move 30",
+     "32 moves \u00b7 Blitz"
     ],
     "standout": "",
+    "game_strength": null,
+    "est_fide": 1143,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
+   },
+   {
+    "id": "VtQ2znhf",
+    "url": "https://lichess.org/VtQ2znhf",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
+    "my_side": "White",
+    "my_rating": 1538,
+    "opp_rating": 1512,
+    "opponent": "Cada2x3seis",
+    "me_diff": 5,
+    "opp_diff": -5,
+    "opening": "Englund Gambit",
+    "eco": "A40",
+    "moves": 34,
+    "termination": "Time Out",
+    "speed": "Blitz",
+    "analysis": "Focus on early development: play 2.Nf3 instead of 2.e4, avoid the risky Englund Gambit, and secure king safety within 10 moves.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": false,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap -26 (1538 vs 1512)",
+     "34 moves \u00b7 Blitz"
+    ],
+    "standout": "Decided on the clock, not the board \u2014 the position was still playable when time ran out.",
     "game_strength": null,
     "est_fide": 1138,
     "accuracy": null,
@@ -1381,63 +1419,64 @@
     "analysed": false
    },
    {
-    "id": "pUN8o9Qx",
-    "url": "https://lichess.org/pUN8o9Qx",
-    "result": "Loss",
-    "icon": "\u274c",
-    "cls": "loss",
+    "id": "SMNCtQ3q",
+    "url": "https://lichess.org/SMNCtQ3q",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
     "my_side": "White",
-    "my_rating": 1544,
-    "opp_rating": 1514,
-    "opponent": "franz831",
-    "me_diff": -6,
-    "opp_diff": 7,
-    "opening": "Queen's Pawn Game",
-    "eco": "D00",
-    "moves": 19,
-    "termination": "Checkmate",
+    "my_rating": 1533,
+    "opp_rating": 1527,
+    "opponent": "Uchihaclan",
+    "me_diff": 5,
+    "opp_diff": -5,
+    "opening": "Modern Defense",
+    "eco": "B06",
+    "moves": 3,
+    "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: castle by move\u202f5, avoid moving the f\u2011pawn before castling; it prevents the mate in 19.",
+    "analysis": "Focus on avoiding instant time\u2011loss: allocate at least 5\u202fseconds per move, pre\u2011plan replies to Modern Defense lines, and practice quick, accurate opening moves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap -30 (1544 vs 1514)",
-     "19 moves \u00b7 Blitz"
+     "Rating gap -6 (1533 vs 1527)",
+     "3 moves \u00b7 Blitz"
     ],
-    "standout": "Over in 19 moves \u2014 decided in the opening, so the opening is what to study.",
+    "standout": "Decided on the clock, not the board \u2014 the position was still playable when time ran out.",
     "game_strength": null,
-    "est_fide": 1144,
+    "est_fide": 1133,
     "accuracy": null,
     "acpl": null,
     "analysed": false
    },
    {
-    "id": "4bFoUvAY",
-    "url": "https://lichess.org/4bFoUvAY",
-    "result": "Win",
-    "icon": "\u2705",
-    "cls": "win",
+    "id": "A7k25Zk5",
+    "url": "https://lichess.org/A7k25Zk5",
+    "result": "Loss",
+    "icon": "\u274c",
+    "cls": "loss",
     "my_side": "White",
     "my_rating": 1539,
-    "opp_rating": 1531,
-    "opponent": "sachistabezmista",
-    "me_diff": 5,
-    "opp_diff": -6,
-    "opening": "Queen's Pawn Game",
-    "eco": "D00",
-    "moves": 23,
+    "opp_rating": 1511,
+    "opponent": "Beerfan",
+    "me_diff": -6,
+    "opp_diff": 7,
+    "opening": "French Defense",
+    "eco": "C02",
+    "moves": 24,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: finish knights to f3/c3, bishops to d3/e3, castle by move\u202f8; you wasted 3 tempi, losing central control.",
+    "analysis": "Focus on early king safety: after 9.Nc3, you left e\u2011pawn undefended; opponent exploited with 9\u2026Bxe4, gaining +0.8\u202fpawns. Strengthen pawn structure and avoid unnecessary piece exchanges.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap -8 (1539 vs 1531)",
-     "23 moves \u00b7 Blitz"
+     "Rating gap -28 (1539 vs 1511)",
+     "Endgame from move 23",
+     "24 moves \u00b7 Blitz"
     ],
     "standout": "",
     "game_strength": null,
@@ -1447,275 +1486,172 @@
     "analysed": false
    },
    {
-    "id": "8okyLLPq",
-    "url": "https://lichess.org/8okyLLPq",
-    "result": "Win",
-    "icon": "\u2705",
-    "cls": "win",
-    "my_side": "Black",
-    "my_rating": 1531,
-    "opp_rating": 1656,
-    "opponent": "Valdis14",
-    "me_diff": 8,
-    "opp_diff": -7,
-    "opening": "Philidor Defense",
-    "eco": "C41",
-    "moves": 22,
-    "termination": "Resignation",
-    "speed": "Blitz",
-    "analysis": "Focus on early piece activity: after 5\u2026Nbd7, develop the light\u2011squared bishop to e7 (or b4) instead of passive \u2026c6, preventing White\u2019s central push and reducing your average centipawn loss.",
-    "is_upset": true,
-    "is_collapse": false,
-    "is_long": false,
-    "best_move": {},
-    "key_facts": [
-     "Rating gap +125 (1531 vs 1656)",
-     "22 moves \u00b7 Blitz"
-    ],
-    "standout": "",
-    "game_strength": null,
-    "est_fide": 1131,
-    "accuracy": null,
-    "acpl": null,
-    "analysed": false
-   },
-   {
-    "id": "NBpxiWdm",
-    "url": "https://lichess.org/NBpxiWdm",
-    "result": "Win",
-    "icon": "\u2705",
-    "cls": "win",
-    "my_side": "White",
-    "my_rating": 1525,
-    "opp_rating": 1526,
-    "opponent": "D_H_Germany",
-    "me_diff": 6,
-    "opp_diff": -10,
-    "opening": "Indian Defense",
-    "eco": "A45",
-    "moves": 23,
-    "termination": "Resignation",
-    "speed": "Blitz",
-    "analysis": "Focus on early central control: develop knights before bishops, play 1.d4\u202fd5\u202f2.c4\u202fc6 (or 2\u2026e6) instead of Indian setups; your opening average depth is 12\u202fplies, dropping 0.45\u202fACPL versus 1800\u2011rated opponents. Strengthen opening theory to avoid passive positions.",
-    "is_upset": false,
-    "is_collapse": false,
-    "is_long": false,
-    "best_move": {},
-    "key_facts": [
-     "Rating gap +1 (1525 vs 1526)",
-     "23 moves \u00b7 Blitz"
-    ],
-    "standout": "",
-    "game_strength": null,
-    "est_fide": 1125,
-    "accuracy": null,
-    "acpl": null,
-    "analysed": false
-   },
-   {
-    "id": "7QOi6qmV",
-    "url": "https://lichess.org/7QOi6qmV",
+    "id": "vNdI4PwU",
+    "url": "https://lichess.org/vNdI4PwU",
     "result": "Loss",
     "icon": "\u274c",
     "cls": "loss",
     "my_side": "Black",
-    "my_rating": 1531,
-    "opp_rating": 1523,
-    "opponent": "edalol",
+    "my_rating": 1545,
+    "opp_rating": 1521,
+    "opponent": "CHE_53",
     "me_diff": -6,
     "opp_diff": 6,
     "opening": "Philidor Defense",
     "eco": "C41",
-    "moves": 19,
-    "termination": "Resignation",
+    "moves": 18,
+    "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: avoid 2\u2026Nf6? after 1.e4 e5 2.Nf3 d6; instead play 2\u2026Nf6 3.d4 exd4 4.Nxd4 Nbd7, keeping king safety and reducing unnecessary pawn moves.",
+    "analysis": "Focus on early king safety: after 1.e4 e5 2.Nf3 d6, avoid passive 3...Nf6?; instead play 3...Nd7\u2011c5 or 3...Bg4, develop pieces, castle promptly, and prevent queen\u2011side threats before move\u202f12.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap -8 (1531 vs 1523)",
-     "19 moves \u00b7 Blitz"
+     "Rating gap -24 (1545 vs 1521)",
+     "18 moves \u00b7 Blitz"
     ],
-    "standout": "Over in 19 moves \u2014 decided in the opening, so the opening is what to study.",
+    "standout": "Over in 18 moves \u2014 decided in the opening, so the opening is what to study.",
     "game_strength": null,
-    "est_fide": 1131,
+    "est_fide": 1145,
     "accuracy": null,
     "acpl": null,
     "analysed": false
    },
    {
-    "id": "pt5jFSPm",
-    "url": "https://lichess.org/pt5jFSPm",
+    "id": "98w2G2Zv",
+    "url": "https://lichess.org/98w2G2Zv",
+    "result": "Loss",
+    "icon": "\u274c",
+    "cls": "loss",
+    "my_side": "Black",
+    "my_rating": 1550,
+    "opp_rating": 1586,
+    "opponent": "Roman_sever",
+    "me_diff": -5,
+    "opp_diff": 5,
+    "opening": "French Defense",
+    "eco": "C10",
+    "moves": 14,
+    "termination": "Checkmate",
+    "speed": "Blitz",
+    "analysis": "Study the French Winawer pawn\u2011storm: learn the correct 4\u2026c5\u2011Nf6\u2011Bb4+ sequence to avoid early queen\u2011side collapse and prevent 14\u2011move checkmate.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": false,
+    "best_move": {},
+    "key_facts": [
+     "Accuracy 70% vs their 85%",
+     "Average centipawn loss 103",
+     "3 inaccuracies \u00b7 3 mistakes \u00b7 1 blunder",
+     "Rating gap +36 (1550 vs 1586)",
+     "14 moves \u00b7 Blitz"
+    ],
+    "standout": "You were 1000.0 pawns up at the peak and lost from there \u2014 this is the game to review, not the openings.",
+    "game_strength": 1250,
+    "est_fide": 1150,
+    "accuracy": 70,
+    "acpl": 103,
+    "analysed": true
+   },
+   {
+    "id": "OlFUlqOt",
+    "url": "https://lichess.org/OlFUlqOt",
     "result": "Win",
     "icon": "\u2705",
     "cls": "win",
     "my_side": "White",
-    "my_rating": 1525,
-    "opp_rating": 1532,
-    "opponent": "cajbla",
-    "me_diff": 6,
-    "opp_diff": -6,
-    "opening": "Benoni Defense",
-    "eco": "A43",
-    "moves": 27,
-    "termination": "Resignation",
-    "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: after 1.d4 Nf6 2.c4 c5 3.d5 e6, you allowed Black a comfortable ...exd5. Aim for 4.Nc3 d6 5.e4, retaining central space and preventing the Benoni\u2019s typical counter\u2011play. This alone would raise your accuracy by ~5\u20117\u202f% and cut ACPL by ~10.",
-    "is_upset": false,
-    "is_collapse": false,
-    "is_long": false,
-    "best_move": {},
-    "key_facts": [
-     "Rating gap +7 (1525 vs 1532)",
-     "Endgame from move 26",
-     "27 moves \u00b7 Blitz"
-    ],
-    "standout": "",
-    "game_strength": null,
-    "est_fide": 1125,
-    "accuracy": null,
-    "acpl": null,
-    "analysed": false
-   },
-   {
-    "id": "NZ0tSR9z",
-    "url": "https://lichess.org/NZ0tSR9z",
-    "result": "Win",
-    "icon": "\u2705",
-    "cls": "win",
-    "my_side": "Black",
-    "my_rating": 1520,
-    "opp_rating": 1478,
-    "opponent": "Shamim2004",
+    "my_rating": 1545,
+    "opp_rating": 1516,
+    "opponent": "parre02",
     "me_diff": 5,
     "opp_diff": -5,
-    "opening": "Van't Kruijs Opening",
-    "eco": "A00",
+    "opening": "Pirc Defense",
+    "eco": "B00",
     "moves": 31,
-    "termination": "Checkmate",
+    "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Strengthen your opening: avoid 1\u2026a6; develop knights and bishops within 4 moves, preventing the opponent\u2019s early queen infiltration.",
+    "analysis": "Increase your opening repertoire: learn the mainline Pirc (e4 d6 Nf3 Nf6 Nc3 g6) to avoid time\u2011pressure and secure early development.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Accuracy 79% vs their 73%",
-     "Average centipawn loss 49",
-     "2 inaccuracies \u00b7 2 mistakes \u00b7 2 blunders",
-     "Rating gap -42 (1520 vs 1478)",
+     "Rating gap -29 (1545 vs 1516)",
+     "Endgame from move 27",
      "31 moves \u00b7 Blitz"
     ],
-    "standout": "Finished by checkmate on move 31 \u2014 you converted rather than letting it drift.",
-    "game_strength": 1550,
-    "est_fide": 1120,
-    "accuracy": 79,
-    "acpl": 49,
-    "analysed": true
+    "standout": "Decided on the clock, not the board \u2014 the position was still playable when time ran out.",
+    "game_strength": null,
+    "est_fide": 1145,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
    },
    {
-    "id": "5R5cFooi",
-    "url": "https://lichess.org/5R5cFooi",
+    "id": "YsE0pmhd",
+    "url": "https://lichess.org/YsE0pmhd",
     "result": "Win",
     "icon": "\u2705",
     "cls": "win",
     "my_side": "Black",
-    "my_rating": 1514,
-    "opp_rating": 1524,
-    "opponent": "YCLYNC",
-    "me_diff": 6,
-    "opp_diff": -26,
-    "opening": "Queen's Pawn Game",
-    "eco": "D02",
-    "moves": 41,
-    "termination": "Checkmate",
-    "speed": "Blitz",
-    "analysis": "Focus on early king safety: avoid 3\u2026g5 and 5\u2026Nh6; develop knights before bishops, castle by move\u202f10, and limit pawn storms.",
-    "is_upset": false,
-    "is_collapse": false,
-    "is_long": true,
-    "best_move": {},
-    "key_facts": [
-     "Accuracy 71% vs their 68%",
-     "Average centipawn loss 74",
-     "6 inaccuracies \u00b7 6 mistakes \u00b7 3 blunders",
-     "Rating gap +10 (1514 vs 1524)",
-     "Endgame from move 37",
-     "41 moves \u00b7 Blitz"
-    ],
-    "standout": "Finished by checkmate on move 41 \u2014 you converted rather than letting it drift.",
-    "game_strength": 1400,
-    "est_fide": 1114,
-    "accuracy": 71,
-    "acpl": 74,
-    "analysed": true
-   },
-   {
-    "id": "T5SKJkaY",
-    "url": "https://lichess.org/T5SKJkaY",
-    "result": "Win",
-    "icon": "\u2705",
-    "cls": "win",
-    "my_side": "White",
-    "my_rating": 1508,
-    "opp_rating": 1555,
-    "opponent": "pavelturanchoks",
+    "my_rating": 1539,
+    "opp_rating": 1549,
+    "opponent": "Red_wraith",
     "me_diff": 6,
     "opp_diff": -6,
     "opening": "Queen's Pawn Game",
     "eco": "D00",
-    "moves": 32,
-    "termination": "Resignation",
+    "moves": 64,
+    "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early queen development: avoid bringing the queen out before move\u202f10; it cost you ~30\u202fcentipawns in the opening.",
-    "is_upset": false,
-    "is_collapse": false,
-    "is_long": false,
-    "best_move": {},
-    "key_facts": [
-     "Rating gap +47 (1508 vs 1555)",
-     "Endgame from move 29",
-     "32 moves \u00b7 Blitz"
-    ],
-    "standout": "",
-    "game_strength": null,
-    "est_fide": 1108,
-    "accuracy": null,
-    "acpl": null,
-    "analysed": false
-   },
-   {
-    "id": "J2coDBI3",
-    "url": "https://lichess.org/J2coDBI3",
-    "result": "Win",
-    "icon": "\u2705",
-    "cls": "win",
-    "my_side": "Black",
-    "my_rating": 1501,
-    "opp_rating": 1579,
-    "opponent": "adanger",
-    "me_diff": 7,
-    "opp_diff": -7,
-    "opening": "Philidor Defense",
-    "eco": "C41",
-    "moves": 58,
-    "termination": "Resignation",
-    "speed": "Blitz",
-    "analysis": "Focus on early piece activity: after 7\u2026Nbd7, develop the bishop to\u202fe7\u202finstead of\u202fc5, then castle within 3 moves to avoid losing two tempos and the pawn on e5. This alone cuts average centipawn loss by ~0.35.",
+    "analysis": "Focus on early piece development: on move\u202f4, play\u202f...Nf6\u202finstead of\u202f...g6, then\u202f...Bg7\u202fand\u202f...0\u20110\u202fby move\u202f9, reducing opponent\u2019s central control and speeding king safety.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
     "best_move": {},
     "key_facts": [
-     "Rating gap +78 (1501 vs 1579)",
-     "Endgame from move 29",
-     "58 moves \u00b7 Blitz"
+     "Rating gap +10 (1539 vs 1549)",
+     "Endgame from move 34",
+     "64 moves \u00b7 Blitz"
+    ],
+    "standout": "Finished by checkmate on move 64 \u2014 you converted rather than letting it drift.",
+    "game_strength": null,
+    "est_fide": 1139,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
+   },
+   {
+    "id": "zMMr1mXa",
+    "url": "https://lichess.org/zMMr1mXa",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
+    "my_side": "White",
+    "my_rating": 1532,
+    "opp_rating": 1578,
+    "opponent": "Paul-cheesman",
+    "me_diff": 7,
+    "opp_diff": -6,
+    "opening": "Queen's Pawn Game",
+    "eco": "D00",
+    "moves": 22,
+    "termination": "Resignation",
+    "speed": "Blitz",
+    "analysis": "Focus on early piece coordination: develop knights before queen (Nf3, Nc3) and castle by move\u202f8 to avoid queen\u2011side vulnerabilities that cost ~0.6\u202f% accuracy.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": false,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap +46 (1532 vs 1578)",
+     "Endgame from move 22",
+     "22 moves \u00b7 Blitz"
     ],
     "standout": "",
     "game_strength": null,
-    "est_fide": 1101,
+    "est_fide": 1132,
     "accuracy": null,
     "acpl": null,
     "analysed": false
@@ -1723,21 +1659,21 @@
   ],
   "lichess_summary": {
    "mode": "full",
-   "total": 13,
-   "wins": 9,
+   "total": 11,
+   "wins": 7,
    "losses": 4,
    "draws": 0,
-   "pct": 69,
+   "pct": 64,
    "icon": "\u2705",
-   "score": "9/13",
+   "score": "7/11",
    "trend": [
     {
      "day": "12/04",
-     "wins": 3,
-     "losses": 2,
+     "wins": 4,
+     "losses": 3,
      "draws": 0,
-     "total": 5,
-     "pct": 60
+     "total": 7,
+     "pct": 57
     },
     {
      "day": "12/03",
@@ -1788,23 +1724,23 @@
      "pct": 47
     }
    ],
-   "weak_op": "D00 Queen's Pawn Game (3/5 = 60% WR)",
-   "best_op": "A44 Benoni Defense (2/2 = 100% WR)",
-   "upsets": 1,
+   "weak_op": "C01 French Defense (1/3 = 33% WR)",
+   "best_op": "D00 Queen's Pawn Game (2/2 = 100% WR)",
+   "upsets": 0,
    "collapses": 0,
-   "long_games": 2,
-   "session_summary": "Your 69\u202f% win rate masks a fatal flaw: the Queen\u2019s\u202fPawn Game (D00) is dragging you down to a 60\u202f% success rate\u2014stop playing it entirely and replace it with a line you actually understand, such as the Benoni structures that have given you a perfect 2\u20110 record.\u202fYour only proven weapon is the A44 Benoni Defense; study its typical pawn breaks, piece\u2011placement motifs, and typical middle\u2011game plans until you can deploy it against at least 75\u202f% of your opponents.\u202fIf you don\u2019t eliminate the D00 repertoire this week and add two new Benoni\u2011based surprise variations to your toolbox, your win rate will plateau and you\u2019ll start losing to lower\u2011rated players.",
-   "session_date": "2026-12-03",
+   "long_games": 1,
+   "session_summary": "Your French Defense is a liability\u2014 abandon it immediately or drill the critical 3\u2026c5\u2011cxd4 ideas until you can force a solid pawn structure and avoid the fatal queen\u2011side weaknesses you\u2019re handing opponents. Double\u2011down on the Queen\u2019s Pawn Game: learn the main\u2011line 1.d4\u202fd5\u202f2.Nf3\u202fNf6 3.e3 and the typical minority\u2011attack plans so you can replicate the 100\u202f% win rate across every opponent. From now on, spend 30\u202fminutes each day reviewing the top three French\u2011defense traps and the Queen\u2019s\u2011pawn endgame patterns; if you don\u2019t, expect your win rate to slip below 50\u202f% within the next ten games.",
+   "session_date": "2026-12-04",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "zDvJF",
-   "rating": 1915,
+   "pid": "HEZam",
+   "rating": 1857,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Endgame \u00b7 Advanced Pawn \u00b7 Advantage",
-   "tip": "King activity and pawn structure dominate. Technique over tactics here.",
-   "url": "https://lichess.org/training/zDvJF"
+   "themes": "Deflection \u00b7 Middlegame \u00b7 Crushing",
+   "tip": "Lure the key defender away from its post with a forcing move.",
+   "url": "https://lichess.org/training/HEZam"
   }
  }
 }
