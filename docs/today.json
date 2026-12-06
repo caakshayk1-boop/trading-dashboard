@@ -1,5 +1,5 @@
 {
- "build_id": "20261206T090230",
+ "build_id": "20261206T105747",
  "date": "2026-12-06",
  "date_str": "Sunday, December 06 2026",
  "picks": [
@@ -411,122 +411,122 @@
  "picks_week": null,
  "open_context": {},
  "ipos": {
-  "count": 10,
+  "count": 9,
   "months": 12,
-  "built_on": "2026-11-29",
+  "built_on": "2026-12-06",
   "summary": {
-   "count": 10,
+   "count": 9,
    "up": 6,
-   "down": 4,
-   "up_pct": 60.0,
-   "median_pct": 31.1
+   "down": 3,
+   "up_pct": 66.7,
+   "median_pct": 10.5
   },
   "rows": [
    {
-    "sym": "SUDEEPPHRM",
-    "months_listed": 12.0,
-    "first_close": 774.15,
-    "last_close": 1293.4,
-    "since_listing_pct": 67.1,
-    "high": 1344.2,
-    "low": 530.0,
-    "from_high_pct": -3.8,
-    "below_first_ever": true,
-    "sessions": 246,
-    "listed_on": "2025-11-28"
-   },
-   {
-    "sym": "PARKHOSPS",
-    "months_listed": 11.4,
-    "first_close": 147.95,
-    "last_close": 236.34,
-    "since_listing_pct": 59.7,
-    "high": 299.3,
-    "low": 143.92,
-    "from_high_pct": -21.0,
-    "below_first_ever": true,
-    "sessions": 233,
-    "listed_on": "2025-12-17"
-   },
-   {
     "sym": "CORONA",
-    "months_listed": 11.4,
+    "months_listed": 11.7,
     "first_close": 1438.4,
-    "last_close": 2283.7,
-    "since_listing_pct": 58.8,
+    "last_close": 2364.6,
+    "since_listing_pct": 64.4,
     "high": 2539.4,
     "low": 1347.7,
-    "from_high_pct": -10.1,
+    "from_high_pct": -6.9,
     "below_first_ever": true,
-    "sessions": 235,
+    "sessions": 240,
     "listed_on": "2025-12-15"
    },
    {
-    "sym": "MEESHO",
-    "months_listed": 11.6,
-    "first_close": 170.09,
-    "last_close": 258.44,
-    "since_listing_pct": 51.9,
-    "high": 259.92,
-    "low": 134.77,
-    "from_high_pct": -0.6,
+    "sym": "AEQUS",
+    "months_listed": 11.8,
+    "first_close": 151.29,
+    "last_close": 242.29,
+    "since_listing_pct": 60.1,
+    "high": 288.15,
+    "low": 115.11,
+    "from_high_pct": -15.9,
     "below_first_ever": true,
-    "sessions": 238,
+    "sessions": 243,
     "listed_on": "2025-12-10"
    },
    {
-    "sym": "AEQUS",
+    "sym": "MEESHO",
+    "months_listed": 11.8,
+    "first_close": 170.09,
+    "last_close": 268.7,
+    "since_listing_pct": 58.0,
+    "high": 268.7,
+    "low": 134.77,
+    "from_high_pct": 0.0,
+    "below_first_ever": true,
+    "sessions": 243,
+    "listed_on": "2025-12-10"
+   },
+   {
+    "sym": "PARKHOSPS",
     "months_listed": 11.6,
-    "first_close": 151.29,
-    "last_close": 222.65,
-    "since_listing_pct": 47.2,
-    "high": 288.15,
-    "low": 115.11,
-    "from_high_pct": -22.7,
+    "first_close": 147.95,
+    "last_close": 230.53,
+    "since_listing_pct": 55.8,
+    "high": 299.3,
+    "low": 143.92,
+    "from_high_pct": -23.0,
     "below_first_ever": true,
     "sessions": 238,
-    "listed_on": "2025-12-10"
+    "listed_on": "2025-12-17"
+   },
+   {
+    "sym": "ICICIAMC",
+    "months_listed": 11.5,
+    "first_close": 2585.9,
+    "last_close": 2857.2,
+    "since_listing_pct": 10.5,
+    "high": 3538.5,
+    "low": 2585.9,
+    "from_high_pct": -19.3,
+    "below_first_ever": false,
+    "sessions": 236,
+    "listed_on": "2025-12-19"
    }
   ],
   "worst": [
    {
     "sym": "HEG",
-    "months_listed": 4.4,
+    "months_listed": 4.6,
     "first_close": 587.35,
-    "last_close": 285.79,
-    "since_listing_pct": -51.3,
+    "last_close": 353.8,
+    "since_listing_pct": -39.8,
     "high": 739.25,
     "low": 198.78,
-    "from_high_pct": -61.3,
+    "from_high_pct": -52.1,
     "below_first_ever": true,
-    "sessions": 91,
+    "sessions": 96,
     "listed_on": "2026-07-17"
    },
    {
     "sym": "WAKEFIT",
-    "months_listed": 11.4,
+    "months_listed": 11.7,
     "first_close": 192.29,
-    "last_close": 138.14,
+    "last_close": 138.02,
     "since_listing_pct": -28.2,
     "high": 215.8,
     "low": 113.04,
     "from_high_pct": -36.0,
     "below_first_ever": true,
-    "sessions": 234,
+    "sessions": 239,
     "listed_on": "2025-12-15"
    },
    {
-    "sym": "SKFINDUS",
-    "months_listed": 11.7,
-    "first_close": 2693.0,
-    "last_close": 2474.3,
-    "since_listing_pct": -8.1,
-    "high": 3062.8,
-    "low": 2038.2,
-    "from_high_pct": -19.2,
+    "sym": "ICICIPRULI",
+    "months_listed": 4.6,
+    "first_close": 497.15,
+    "last_close": 473.0,
+    "since_listing_pct": -4.9,
+    "high": 522.35,
+    "low": 407.0,
+    "from_high_pct": -9.4,
     "below_first_ever": true,
-    "sessions": 239,
-    "listed_on": "2025-12-08"
+    "sessions": 96,
+    "listed_on": "2026-07-17"
    }
   ]
  },
@@ -538,13 +538,13 @@
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "17 days old",
+    "age": "18 days old",
     "note": "older than its daily refresh"
    },
    {
     "dataset": "Stock screen",
     "status": "STALE",
-    "age": "25h old",
+    "age": "27h old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1090,18 +1090,28 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-06",
-   "age_days": 0.0,
+   "age_days": 0.1,
    "is_fallback": false
   },
   "smart_reads": [
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "Warren Buffett\u2019s wealth creation lessons for Indian investors: Why patience, discipline and compounding matter",
-    "link": "https://www.livemint.com/money/personal-finance/warren-buffett-s-wealth-creation-lessons-for-indian-investors-why-patience-discipline-and-compounding-matter-11796473014160.html",
-    "summary": "Warren Buffett's investment journey offers Indian investors lessons in compounding, patience and financial discipline. From resisting market speculation to identifying quality businesses, here are a few principles from the Oracle of Omaha's approach to long-term wealth creation.",
-    "date": "Dec 05, 2026",
-    "_sort": "2026-12-05T14:18:55+00:00"
+    "title": "8th Pay Commission: Axis Bank Research estimates October 2027 rollout and  \u20b93.8 lakh crore payout in FY28-FY29",
+    "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-research-estimates-october-2027-rollout-and-3-8-lakh-crore-payout-in-fy28fy29-11796523657222.html",
+    "summary": "The 8th Pay Commission may bring revised salaries and pensions from October 2027, according to Axis Bank Research. The report estimates a  \u20b93.8 lakh crore payout in FY28 and FY29, assuming a fitment factor of 1.83.",
+    "date": "Dec 06, 2026",
+    "_sort": "2026-12-06T02:46:49+00:00",
+    "smart": {
+     "what_happened": [
+      "Axis Bank Research says the 8th Pay Commission could revise salaries and pensions starting October 2027.",
+      "The firm estimates a \u20b93.8 lakh crore payout in FY28 and FY29, assuming a fitment factor of 1.83."
+     ],
+     "why_it_matters": "The projected payout represents a substantial increase in government expenditure, affecting fiscal deficits and budget allocations for the next two financial years. It also signals higher disposable income for a large segment of the workforce, which could influence consumption patterns and overall economic growth.",
+     "what_to_watch": "Watch for the official government notification confirming the October 2027 implementation date of the 8th Pay Commission.",
+     "headline": "Axis Bank: 8th Pay Commission rollout Oct 2027, \u20b93.8 lakh crore payout",
+     "read_seconds": 20
+    }
    },
    {
     "source": "The Marginalian",
@@ -1119,17 +1129,7 @@
     "link": "https://www.livemint.com/opinion/online-views/us-policymakers-obsession-with-the-goods-trade-makes-them-miss-where-true-value-lies-digital-and-services-exports-11796368764243.html",
     "summary": "Many US digital exports come from the entertainment industry and traditional powerhouses such as finance, law, technology and accounting. Yet politicians obsess over steel mills and soybean farms, while downplaying US industries that are bigger, more&amp;nbsp; innovative, and more globally competitive",
     "date": "Dec 04, 2026",
-    "_sort": "2026-12-04T09:30:37+00:00",
-    "smart": {
-     "what_happened": [
-      "Many US digital exports come from the entertainment industry and traditional powerhouses such as finance, law, technology and accounting.",
-      "Politicians obsess over steel mills and soybean farms, while downplaying US industries that are bigger, more innovative, and more globally competitive."
-     ],
-     "why_it_matters": "The emphasis on tangible goods in trade policy diverts attention and resources away from sectors that generate a growing share of U.S. export earnings and have higher productivity potential, potentially limiting the country's competitive advantage in the global economy.",
-     "what_to_watch": "The release of the next U.S. services and digital trade statistics report, scheduled for the upcoming quarter, to gauge the growth of these overlooked export categories.",
-     "headline": "Policymakers focus on goods trade, overlook digital and services exports",
-     "read_seconds": 25
-    }
+    "_sort": "2026-12-04T09:30:37+00:00"
    },
    {
     "source": "Economic Times",
@@ -1150,12 +1150,12 @@
     "_sort": "2026-12-03T11:00:00+00:00",
     "smart": {
      "what_happened": [
-      "The author describes her ageing father quoting Rilke: \u201cYou must change your life.\u201d",
-      "He resisted accepting that advice for himself."
+      "The author describes her ageing father's habit of quoting Rilke's line \u201cYou must change your life.\u201d",
+      "She notes that despite the quote, her father resisted accepting that advice for himself."
      ],
-     "why_it_matters": "The piece highlights the tension between appreciating philosophical wisdom and applying it personally, illustrating how even close family members may struggle to internalize the very insights they admire, a theme that resonates with readers confronting their own resistance to change.",
-     "what_to_watch": "Any future reflections the author shares about how her father's attitude evolves regarding personal change.",
-     "headline": "Father quotes Rilke about changing life",
+     "why_it_matters": "The piece highlights the psychological tension between intellectual acknowledgment of personal growth and the emotional difficulty of applying that insight to one's own life, illustrating a common human experience that can affect decision\u2011making and well\u2011being.",
+     "what_to_watch": "Observe whether the author later discusses any steps her father takes toward embracing change, as this would indicate a shift in his attitude.",
+     "headline": "Vicky Grut writes about father's resistance to change",
      "read_seconds": 20
     }
    },
@@ -1169,11 +1169,11 @@
     "_sort": "2026-12-02T22:31:48+00:00",
     "smart": {
      "what_happened": [
-      "The administration announced proposed regulations that would require schools to serve more protein and whole grains.",
-      "The proposals also aim to reduce added sugars and fried foods in school meals, pending approval."
+      "The Trump administration has proposed new regulations for school meals.",
+      "The rules would require schools to serve more protein and whole grains and to cut added sugars and fried foods."
      ],
-     "why_it_matters": "The changes could significantly alter the nutritional composition of meals served in schools, affecting student health outcomes and requiring adjustments by school food service providers.",
-     "what_to_watch": "Watch for the approval of the proposed regulations.",
+     "why_it_matters": "The proposed changes could significantly alter the nutritional composition of meals served under the federal school lunch program, affecting millions of students' diets and potentially influencing public health outcomes related to childhood obesity and nutrition.",
+     "what_to_watch": "Watch for the USDA's final approval and publication of the new school meal regulations.",
      "headline": "Trump administration proposes new school meal regulations",
      "read_seconds": 20
     }
@@ -1224,7 +1224,7 @@
     "moves": 39,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: avoid leaving isolated d\u2011pawns after 4\u2026e6; keep c\u2011 and e\u2011pawns connected, reducing opponent\u2019s counter\u2011play and improving endgame conversion.",
+    "analysis": "Focus on early piece development: on move\u202f4\u202fyou played\u202fNf3\u202finstead of\u202fBd3\u202for\u202fc3, delaying central control and allowing Black\u2019s ...Bb4+. Aim to complete development within the first\u202f8\u202fplies, targeting <30\u202fACPL.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1320,7 +1320,7 @@
     "moves": 28,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 e5 2.f4 exf4, avoid 3...Qh4+; instead play 3...d5, develop knights, and castle by move\u202f8 to prevent forced attacks.",
+    "analysis": "Focus on defending the vulnerable f7\u2011pawn after 1.e4 e5 2.f4 exf4; play 3\u2026d5 (instead of 3\u2026Qh4+) to equalize and reduce opponent\u2019s attack chances.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1353,7 +1353,7 @@
     "moves": 32,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on reducing unnecessary queen moves: after 12\u2026Qd8\u2011c7 you waste three tempi; aim for piece development instead of queen shuffling.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen; avoid 5\u2026Qd8\u2011e7, saving ~15\u202fcentipawns per move.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1387,7 +1387,7 @@
     "moves": 34,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: in the Englund Gambit, finish developing knights and bishops within 6 moves; avoid idle queen moves that waste time and increase ACPL.",
+    "analysis": "Focus on early king safety: after 1.e4 e5 2.Nf3 d5, avoid 3.Nxe5?; instead play 3.Nc3, develop pieces, and castle by move\u202f8 to reduce time pressure and prevent losing on the clock.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1420,7 +1420,7 @@
     "moves": 3,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on move\u2011order knowledge: memorize the first three Modern Defense lines (e.g., 1.e4 g6 2.d4 Bg7 3.Nc3 d6) to avoid time trouble and prevent premature resignations.",
+    "analysis": "Focus on faster development: play 1.e4 instead of 1.d4, then 2.Nf3, 3.Bc4, reaching a solid setup within 5 moves, avoiding time\u2011pressure losses.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1453,7 +1453,7 @@
     "moves": 24,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: after 1.e4 e6 2.d4 d5, you played 3.Nc3 (the Classical). Your 4.Bd3? allowed Black\u2019s ...c5 and ...Qb6 pressure. Instead, develop with 4.Nf3 and meet \u2026c5 with 5.exd5 exd5 6.Nb5, preserving central control and avoiding a cramped position. Practice the main\u2011line Classical French to reduce unnecessary piece\u2011losses.",
+    "analysis": "Focus on early piece activity: after 1.e4 e6\u202f2.d4 d5\u202f3.Nc3, develop the light\u2011squared bishop before playing ...c5; avoid passive moves like 5.Nf3\u2011d2. Aim for 10\u201112 active squares by move\u202f8. This cuts your average centipawn loss from ~35 to ~20.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1487,7 +1487,7 @@
     "moves": 18,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1\u2026e5\u202f2.Nf3\u202fd6\u202f3.d4\u202fexd4\u202f4.Nxd4, avoid 4\u2026Nf6?\u202f5.Nc3\u202fBb4?\u202f6.Bc4\u202f0\u20110\u202f7.O\u2011O\u202fc6?\u2014instead play 4\u2026Nf6\u202f5.Nc3\u202fBe7\u202f6.Be2\u202f0\u20110, keeping the king shielded and preventing the swift queen\u2011bishop battery that leads to mate. Improve move order and avoid premature pawn pushes that open lines to your king.",
+    "analysis": "Strengthen your king\u2011side early: after 1.e4 e5 2.Nf3 d6, develop with \u2026Nf6, \u2026Be7, castle before moving the d\u2011pawn; this prevents the forced mate you suffered at move\u202f18.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1520,7 +1520,7 @@
     "moves": 14,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Study the French Winawer pawn\u2011storm: master the typical ...c5\u2011...Qb6\u2011...Nf6 sequence; avoid early queen exchanges that lead to forced mate.",
+    "analysis": "Study the French Winawer mainline; avoid 5\u2026c5? and 6\u2026Qb6? which led to forced mate\u2014learn correct 5\u2026e6, 6\u2026Nf6, 7\u2026c5 ideas.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1556,7 +1556,7 @@
     "moves": 31,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on early central control: play 1.e4\u202fc5 or 1.d4\u202fd5 instead of the passive 1.e4\u202fd6; aim for +0.5\u202fpawn advantage within 8 moves.",
+    "analysis": "Focus on early king safety: castle within 8\u202fmoves and avoid leaving the king on f1 after 5\u2026g6; aim for \u2264\u202f30\u202fseconds per move in the opening.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1590,7 +1590,7 @@
     "moves": 64,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: stop moving the same knight twice (moves\u202f5\u20116); aim to bring both knights out by move\u202f8 and castle by move\u202f10. This cuts unnecessary tempo and strengthens king safety.",
+    "analysis": "Focus on early central control: develop knights to f6/c6 before pushing ...e5; aim\u202f\u2264\u202f3\u202fmoves to complete development, reducing opponent\u2019s initiative and avoiding cramped positions.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1624,7 +1624,7 @@
     "moves": 22,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: after 1.d4, avoid 2.Nc3\u2011e5 ideas; instead play 2.c4, 3.Nf3, 4.Bg5, reaching a solid Queen\u2019s Gambit structure within 6 moves. This cuts opponent\u2019s counter\u2011play and reduces average centipawn loss by ~15\u202f%.",
+    "analysis": "Focus on early piece coordination: develop knights before queen (Nf3, Nc3 by move\u202f4), avoid queen sorties until\u202f8\u202fto reduce unnecessary tempo loss.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1714,14 +1714,14 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 1,
-   "session_summary": "Your French Defense is a liability\u2014 you lose two out of three games, so ditch it immediately and replace it with a solid, theory\u2011tested line like 1.e4\u202fc6 (the Caro\u2011Kann) or 1.e4\u202fe5 (Open Games) to stop being out\u2011maneuvered in the opening. The only opening that actually works for you is the Queen\u2019s Pawn Game; study the main\u2011line d4\u2011d5\u2011c4 structures and build a repertoire around that, committing to at least three reliable continuations. From now on, allocate every practice hour to mastering those two openings, and stop wasting time on any French lines until you can prove they yield a winning score.",
+   "session_summary": "Your French Defense is a liability\u2014 abandon it immediately and replace it with a solid, theory\u2011tested line like the Tarrasch or the Advance to stop the 33% loss rate from draining your rating. The only opening that\u2019s actually delivering results is the Queen\u2019s Pawn Game; study its main\u2011line continuations (e.g., 1.d4 d5 2.Nf3 Nf6 3.c4) and make it your primary weapon. From now on, allocate every training hour to mastering those two repertoires and scrap any other opening experiments until your win\u2011rate climbs above 55%.",
    "session_date": "2026-12-04",
    "is_yesterday": false,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "6MJFJ",
-   "rating": 1998,
+   "rating": 2075,
    "level": "\ud83d\udd34 stretch",
    "themes": "Endgame \u00b7 Short \u00b7 Crushing",
    "tip": "King activity and pawn structure dominate. Technique over tactics here.",
