@@ -1,5 +1,5 @@
 {
- "build_id": "20261208T090207",
+ "build_id": "20261208T152534",
  "date": "2026-12-08",
  "date_str": "Tuesday, December 08 2026",
  "picks": [
@@ -531,14 +531,20 @@
   ]
  },
  "data_health": {
-  "worst": "STALE",
-  "current": 11,
+  "worst": "DEGRADED",
+  "current": 10,
   "total": 12,
   "degraded": [
    {
+    "dataset": "Stock screen",
+    "status": "DEGRADED",
+    "age": "1h old",
+    "note": "455 of 994 names priced a session behind"
+   },
+   {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "19 days old",
+    "age": "20 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1086,18 +1092,37 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-08",
-   "age_days": 0.0,
+   "age_days": 0.3,
    "is_fallback": false
   },
   "smart_reads": [
    {
+    "source": "Economic Times",
+    "cat": "money",
+    "title": "I plan to sell my Rs 21.8 lakh 2BHK flat in Malad West. How to save LTCG tax?",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/i-plan-to-sell-my-rs-21-8-lakh-2bhk-flat-in-malad-west-how-to-save-ltcg-tax/articleshow/136551675.cms",
+    "summary": "ET Wealth Reader's Query: I bought a 2-BHK flat in 2007 for Rs 21.8 lakh in Malad West and plan to sell it for Rs 1.3 crore. How can I save long-term capital gains (LTCG) tax? Can I purchase a residential flat and use it as a physiotherapy clinic while claiming the capital gains tax exemption?",
+    "date": "Dec 08, 2026",
+    "_sort": "2026-12-08T07:18:09+00:00"
+   },
+   {
     "source": "Livemint",
     "cat": "money",
-    "title": "Bitcoin tax case: Student faces  \u20b911.28 lakh income tax addition on  \u20b948,594 profit; what ITAT ruled in his favour",
-    "link": "https://www.livemint.com/money/personal-finance/bitcoin-tax-case-student-faces-11-28-lakh-income-tax-addition-on-48-594-profit-what-itat-ruled-in-his-favour-11796664718968.html",
-    "summary": "A Mumbai student who bought Bitcoin for  \u20b94.10 lakh and sold it for  \u20b94.59 lakh faced an  \u20b911.28 lakh income tax addition. ITAT Mumbai overturned the addition, citing invalid reassessment proceedings and lack of independent evidence.",
-    "date": "Dec 07, 2026",
-    "_sort": "2026-12-07T17:55:31+00:00"
+    "title": "Gold rate today in Bengaluru: Check 24K, 22K and 18K gold prices on 8 December",
+    "link": "https://www.livemint.com/money/personal-finance/gold-rate-today-in-bengaluru-check-24k-22k-and-18k-gold-prices-on-8-december-11796708645545.html",
+    "summary": "Gold rate today in Bengaluru on 8 December 2026: Check the latest 24K, 22K and 18K gold prices per 10 grams, the daily price movement and additional charges buyers should consider before purchasing jewellery.",
+    "date": "Dec 08, 2026",
+    "_sort": "2026-12-08T06:08:30+00:00",
+    "smart": {
+     "what_happened": [
+      "Gold rates for 24K, 22K and 18K were published for Bengaluru on 8 December 2026.",
+      "The article notes daily price movement and additional charges that buyers should consider before purchasing jewellery."
+     ],
+     "why_it_matters": "The published rates provide consumers and jewellers with the current benchmark for pricing gold transactions in Bengaluru, influencing purchasing decisions and affecting the local jewellery market's revenue and cost structure.",
+     "what_to_watch": "Monitor the next day's official Bengaluru gold rate announcement for any changes in price or additional charges.",
+     "headline": "Bengaluru gold prices released for 8 December 2026",
+     "read_seconds": 20
+    }
    },
    {
     "source": "ET Opinion",
@@ -1109,25 +1134,6 @@
     "_sort": "2026-12-07T17:48:16+00:00"
    },
    {
-    "source": "Economic Times",
-    "cat": "money",
-    "title": "One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means",
-    "link": "https://economictimes.indiatimes.com/wealth/save/one-nation-one-kyc-no-repeated-kyc-documents-for-bank-accounts-what-the-proposal-means/slideshow/136515991.cms",
-    "summary": "The Ministry of Finance is discussing a simplified and digitalised Know Your Customer (KYC) process under its \u2018One Nation, One KYC\u2019 vision.",
-    "date": "Dec 07, 2026",
-    "_sort": "2026-12-07T05:29:53+00:00",
-    "smart": {
-     "what_happened": [
-      "The Ministry of Finance is reviewing a proposal to streamline KYC for bank accounts.",
-      "The plan aims to create a single digital KYC record to avoid repeated document submissions."
-     ],
-     "why_it_matters": "A unified digital KYC system could reduce compliance costs for banks, speed up account opening, and improve customer experience, while also enhancing regulatory oversight and data consistency across financial institutions.",
-     "what_to_watch": "The next official statement or regulatory guideline from the Ministry of Finance outlining implementation timelines.",
-     "headline": "Ministry of Finance discusses simplified digital KYC under One Nation, One KYC",
-     "read_seconds": 20
-    }
-   },
-   {
     "source": "Peter Attia",
     "cat": "health",
     "title": "#418 \u2012 Understanding arthritis: causes, diagnosis, current treatments, and the promise of emerging therapies | David Felson, M.D., M.P.H.",
@@ -1137,12 +1143,12 @@
     "_sort": "2026-12-07T05:15:00+00:00",
     "smart": {
      "what_happened": [
-      "Early treatment of arthritis is more successful than later treatment, according to David Felson.",
-      "Current treatments can reverse some joint damage unless the joint is already destroyed."
+      "Early treatment has been shown to be more successful than treatment started later.",
+      "Existing treatments can reverse some joint damage unless the joint is completely destroyed."
      ],
-     "why_it_matters": "The timing of arthritis intervention influences outcomes because early therapy can halt or reverse damage, reducing long\u2011term disability and healthcare costs, while delayed treatment may lead to irreversible joint destruction that is harder and more expensive to manage.",
-     "what_to_watch": "Monitor results from upcoming clinical trials of emerging arthritis therapies announced by major pharmaceutical companies over the next 12 months.",
-     "headline": "Understanding arthritis causes, diagnosis, treatments and emerging therapies",
+     "why_it_matters": "The quote highlights that intervening early in arthritis can improve outcomes, and that current therapies are capable of repairing damage before joints are irreparably destroyed, underscoring the importance of timely diagnosis and the potential impact of new treatments under development.",
+     "what_to_watch": "Results from clinical trials of emerging arthritis therapies announced in the coming months.",
+     "headline": "Understanding arthritis: causes, diagnosis, treatments and emerging therapies",
      "read_seconds": 26
     }
    },
@@ -1210,7 +1216,7 @@
     "moves": 21,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights before queen (Nf3, Nc3) and avoid queen moves before 4th move; saves ~0.4\u202fACPL.",
+    "analysis": "Focus on early piece development: on move\u202f4, play\u202fNf3\u202finstead of\u202fa3; avoid unnecessary pawn pushes that waste tempo and weaken king safety.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1316,7 +1322,7 @@
     "moves": 30,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 3\u2026Qd8); aim for Nf6\u2011e5, then \u2026c5 within 8 moves.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 5\u2026Qb6); aim for 2\u20133\u202fmoves faster castling and central control.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1349,7 +1355,7 @@
     "moves": 33,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Strengthen your opening: develop knights before moving the queen; avoid early queen moves like 3.Qd2, saving ~15\u202fseconds per game.",
+    "analysis": "Focus on early piece development: on move\u202f5 you played\u202fQd2\u202finstead of\u202fNf3, wasting ~2\u202fseconds and allowing Black to equalize. Prioritize knights before queen.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1383,7 +1389,7 @@
     "moves": 30,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: after 1.d4 d5 2.c4 c6, you played 3.Nf3 Nf6 4.Nc3 Nbd7 5.e3 Bf5 6.Qb3?\u2014instead, develop with 6...e6, then ...Bb4, keeping a solid Slav; avoid premature queen moves that waste time and create weaknesses. Improve by 15\u201120\u202f% by mastering the main\u2011line Slav (e.g., 6...e6, 7...Bb4, 8...0\u20110).",
+    "analysis": "Focus on early queen\u2011side development: after 1.d4 d5\u202f2.c4 c6, play \u2026Nf6 before \u2026Bf5, and avoid exchanging on c4 until you\u2019ve completed \u2026e6, \u2026Bd6 and castled\u2014this cuts half\u2011move delays and prevents the opponent\u2019s rapid central pressure.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1417,7 +1423,7 @@
     "moves": 27,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 e6\u202f2.d4 d5\u202f3.Nc3\u202fBb4+\u202f4.Bd2\u202fBxd2+\u202f5.Nbxd2\u202fNf6\u202f6.e5\u202fNe4\u202f7.Qg4, you left the king exposed and missed a simple 8...Qd7!\u2014instead, prioritize castling (or playing 8...c5) to avoid forced resignation. Improve by 30\u202f% in opening moves.",
+    "analysis": "Focus on early pawn structure: after 1.e4 e6 2.d4 d5, avoid 3.Nc3?; instead play 3.Nd2 to prevent Black\u2019s \u2026c5\u2011d4 break, preserving central control and reducing tactical vulnerabilities.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1450,7 +1456,7 @@
     "moves": 45,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights to f6/e5 and bishops before pushing ...c6; aim for a solid pawn structure and avoid passive moves like 7\u2026Be7. This will reduce wasted tempo and improve win\u2011rate.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., Nf6, Nc6) and avoid unnecessary pawn pushes like \u2026c5 before castling. This will cut your average centipawn loss by ~30\u202fpts.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1484,7 +1490,7 @@
     "moves": 39,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: after 5\u2026Nf6, avoid 7\u2026g5 and the resulting blunders; instead develop bishops, castle, and reduce opponent\u2019s attack.",
+    "analysis": "Focus on avoiding early queen forays: after 1.e4 e5\u202f2.Nf3 d6\u202f3.d4\u202fNf6, don\u2019t play 4...Qd8; instead develop knights/bishops\u2014cut blunders by 70% and reduce ACPL below 80.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1521,7 +1527,7 @@
     "moves": 31,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before bishops, castle by move\u202f8, and avoid queen moves that waste tempo (e.g., 5.Qd2).",
+    "analysis": "Focus on early queen development: avoid bringing the queen out before move\u202f7; it loses ~0.3\u202fpts per game and invites tactical threats.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1611,18 +1617,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 1,
-   "session_summary": "Your Philidor play is a disaster\u2014three games, two losses, and you\u2019re surrendering the centre every move, so ditch it immediately and replace it with a solid d4\u2011e5 system. The only thing that works for you is the Queen\u2019s Pawn Game; drill the main lines (d4\u202fd5\u202fc4, d4\u202fd5\u202fNf3, and the London setup) until they become second nature. Stop treating the board like a hobby and start treating each opening as a forced\u2011win preparation: memorize the first ten moves, practice the critical pawn breaks, and execute them without hesitation.",
+   "session_summary": "Your Philidor play is a disaster\u2014three games, two losses, and you\u2019re surrendering the center before move\u202f4; ditch it entirely and replace it with a solid d4\u2011c4 system. The only thing that works for you is the Queen\u2019s\u202fPawn Game, where you\u2019ve gone 3\u20110; study the main\u2011line Stonewall and London setups to turn those draws into forced wins. From now on, rehearse the first ten moves of your chosen d4 opening every day and ban any Philidor\u2011type move orders from your repertoire, or you\u2019ll keep bleeding points.",
    "session_date": "2026-12-07",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "V2uuI",
-   "rating": 1791,
-   "level": "\ud83d\udfe1 at level",
-   "themes": "Clearance \u00b7 Endgame \u00b7 Advanced Pawn",
+   "pid": "RraDC",
+   "rating": 1986,
+   "level": "\ud83d\udd34 stretch",
+   "themes": "Endgame \u00b7 Short \u00b7 Advantage",
    "tip": "King activity and pawn structure dominate. Technique over tactics here.",
-   "url": "https://lichess.org/training/V2uuI"
+   "url": "https://lichess.org/training/RraDC"
   }
  }
 }
