@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-08T03:12:24+00:00",
+  "generated_at": "2026-12-09T00:21:22+00:00",
   "weights": {
     "trend": 30,
     "breadth": 30,
@@ -9,7 +9,7 @@
     "highs": 10
   },
   "today": {
-    "score": 58,
+    "score": 60,
     "band": {
       "k": "firm",
       "t": "Firm",
@@ -26,16 +26,16 @@
       {
         "key": "breadth",
         "label": "Names above their 200-day",
-        "score": 45.6,
+        "score": 46.3,
         "weight": 30,
-        "detail": "453 of 994 hold their 200-day average"
+        "detail": "460 of 994 hold their 200-day average"
       },
       {
         "key": "participation",
         "label": "Advancing today",
-        "score": 47.8,
+        "score": 50.9,
         "weight": 15,
-        "detail": "475 of 994 advanced"
+        "detail": "506 of 994 advanced"
       },
       {
         "key": "volatility",
@@ -47,9 +47,9 @@
       {
         "key": "highs",
         "label": "Names at a 52-week high",
-        "score": 2.0,
+        "score": 12.1,
         "weight": 10,
-        "detail": "1 of 994 at a 52-week high"
+        "detail": "6 of 994 at a 52-week high"
       }
     ],
     "coverage": {
@@ -68,7 +68,7 @@
     "counted": 994,
     "nifty": 25921.19921875,
     "drawdown_pct": 1.71,
-    "above_200dma_pct": 45.6,
+    "above_200dma_pct": 46.3,
     "vix": 14.960000038146973,
     "nifty_date": "2026-12-07",
     "vix_date": "2026-12-07"
@@ -846,6 +846,21 @@
       "nifty_date": "2026-12-07",
       "drawdown_pct": 1.71,
       "above_200dma_pct": 45.6,
+      "vix": 14.960000038146973
+    },
+    {
+      "date": "2026-12-09",
+      "score": 60,
+      "band": "firm",
+      "stage": {
+        "k": "none",
+        "t": "Nothing on sale",
+        "c": ""
+      },
+      "nifty": 25921.19921875,
+      "nifty_date": "2026-12-07",
+      "drawdown_pct": 1.71,
+      "above_200dma_pct": 46.3,
       "vix": 14.960000038146973
     }
   ],
