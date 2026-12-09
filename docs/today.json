@@ -1,5 +1,5 @@
 {
- "build_id": "20261209T090252",
+ "build_id": "20261209T142436",
  "date": "2026-12-09",
  "date_str": "Wednesday, December 09 2026",
  "picks": [
@@ -538,7 +538,7 @@
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "20 days old",
+    "age": "21 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1087,10 +1087,28 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-09",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "is_fallback": false
   },
   "smart_reads": [
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "Gold price 22 carat today 10 gram Coimbatore: Latest city rates ahead of US Fed meeting outcome announcement tonight",
+    "link": "https://www.livemint.com/money/personal-finance/gold-price-22-carat-today-10-gram-coimbatore-latest-city-rates-ahead-of-us-fed-meeting-outcome-announcement-tonight-11796793799163.html",
+    "summary": "The 22-carat gold rate in Coimbatore stood at  \u20b91,18,745 per 10 grams on Wednesday, 9 December, while 24-carat gold is priced at  \u20b91,29,540. Here\u2019s a look at the latest gold rates ahead of the US Fed\u2019s FOMC decision.",
+    "date": "Dec 09, 2026",
+    "_sort": "2026-12-09T05:48:07+00:00"
+   },
+   {
+    "source": "Livemint Opinion",
+    "cat": "money",
+    "title": "This is the right time to proliferate the central bank digital currency in India",
+    "link": "https://www.livemint.com/opinion/online-views/central-bank-digital-currency-in-india-e-rupee-11796710374781.html",
+    "summary": "As UPI transactions face MDR charges, the RBI\u2019s digital rupee offers merchants a zero-fee alternative. Interoperability, wider adoption and new use cases could determine whether it can take on UPI.",
+    "date": "Dec 09, 2026",
+    "_sort": "2026-12-09T04:35:47+00:00"
+   },
    {
     "source": "Peter Attia",
     "cat": "health",
@@ -1101,12 +1119,12 @@
     "_sort": "2026-12-08T23:01:06+00:00",
     "smart": {
      "what_happened": [
-      "The article discusses how different types of fiber affect health.",
-      "It advises which fibers to prioritize for specific health goals."
+      "A post titled \u201cDietary fiber\u2019s impact on health and how to maximize potential benefits\u201d was published on Peter Attia MD.",
+      "The article discusses how different types of fiber affect health and which to prioritize for specific goals."
      ],
-     "why_it_matters": "Understanding the varying effects of fiber types helps readers tailor their diets to improve health outcomes, such as digestive function and disease risk management.",
-     "what_to_watch": "",
-     "headline": "Dietary fiber's impact on health and how to maximize benefits",
+     "why_it_matters": "Understanding the varying effects of fiber types can help readers align their dietary choices with health objectives, potentially improving outcomes related to nutrition and disease prevention.",
+     "what_to_watch": "Check the Peter Attia MD website for the full article and any follow\u2011up updates on fiber research.",
+     "headline": "Dietary fiber\u2019s impact on health and how to maximize potential benefits",
      "read_seconds": 20
     }
    },
@@ -1121,31 +1139,12 @@
     "smart": {
      "what_happened": [
       "The government announced new tax residency rules that require foreign investors to submit documentation.",
-      "Proposed regulations will streamline verification of investments made before April 2017 and aim to clarify tax treaty claims for non\u2011residents."
+      "Proposed regulations will streamline verification of investments made before April 2017 and aim to enhance clarity on tax treaty claims."
      ],
-     "why_it_matters": "The clarification addresses uncertainty highlighted by the Tiger Global case, reducing compliance risk for foreign investors and helping the tax authority enforce treaty benefits consistently. By standardising document requirements and retroactive verification, the rules could affect the cost and timing of capital flows into India, influencing overall foreign investment sentiment.",
-     "what_to_watch": "The publication of the detailed regulations in the Gazette, expected by the end of the next quarter.",
+     "why_it_matters": "The clarification of tax treaty rules reduces uncertainty for non\u2011resident investors and could affect the tax treatment of past and future foreign investments in India, influencing compliance costs and the attractiveness of Indian assets to global capital.",
+     "what_to_watch": "Release of the detailed tax residency regulations in the official Gazette, expected in the next few weeks.",
      "headline": "India to clarify tax treaty rules after Tiger Global verdict",
      "read_seconds": 26
-    }
-   },
-   {
-    "source": "Livemint",
-    "cat": "money",
-    "title": "Gold vs silver investment: Is silver a better buy now as the gold-silver ratio climbs to 87? What should investors do?",
-    "link": "https://www.livemint.com/money/personal-finance/gold-vs-silver-investment-is-silver-a-better-buy-now-as-the-gold-silver-ratio-climbs-to-87-what-should-investors-do-11796748896658.html",
-    "summary": "The gold-silver ratio has climbed to 87, making silver cheaper than gold on a historical basis. But does this make silver a better investment now? Here's what the ratio signals and what investors should consider before buying silver.",
-    "date": "Dec 08, 2026",
-    "_sort": "2026-12-08T16:59:55+00:00",
-    "smart": {
-     "what_happened": [
-      "The gold-silver ratio climbed to 87.",
-      "At that level silver is cheaper than gold on a historical basis."
-     ],
-     "why_it_matters": "A ratio of 87 suggests that silver is relatively undervalued compared to gold, which could influence investors' asset allocation decisions as they assess the potential for higher returns from silver if the ratio reverts toward its long\u2011term average.",
-     "what_to_watch": "Monitor the next weekly gold-silver ratio reading for movement above or below the 87 level.",
-     "headline": "Gold-silver ratio reaches 87, prompting silver investment discussion",
-     "read_seconds": 20
     }
    },
    {
@@ -1164,36 +1163,7 @@
     "link": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life- by Jennifer M Windt & Manuela KirbergRead on Psyche",
     "date": "Dec 08, 2026",
-    "_sort": "2026-12-08T11:00:00+00:00",
-    "smart": {
-     "what_happened": [
-      "Researchers Jennifer M. Windt and Manuela Kirberg reported that mind\u2011wandering research challenges traditional ideas about how dreams differ from waking life.",
-      "The findings were published on Psyche under the title \u201cYour daydreams are stranger than you think.\u201d"
-     ],
-     "why_it_matters": "The study questions long\u2011standing philosophical distinctions between dreaming and waking consciousness, suggesting that the neural and cognitive processes underlying daydreams may be more similar to those of dreams than previously thought. This could reshape theoretical models in psychology and philosophy regarding the nature of consciousness and mental simulation.",
-     "what_to_watch": "Any subsequent peer\u2011reviewed publication by Windt and Kirberg on mind\u2011wandering and its relationship to dreaming.",
-     "headline": "Study finds mind wandering challenges Descartes' view of dreams",
-     "read_seconds": 20
-    }
-   },
-   {
-    "source": "Livemint Opinion",
-    "cat": "money",
-    "title": "Paranoid traders are moving away from Bitcoin now that AI is in the picture\u2014here's why",
-    "link": "https://www.livemint.com/opinion/online-views/paranoid-traders-are-moving-away-from-bitcoin-now-that-ai-is-in-the-picture-heres-why-11796642599814.html",
-    "summary": "Corporate India has been under fire lately for benefiting from tax breaks in 2019 without investing back into the economy. Businesses must realize that they too will suffer a loss in demand if employees aren\u2019t paid well and incomes are constrained. What goes around, comes around.",
-    "date": "Dec 08, 2026",
-    "_sort": "2026-12-08T09:30:46+00:00",
-    "smart": {
-     "what_happened": [
-      "Corporate India has been under fire lately for benefiting from tax breaks in 2019 without investing back into the economy.",
-      "Businesses must realize that they too will suffer a loss in demand if employees aren\u2019t paid well and incomes are constrained."
-     ],
-     "why_it_matters": "The criticism highlights a potential feedback loop where companies that received tax incentives but did not reinvest may contribute to weaker consumer spending, as lower wages limit disposable income and reduce overall demand for goods and services, potentially affecting broader economic growth.",
-     "what_to_watch": "Monitor any new government announcements or policy changes regarding corporate tax incentives and wage investment requirements in India.",
-     "headline": "Corporate India faces criticism over 2019 tax breaks",
-     "read_seconds": 23
-    }
+    "_sort": "2026-12-08T11:00:00+00:00"
    },
    {
     "source": "The Marginalian",
@@ -1241,7 +1211,7 @@
     "moves": 21,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece coordination: develop knights before queen (by move\u202f4), avoid unnecessary queen checks; this reduces average ACPL from\u202f30\u202fto\u202f\u224815 and boosts accuracy above\u202f85\u202f%.",
+    "analysis": "Focus on early piece development: stop moving the same piece twice (e.g., avoid 4.Nf3\u2011e5). Aim for \u22642 moves per piece before castling; this cuts opponent\u2019s counterplay and raises your accuracy above 85\u202f%.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1259,6 +1229,14 @@
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/09",
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "total": 1,
+      "pct": 100
+     },
      {
       "day": "12/07",
       "wins": 5,
@@ -1306,14 +1284,6 @@
       "draws": 0,
       "total": 6,
       "pct": 17
-     },
-     {
-      "day": "11/29",
-      "wins": 5,
-      "losses": 3,
-      "draws": 0,
-      "total": 8,
-      "pct": 62
      }
     ],
     "_yest_counts": {},
@@ -1337,7 +1307,7 @@
     "moves": 30,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: avoid moving the same piece twice (e.g., 4\u2026Nf6\u2011e4, 7\u2026Qd8\u2011c7). Aim to complete minor\u2011piece development by move\u202f8, keeping king safety and central control.",
+    "analysis": "Strengthen your pawn structure early: avoid 4\u2026Nf6? and 7\u2026c5?; instead play 4\u2026d6, 5\u2026Nbd7, 7\u2026Be7, keeping a solid, compact formation.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1370,7 +1340,7 @@
     "moves": 33,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the same pawn twice; in this game you wasted 3 moves on d\u2011pawn pushes, losing ~0.5\u202fpawns of tempo.",
+    "analysis": "Focus on early piece development: move your knights to f3 and c3 before pushing c4 or e4; you wasted ~8 tempo moves, costing ~0.6\u202f% accuracy.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1404,7 +1374,7 @@
     "moves": 30,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early queen\u2011side development: after 1.d4 d5 2.c4 c6, play ...Bf5 before ...e6, and exchange on c4 promptly; you wasted ~15\u202fseconds and allowed White to dominate the c\u2011file. Improve move order and timing.",
+    "analysis": "Focus on early queen\u2011side development: after 1.d4 d5\u202f2.c4 c6, play\u202f...Bf5\u202finstead of \u2026Nf6, then\u202f...e6\u202fand\u202f...Bd6\u202fto exchange bishops before white attacks. This cuts opponent\u2019s pressure and reduces tactical threats.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1438,7 +1408,7 @@
     "moves": 27,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1.e4 e6 2.d4 d5, develop knights before pushing c\u2011pawn; castle by move\u202f8 to avoid the decisive back\u2011rank threats that cost you the game.",
+    "analysis": "Focus on early king safety: after 1.e4 e6\u202f2.d4 d5\u202f3.Nc3, avoid 4.Bd3; instead play 4.e5 to lock the center, preventing Black\u2019s active ...c5\u2011break and reducing tactical threats that led to your resignation.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1471,7 +1441,7 @@
     "moves": 45,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen; aim for Nf6\u2011d5 or Nf6\u2011e4 within 5 moves, reducing opponent\u2019s central control.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., avoid 3\u2026Qd8\u2013e7). Aim for <30\u202f% pawn\u2011move\u2011only openings and keep king safety under 15\u202f% risk. Improve by practicing 10\u2011move Philidor lines to reduce unnecessary queen shuffles.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1505,7 +1475,7 @@
     "moves": 39,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece development: avoid 2\u2026Nf6? after 1.e4 e5 2.Nf3 d6; instead play 2\u2026Nf6 3.d4 exd4 4.Nxd4 and prioritize castling before queen excursions to reduce blunders.",
+    "analysis": "Reduce blunders: review each move before playing; aim for \u22642 blunders, improve calculation depth to avoid 39\u2011move mate.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1542,7 +1512,7 @@
     "moves": 31,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before queen (e.g., Nf3, Nc3) and castle by move\u202f8 to avoid time\u2011wasting queen moves.",
+    "analysis": "Focus on early piece development: finish knights and bishops by move\u202f4, then castle; you wasted\u202f3\u202fmoves on pawn pushes, losing time and initiative.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1570,6 +1540,14 @@
    "icon": "\u2705",
    "score": "5/8",
    "trend": [
+    {
+     "day": "12/09",
+     "wins": 1,
+     "losses": 0,
+     "draws": 0,
+     "total": 1,
+     "pct": 100
+    },
     {
      "day": "12/07",
      "wins": 5,
@@ -1617,14 +1595,6 @@
      "draws": 0,
      "total": 6,
      "pct": 17
-    },
-    {
-     "day": "11/29",
-     "wins": 5,
-     "losses": 3,
-     "draws": 0,
-     "total": 8,
-     "pct": 62
     }
    ],
    "weak_op": "C41 Philidor Defense (2/3 = 67% WR)",
@@ -1632,18 +1602,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 1,
-   "session_summary": "Your Philidor outings are a comedy of errors\u2014three attempts and you\u2019ve already handed opponents a 67\u202f% win\u2011rate; cut the 1\u2026e5\u202f2\u2026d6 line immediately and replace it with a solid 1\u2026e5\u202f2\u2026Nf6 or a more aggressive 2\u2026d5 to force the fight on your terms. The Queen\u2019s Pawn Game is your only reliable weapon, but you\u2019re squandering its potential by playing passive, mirror\u2011image moves; start demanding space with c4, Nf3, and an early d5 break to convert that 100\u202f% success into a consistent advantage. Stop treating every opening as a \u201cnice\u201d experiment\u2014pick one repertoire (e.g., the Classical French or the Caro\u2011Kann) and drill the critical middlegame ideas until the Philidor is nothing more than a forgotten footnote.",
+   "session_summary": "Your Philidor outings are a disaster\u2014three attempts and you\u2019ve already lost two, exposing a fatal lack of central control and piece activity; drop it immediately and replace it with a solid 1.d4 system. The Queen\u2019s Pawn Game shows you can dominate when you claim the center, so drill the mainline 1.d4 d5 2.c4 setups and learn the typical pawn\u2011breaks to force opponents into passive positions. From now on, study at least one complete opening repertoire (e.g., London System or King\u2019s Indian Defense) and play only those lines until you can execute the plans without hesitation.",
    "session_date": "2026-12-07",
    "is_yesterday": false,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "RraDC",
-   "rating": 1913,
+   "pid": "DNaRN",
+   "rating": 2113,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Endgame \u00b7 Short \u00b7 Advantage",
+   "themes": "Endgame \u00b7 Opera Mate \u00b7 Attraction",
    "tip": "King activity and pawn structure dominate. Technique over tactics here.",
-   "url": "https://lichess.org/training/RraDC"
+   "url": "https://lichess.org/training/DNaRN"
   }
  }
 }
