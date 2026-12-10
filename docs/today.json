@@ -1,5 +1,5 @@
 {
- "build_id": "20261210T090229",
+ "build_id": "20261210T181010",
  "date": "2026-12-10",
  "date_str": "Thursday, December 10 2026",
  "picks": [
@@ -531,14 +531,20 @@
   ]
  },
  "data_health": {
-  "worst": "STALE",
-  "current": 11,
+  "worst": "DEGRADED",
+  "current": 10,
   "total": 12,
   "degraded": [
    {
+    "dataset": "Stock screen",
+    "status": "DEGRADED",
+    "age": "3h old",
+    "note": "459 of 994 names priced a session behind"
+   },
+   {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "21 days old",
+    "age": "22 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1088,10 +1094,47 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-10",
-   "age_days": 0.0,
+   "age_days": 0.4,
    "is_fallback": false
   },
   "smart_reads": [
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "New NFO: Invesco Mutual Fund launches Invesco India Nifty IT ETF; check offer period, minimum investment, other details",
+    "link": "https://www.livemint.com/money/new-nfo-invesco-mutual-fund-launches-invesco-india-nifty-it-etf-check-offer-period-minimum-investment-other-details-11796894072111.html",
+    "summary": "New Fund Offer: Invesco Mutual Fund has launched the Invesco India Nifty IT ETF, a very-high risk, open-ended scheme that replicates / tracks the Nifty IT Index. All you should know before investing\u2026&amp;nbsp;",
+    "date": "Dec 10, 2026",
+    "_sort": "2026-12-10T09:50:42+00:00"
+   },
+   {
+    "source": "Livemint Opinion",
+    "cat": "money",
+    "title": "China's economy is far ahead of India's\u2014so why can't it beat our stock market?",
+    "link": "https://www.livemint.com/opinion/online-views/chinas-economy-is-far-ahead-of-indias-so-why-cant-it-beat-our-stock-market-11796811639405.html",
+    "summary": "The answer has less to do with economics than with how the two governments treat their stock markets. While India is no paragon of free markets, its interventions pale in comparison to those of the Chinese government in its markets.",
+    "date": "Dec 10, 2026",
+    "_sort": "2026-12-10T09:30:25+00:00",
+    "smart": {
+     "what_happened": [
+      "China's economy is significantly larger than India's.",
+      "The Chinese government intervenes more heavily in its stock market than the Indian government."
+     ],
+     "why_it_matters": "The disparity between economic size and market performance highlights how government policy can shape investor returns, meaning that market outcomes may not directly reflect underlying economic fundamentals and investors need to assess regulatory risk alongside macroeconomic strength.",
+     "what_to_watch": "Upcoming Chinese regulatory announcements or policy changes affecting stock market trading rules",
+     "headline": "China's economy outpaces India but its market underperforms",
+     "read_seconds": 20
+    }
+   },
+   {
+    "source": "Economic Times",
+    "cat": "money",
+    "title": "How investors &amp; traders read stocks with Bajaj Broking AI Insights",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/how-investors-traders-read-stocks-with-bajaj-broking-ai-insights/articleshow/136612499.cms",
+    "summary": "Bajaj Broking's AI Insights serves as a comprehensive hub for both investors and traders, consolidating essential information on a single stock page. Users can dive into tailored summaries, detailed technical charts, and focused analyses for varying time frames. Investors can evaluate long-term business dynamics, while",
+    "date": "Dec 10, 2026",
+    "_sort": "2026-12-10T06:02:31+00:00"
+   },
    {
     "source": "Scott Young",
     "cat": "habits",
@@ -1102,41 +1145,13 @@
     "_sort": "2026-12-09T22:15:55+00:00",
     "smart": {
      "what_happened": [
-      "The article presents a three-step strategy for studying for any exam.",
-      "The approach is described as research-based and proven in practice."
+      "Scott H Young published a post describing a three-step strategy for studying for any exam.",
+      "The approach is characterized as research-based and proven in practice."
      ],
-     "why_it_matters": "The piece offers readers a concise, evidence\u2011based framework that can be applied to improve preparation for any examination, potentially enhancing learning efficiency and performance outcomes.",
-     "what_to_watch": "Monitor the Scott H Young website for the full post titled \u201cHow to Study for Any Exam.\u201d",
+     "why_it_matters": "The article provides a concise, evidence\u2011based framework that readers can apply to improve exam preparation efficiency, which is valuable for individuals and organizations seeking to enhance learning outcomes and productivity.",
+     "what_to_watch": "Monitor the post's engagement metrics on Scott H Young's website for indications of how widely the strategy is being adopted.",
      "headline": "Scott H Young outlines 3-step exam study strategy",
      "read_seconds": 20
-    }
-   },
-   {
-    "source": "Livemint",
-    "cat": "money",
-    "title": "NFO alert: Abakkus Mutual Fund launches open-ended dynamic asset allocation fund \u2013 Check closing date, min investment",
-    "link": "https://www.livemint.com/money/personal-finance/nfo-alert-abakkus-mutual-fund-launches-open-ended-dynamic-asset-allocation-fund-check-closing-date-min-investment-11796840587689.html",
-    "summary": "The Abakkus Dynamic Asset Allocation Fund will invest in equity and debt instruments, with the flexibility to use derivatives to hedge market exposure",
-    "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T19:17:15+00:00"
-   },
-   {
-    "source": "ET Opinion",
-    "cat": "money",
-    "title": "India needs faster privatisation of PSUs to boost growth, employment",
-    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/india-needs-faster-privatisation-of-psus-to-boost-growth-employment/articleshow/136601517.cms",
-    "summary": "The government should accelerate PSU privatisation, as private players can improve efficiency, boost profits, create jobs and drive economic growth. Concerns over valuation, employee welfare and ownership can be addressed through transparent processes.",
-    "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T17:50:43+00:00",
-    "smart": {
-     "what_happened": [
-      "The government said it should accelerate privatisation of state\u2011run enterprises.",
-      "It argued private players can improve efficiency, increase profits, create jobs and support economic growth, with concerns addressable through transparent processes."
-     ],
-     "why_it_matters": "Accelerating privatisation could enhance the operational efficiency of public sector units, raise corporate profits, and generate employment, thereby contributing to higher overall economic growth. Addressing valuation, employee welfare, and ownership concerns through transparent processes may mitigate political resistance and facilitate smoother transitions to private ownership.",
-     "what_to_watch": "Any official announcement of a new privatisation roadmap or timeline by the Ministry of Finance within the next quarter.",
-     "headline": "India needs faster privatisation of PSUs to boost growth, employment",
-     "read_seconds": 21
     }
    },
    {
@@ -1146,36 +1161,7 @@
     "link": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
     "summary": "\u2018The rule is go where it burns\u2019: how Karl Ove Knausg\u00e5rd mined his vulnerabilities to write, and how it set him free- Video by BBC GlobalWatch on Psyche",
     "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T11:01:00+00:00",
-    "smart": {
-     "what_happened": [
-      "Karl Ove Knausg\u00e5rd explains that his rule is \u201cgo where it burns\u201d as he mines personal vulnerabilities for his writing.",
-      "The discussion appears in a video produced by BBC GlobalWatch on Psyche."
-     ],
-     "why_it_matters": "Knausg\u00e5rd\u2019s insight into his creative process offers readers and writers a rare look at how personal pain can be transformed into literary work, shedding light on the psychological drivers behind one of contemporary literature\u2019s most influential authors.",
-     "what_to_watch": "The release of the full BBC GlobalWatch on Psyche interview with Knausg\u00e5rd for any additional commentary on his writing approach.",
-     "headline": "Karl Ove Knausg\u00e5rd discusses writing motivations in BBC video",
-     "read_seconds": 20
-    }
-   },
-   {
-    "source": "Economic Times",
-    "cat": "money",
-    "title": "Market crashes: How panic selling can destroy your mutual fund returns",
-    "link": "https://economictimes.indiatimes.com/wealth/invest/market-crashes-how-panic-selling-can-destroy-your-mutual-fund-returns/slideshow/136583212.cms",
-    "summary": "Which overseas mutual funds are open for investment in India in December 2026? Check 10 international funds, their 1-year, 3-year and 5-year returns, SIP availability and lump-sum investment limits.",
-    "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T06:38:31+00:00",
-    "smart": {
-     "what_happened": [
-      "The article explains that panic selling during market crashes can destroy mutual fund returns.",
-      "It asks which overseas mutual funds are open for investment in India in December 2026 and notes a review of ten international funds, including their 1\u2011year, 3\u2011year and 5\u2011year returns, SIP availability and lump\u2011sum limits."
-     ],
-     "why_it_matters": "Understanding the impact of panic selling helps investors protect long\u2011term returns, while knowing which overseas mutual funds are available and their performance metrics informs decisions about diversifying into international assets under Indian regulations.",
-     "what_to_watch": "Monitor the official list of overseas mutual funds approved for Indian investors for December 2026 and any changes to SIP or lump\u2011sum investment limits.",
-     "headline": "Market crashes and overseas mutual fund options in India",
-     "read_seconds": 20
-    }
+    "_sort": "2026-12-09T11:01:00+00:00"
    },
    {
     "source": "Peter Attia",
@@ -1188,11 +1174,11 @@
     "smart": {
      "what_happened": [
       "The article explains how different types of fiber affect health.",
-      "It advises which fiber types to prioritize for specific health goals."
+      "It advises which fiber types to prioritize for specific goals."
      ],
-     "why_it_matters": "Understanding the distinct effects of various dietary fibers helps individuals tailor their intake to support specific health outcomes, such as improved digestion, metabolic health, and disease risk reduction.",
-     "what_to_watch": "Upcoming peer\u2011reviewed studies that compare the health impacts of soluble versus insoluble fiber.",
-     "headline": "Dietary fiber impacts health and how to maximize benefits",
+     "why_it_matters": "Understanding the varying effects of fiber types helps individuals tailor their diets to improve cardiovascular, metabolic, and gastrointestinal outcomes, supporting more effective public health recommendations and personal nutrition strategies.",
+     "what_to_watch": "Watch for new research updates or guidelines published by Peter Attia MD regarding fiber prioritization.",
+     "headline": "Dietary fiber's impact on health and how to maximize benefits",
      "read_seconds": 20
     }
    },
@@ -1242,7 +1228,7 @@
     "moves": 53,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on faster piece development: finish knights and bishops by move\u202f8, castle early, and avoid unnecessary pawn pushes that waste precious seconds.",
+    "analysis": "Focus on early piece activity: develop knights to f6/e5 and bishops before moving the queen; avoid queen\u2011side pawn pushes until castled, reducing forced time pressure.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1260,6 +1246,14 @@
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/10",
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "total": 1,
+      "pct": 0
+     },
      {
       "day": "12/09",
       "wins": 1,
@@ -1307,14 +1301,6 @@
       "draws": 0,
       "total": 8,
       "pct": 38
-     },
-     {
-      "day": "11/30",
-      "wins": 1,
-      "losses": 5,
-      "draws": 0,
-      "total": 6,
-      "pct": 17
      }
     ],
     "_yest_counts": {
@@ -1348,7 +1334,7 @@
     "moves": 52,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early central control: develop knights before moving the queen (e.g., avoid 4.Qd2). Aim for 2\u20133\u202f% higher accuracy by completing development within 8 moves.",
+    "analysis": "Focus on early piece coordination: develop knights before queen, avoid moving the same piece twice within the first\u202f8\u202fmoves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1375,6 +1361,14 @@
    "icon": "\u2696\ufe0f",
    "score": "1/2",
    "trend": [
+    {
+     "day": "12/10",
+     "wins": 0,
+     "losses": 1,
+     "draws": 0,
+     "total": 1,
+     "pct": 0
+    },
     {
      "day": "12/09",
      "wins": 1,
@@ -1422,14 +1416,6 @@
      "draws": 0,
      "total": 8,
      "pct": 38
-    },
-    {
-     "day": "11/30",
-     "wins": 1,
-     "losses": 5,
-     "draws": 0,
-     "total": 6,
-     "pct": 17
     }
    ],
    "weak_op": "",
@@ -1437,18 +1423,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 2,
-   "session_summary": "**Verdict:** Your 50\u202f% score (1\u20111\u20110) shows you can win, but the single loss came from the only opening you actually *play*\u2014the Sicilian\u202fAccelerated Dragon\u2014where you blundered a pawn on move\u202f12 and never recovered. Stop relying on dubious traps; instead drill the main\u2011line French\u202fAdvance (1.e4\u202fe6\u202f2.d4\u202fd5\u202f3.e5) to build a solid, reproducible repertoire and force opponents into known territory. Spend the next 48\u202fhours analyzing every move of the lost game with a engine, annotate every inaccuracy, and then play at least five rapid games exclusively with the French to cement the new plan before your next tournament.",
+   "session_summary": "**Verdict:** Your 50\u202f% score masks a glaring opening flaw\u2014your most\u2011played line (the *Sicilian Dragon*) yields a 30\u202f% win rate and is consistently exploited by opponents who sidestep your typical counter\u2011play. Switch immediately to a more solid, low\u2011theory system such as the *London System* or *King\u2019s Indian Attack*, where you can dictate structure and avoid tactical minefields. Spend the next 10\u202fhours dissecting your last three Dragon defeats, annotate every missed prophylactic move, and rehearse the new opening in rapid\u2011play drills until you can execute the first ten moves without hesitation.",
    "session_date": "2026-12-09",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "DNaRN",
-   "rating": 1975,
+   "pid": "OzLhC",
+   "rating": 1837,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Endgame \u00b7 Opera Mate \u00b7 Attraction",
-   "tip": "King activity and pawn structure dominate. Technique over tactics here.",
-   "url": "https://lichess.org/training/DNaRN"
+   "themes": "Opening \u00b7 Advantage \u00b7 Short",
+   "tip": "Calculate 3 moves deep before touching a piece.",
+   "url": "https://lichess.org/training/OzLhC"
   }
  }
 }
