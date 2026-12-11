@@ -1,5 +1,5 @@
 {
- "build_id": "20261211T090221",
+ "build_id": "20261211T192408",
  "date": "2026-12-11",
  "date_str": "Friday, December 11 2026",
  "picks": [
@@ -531,20 +531,14 @@
   ]
  },
  "data_health": {
-  "worst": "DEGRADED",
-  "current": 10,
+  "worst": "STALE",
+  "current": 11,
   "total": 12,
   "degraded": [
    {
-    "dataset": "Stock screen",
-    "status": "DEGRADED",
-    "age": "18h old",
-    "note": "459 of 994 names priced a session behind"
-   },
-   {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "22 days old",
+    "age": "23 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1093,27 +1087,46 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-11",
-   "age_days": 0.0,
+   "age_days": 0.4,
    "is_fallback": false
   },
   "smart_reads": [
    {
-    "source": "Livemint",
+    "source": "Livemint Opinion",
     "cat": "money",
-    "title": "Reading, regrets, and contrarian bets: Market voices take on the rapid-fire",
-    "link": "https://www.livemint.com/money/reading-regrets-and-contrarian-bets-market-voices-take-on-the-rapidfire-11796914763700.html",
-    "summary": "From a shared love for reading to betting against hot themes, market veterans reveal their best money rules, portfolio roasts and tips at the Mint Money Festival 2026.",
+    "title": "Why it may be best for the Fed to wait and watch on rates this time",
+    "link": "https://www.livemint.com/opinion/online-views/why-it-may-be-best-for-the-fed-to-wait-and-watch-on-rates-this-time-11796987268490.html",
+    "summary": "The typical member of the Fed\u2019s rate-setting committee appears inclined to rush to tighten, but Fed chair Kevin Warsh seems open to taking his time with rate increases. Amid conflicting economic information, it would be best for the central bank not to hazard a guess but wait for clarity.",
     "date": "Dec 11, 2026",
-    "_sort": "2026-12-11T00:30:42+00:00",
+    "_sort": "2026-12-11T11:23:28+00:00",
     "smart": {
      "what_happened": [
-      "Veteran investors discussed their favorite books and personal regrets at the Mint Money Festival 2026",
-      "They also presented contrarian investment ideas and personal money rules during the event"
+      "Typical Fed committee members appear inclined to rush to tighten policy.",
+      "Chair Kevin Warsh signaled openness to waiting for clearer economic data before raising rates."
      ],
-     "why_it_matters": "The insights from experienced market participants provide a rare glimpse into the thought processes behind successful investing, highlighting the importance of continuous learning, reflection on past mistakes, and the willingness to challenge prevailing market themes, which can inform other investors' own strategies and risk assessments.",
-     "what_to_watch": "Follow the upcoming Mint Money Festival sessions for any published follow\u2011up material or interviews that detail the specific contrarian bets discussed.",
-     "headline": "Market veterans share reading tips and contrarian bets at Mint Money Festival 2026",
-     "read_seconds": 20
+     "why_it_matters": "A more cautious approach by the Fed could keep financial markets from reacting to premature rate hikes, reduce the risk of slowing growth, and allow monetary policy to be guided by clearer inflation and employment trends, which is crucial for investors and borrowers alike.",
+     "what_to_watch": "The outcome of the next Federal Open Market Committee meeting scheduled for March 20, 2024.",
+     "headline": "Fed chair Warsh open to delaying rate hikes",
+     "read_seconds": 24
+    }
+   },
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "High FD interest rate: Top NBFC offers 8.40% returns to senior citizens | Check calculator",
+    "link": "https://www.livemint.com/money/personal-finance/high-fd-interest-rate-top-nbfc-offers-8-40-returns-to-senior-citizens-check-calculator-11796985120389.html",
+    "summary": "Shriram Finance FD interest rate: NBFC Shriram Finance offers an additional 0.50 per cent interest rate to senior citizens on FDs. Women depositors are eligible for an additional benefit of 5 bps, or 0.05 per cent. Cumulatively, Shriram Finance interest rate can go up to 8.40 per cent per annum.",
+    "date": "Dec 11, 2026",
+    "_sort": "2026-12-11T10:41:36+00:00",
+    "smart": {
+     "what_happened": [
+      "Shriram Finance, an NBFC, announced a fixed deposit rate of 8.40% per annum for senior citizens.",
+      "Women depositors receive an additional 0.05% (5 basis points) on top of the base rate."
+     ],
+     "why_it_matters": "The higher rate provides senior citizens with a relatively attractive, low\u2011risk savings option amid a low\u2011interest environment, potentially drawing deposits away from traditional banks and boosting Shriram Finance's funding base. The extra benefit for women depositors may also broaden the product's appeal and support financial inclusion goals.",
+     "what_to_watch": "Track the next fixed deposit rate announcement from Shriram Finance or other NBFCs to see if the competitive pricing trend continues.",
+     "headline": "Shriram Finance offers up to 8.40% FD rate for senior citizens",
+     "read_seconds": 24
     }
    },
    {
@@ -1135,51 +1148,13 @@
     "_sort": "2026-12-10T11:00:00+00:00",
     "smart": {
      "what_happened": [
-      "Jane Clark authored an article on coping with a cancer diagnosis.",
-      "The piece was published on Psyche."
+      "Jane Clark authored an article titled \"How to find your way through a cancer diagnosis\".",
+      "The piece was published on the Psyche platform."
      ],
-     "why_it_matters": "The article discusses ways individuals can steady themselves and support those close to them during the shock and uncertainty of a cancer diagnosis.",
-     "what_to_watch": "No specific future event was mentioned in the article.",
+     "why_it_matters": "The article offers guidance for individuals coping with a cancer diagnosis and their close supporters, addressing the shock and uncertainty that often accompany such news and providing strategies to maintain emotional stability.",
+     "what_to_watch": "Monitor Psyche for any follow\u2011up articles or updates from Jane Clark on cancer\u2011related mental health support.",
      "headline": "How to find your way through a cancer diagnosis",
      "read_seconds": 20
-    }
-   },
-   {
-    "source": "Livemint Opinion",
-    "cat": "money",
-    "title": "China's economy is far ahead of India's\u2014so why can't it beat our stock market?",
-    "link": "https://www.livemint.com/opinion/online-views/chinas-economy-is-far-ahead-of-indias-so-why-cant-it-beat-our-stock-market-11796811639405.html",
-    "summary": "The answer has less to do with economics than with how the two governments treat their stock markets. While India is no paragon of free markets, its interventions pale in comparison to those of the Chinese government in its markets.",
-    "date": "Dec 10, 2026",
-    "_sort": "2026-12-10T09:30:25+00:00",
-    "smart": {
-     "what_happened": [
-      "China's economy is far ahead of India's.",
-      "The Chinese government intervenes in its stock market more than the Indian government."
-     ],
-     "why_it_matters": "The disparity between economic performance and equity market returns suggests that policy-driven market interventions can suppress the translation of macroeconomic strength into stock price appreciation, affecting investors' expectations and portfolio allocations across the two countries.",
-     "what_to_watch": "Monitor any new Chinese regulatory announcements affecting market operations in the next quarter.",
-     "headline": "China economy outpaces India but stock market lag due to government interventions",
-     "read_seconds": 20
-    }
-   },
-   {
-    "source": "Economic Times",
-    "cat": "money",
-    "title": "How investors &amp; traders read stocks with Bajaj Broking AI Insights",
-    "link": "https://economictimes.indiatimes.com/wealth/invest/how-investors-traders-read-stocks-with-bajaj-broking-ai-insights/articleshow/136612499.cms",
-    "summary": "Bajaj Broking's AI Insights serves as a comprehensive hub for both investors and traders, consolidating essential information on a single stock page. Users can dive into tailored summaries, detailed technical charts, and focused analyses for varying time frames. Investors can evaluate long-term business dynamics, while",
-    "date": "Dec 10, 2026",
-    "_sort": "2026-12-10T06:02:31+00:00",
-    "smart": {
-     "what_happened": [
-      "Bajaj Broking's AI Insights provides a single\u2011page hub that consolidates key information for each stock.",
-      "The platform offers tailored summaries, detailed technical charts and analyses across multiple time frames for investors and traders."
-     ],
-     "why_it_matters": "By centralising data, technical visuals and time\u2011frame specific analyses, the AI Insights tool streamlines the research process, helping investors assess long\u2011term business fundamentals while giving traders the technical detail needed for shorter\u2011term decisions. This could improve efficiency and decision\u2011making quality for users of Bajaj Broking's services.",
-     "what_to_watch": "Monitor any updates or expansions to the AI Insights stock pages, such as new time\u2011frame analysis options.",
-     "headline": "Bajaj Broking launches AI Insights platform for stock analysis",
-     "read_seconds": 26
     }
    },
    {
@@ -1192,12 +1167,12 @@
     "_sort": "2026-12-10T04:23:04+00:00",
     "smart": {
      "what_happened": [
-      "A collection of century-old letters written by a forgotten poet to a little girl has been highlighted.",
-      "The letters discuss themes of self\u2011reflection and personal identity."
+      "A collection of century-old letters written by a little\u2011known poet to a young girl has been brought to light.",
+      "The letters reveal personal reflections and advice from the poet, offering a rare glimpse into his private thoughts."
      ],
-     "why_it_matters": "The discovery provides a rare glimpse into the personal correspondence of a historically overlooked poet, offering scholars and readers new primary source material to study cultural attitudes toward self\u2011knowledge and individuality in the past.",
-     "what_to_watch": "Monitor announcements for a possible publication or academic edition of the letters.",
-     "headline": "Forgotten poet's century-old letters to a girl revealed",
+     "why_it_matters": "The discovery provides scholars and readers with primary source material that can deepen understanding of the poet's work and the cultural context of the era, potentially reshaping literary history and prompting renewed academic interest.",
+     "what_to_watch": "The upcoming publication or exhibition of the letters, which will confirm their contents and accessibility to the public.",
+     "headline": "Centennial letters from forgotten poet to a little girl uncovered",
      "read_seconds": 20
     }
    },
@@ -1208,7 +1183,26 @@
     "link": "https://www.scotthyoung.com/blog/2026/12/09/how-to-study-for-any-exam/",
     "summary": "My 3-step strategy for studying for any exam. Research-based and proven in practice.\nThe post How to Study for Any Exam appeared first on Scott H Young.",
     "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T22:15:55+00:00"
+    "_sort": "2026-12-09T22:15:55+00:00",
+    "smart": {
+     "what_happened": [
+      "The article outlines a three-step, research\u2011based approach to studying for any exam",
+      "It claims the method is proven in practice"
+     ],
+     "why_it_matters": "Providing a structured, evidence\u2011backed study method can help students improve preparation efficiency and performance on exams, which may impact academic outcomes and related financial decisions such as tuition spending or scholarship eligibility.",
+     "what_to_watch": "Monitor the popularity and engagement metrics of the article on the Scott H Young website for signs of broader adoption of the strategy",
+     "headline": "Scott H Young publishes article on exam study strategy",
+     "read_seconds": 20
+    }
+   },
+   {
+    "source": "ET Opinion",
+    "cat": "money",
+    "title": "India needs faster privatisation of PSUs to boost growth, employment",
+    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/india-needs-faster-privatisation-of-psus-to-boost-growth-employment/articleshow/136601517.cms",
+    "summary": "The government should accelerate PSU privatisation, as private players can improve efficiency, boost profits, create jobs and drive economic growth. Concerns over valuation, employee welfare and ownership can be addressed through transparent processes.",
+    "date": "Dec 09, 2026",
+    "_sort": "2026-12-09T17:50:43+00:00"
    },
    {
     "source": "Peter Attia",
@@ -1247,7 +1241,7 @@
     "moves": 46,
     "termination": "Time Out",
     "speed": "Rapid",
-    "analysis": "Focus on time management: allocate \u226430\u202fseconds per move in opening, pre\u2011memorize main Pirc lines, and avoid deep calculations after move\u202f20.",
+    "analysis": "Focus on time management: allocate \u226415\u202fseconds per move in quiet positions; avoid deep calculations that cause timeout.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1265,6 +1259,14 @@
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/11",
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "total": 2,
+      "pct": 100
+     },
      {
       "day": "12/10",
       "wins": 0,
@@ -1312,14 +1314,6 @@
       "draws": 0,
       "total": 4,
       "pct": 75
-     },
-     {
-      "day": "12/01",
-      "wins": 3,
-      "losses": 5,
-      "draws": 0,
-      "total": 8,
-      "pct": 38
      }
     ],
     "_yest_counts": {
@@ -1347,6 +1341,14 @@
    "icon": "\u274c",
    "score": "0/1",
    "trend": [
+    {
+     "day": "12/11",
+     "wins": 2,
+     "losses": 0,
+     "draws": 0,
+     "total": 2,
+     "pct": 100
+    },
     {
      "day": "12/10",
      "wins": 0,
@@ -1394,14 +1396,6 @@
      "draws": 0,
      "total": 4,
      "pct": 75
-    },
-    {
-     "day": "12/01",
-     "wins": 3,
-     "losses": 5,
-     "draws": 0,
-     "total": 8,
-     "pct": 38
     }
    ],
    "weak_op": "",
@@ -1409,18 +1403,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 1,
-   "session_summary": "Your sole loss came from the opening you never even bother to name\u2014meaning you\u2019re playing it blind and getting crushed before the middlegame. Stop using that \u201cweakest opening\u201d entirely; replace it with a solid, low\u2011theory system like the London System or Caro\u2011Kann where you can dictate the pace and avoid early tactical traps. From now on, study one opening line deeply, memorize the first 10\u201312 moves, and play every game with a concrete plan for the first 15 moves before you even think about tactics.",
+   "session_summary": "AKK_010, you\u2019re losing every game you play\u20140\u202f% win rate tells you the problem isn\u2019t occasional bad luck, it\u2019s systematic collapse. Your opening repertoire is a black hole; you never reach a playable middlegame, so ditch the current lines immediately and adopt a solid, theory\u2011tested system (e.g., 1.e4\u202fe5\u202fNf3\u202fNc6 for White or the Caro\u2011Kann for Black) and drill the first 10\u201312 moves until they\u2019re second nature. From now on, spend every training hour on basic tactics (mate\u2011in\u20112/3 puzzles) and endgame fundamentals; until you can spot a forced win or draw in 5\u202fminutes, you\u2019ll keep feeding the loss column.",
    "session_date": "2026-12-10",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "OzLhC",
-   "rating": 1890,
+   "pid": "lagr7",
+   "rating": 1979,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Opening \u00b7 Advantage \u00b7 Short",
-   "tip": "Calculate 3 moves deep before touching a piece.",
-   "url": "https://lichess.org/training/OzLhC"
+   "themes": "Middlegame \u00b7 Advantage \u00b7 Short",
+   "tip": "No captures, no checks \u2014 but the threat is overwhelming.",
+   "url": "https://lichess.org/training/lagr7"
   }
  }
 }
