@@ -931,9 +931,8 @@ def build_section_brief(slot: str = "midday") -> str:
         L.extend(ipo)
         L.append(f"_Open and recent: {_link('ipo')}_")
 
-    # Careers: BOTH slots. A role that opens is time-critical in a way the day's
-    # reading is not, and the Dubai search is a standing priority.
-    L.extend(_careers_block())
+    # Careers moved to the private job-search repo on 2026-12-11; this brief is
+    # also published to data/daily_brief.json in this public repo.
 
     # Life: evening only. The morning brief is about the market; the evening one
     # is the right place for the rest of the day.
@@ -955,109 +954,6 @@ def build_section_brief(slot: str = "midday") -> str:
 # tail. Tickets are ranked by score, so what falls off is the weakest, and the
 # reader is told how many and where to read them.
 TG_LIMIT = 3900
-
-
-def _careers_block() -> list:
-    """What happened to the roles — new ones, and the standing pipeline.
-
-    The brief's own docstring has always said it sends "Dubai jobs". It did
-    not: the sections ran 01, 02, 03, 04, then straight to 09. The Dubai search
-    is the operator's second priority and it had no line in either daily send.
-
-    Every field this needs already exists in docs/jobs.json. The feed grades
-    each role NEW / ACTIVE / AGING / STALE, so "new and existing" is a read,
-    not a new calculation.
-
-    Three things, in the order they matter:
-      NEW      — what appeared since the last run. The only part that is news.
-      CLOSING  — a deadline inside seven days, because that is the line that
-                 changes what he does today.
-      STANDING — how big the live pipeline is, so an empty NEW day still says
-                 something true instead of nothing.
-
-    Reads the file only. jobs.yml owns the scrape on its own clock and a brief
-    must never sit inside a twenty-source crawl.
-    """
-    import json as _json
-    import os as _os
-    from datetime import date as _date, datetime as _dt
-
-    path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),
-                         "docs", "jobs.json")
-    try:
-        with open(path, encoding="utf-8") as fh:
-            data = _json.load(fh)
-    except Exception as e:                              # noqa: BLE001
-        log.warning("careers block: %s", e)
-        return []
-
-    rows = [j for j in (data.get("jobs") or []) if not j.get("is_excluded")]
-    if not rows:
-        return []
-
-    new  = [j for j in rows if j.get("status") == "NEW"]
-    live = [j for j in rows if j.get("status") in ("NEW", "ACTIVE", "AGING")]
-
-    def _closes_in(j):
-        cd = j.get("closing_date")
-        if not cd:
-            return None
-        try:
-            return (_dt.strptime(str(cd)[:10], "%Y-%m-%d").date() - _date.today()).days
-        except ValueError:
-            return None
-
-    closing = sorted(
-        [(d, j) for j in live for d in [_closes_in(j)] if d is not None and 0 <= d <= 7],
-        key=lambda t: t[0])
-
-    head = ["\u2501" * 19, "\U0001F4BC *09 \u00b7 CAREERS* \u2014 new & existing roles", "\u2501" * 19]
-    # essential = the counts, which are the answer to "what happened to new and
-    # existing roles". detail = the named rows, which are the nice-to-have.
-    # Split so a heavy day loses the rows and keeps the answer — see _Opt.
-    essential, detail = list(head), []
-
-    if new:
-        essential.append(f"  *NEW today: {len(new)}*")
-        # Best first. A list of sixteen is not a brief; the top few by
-        # opportunity score are, and the count carries the rest.
-        top = sorted(new, key=lambda j: j.get("opportunity_score") or 0, reverse=True)[:4]
-        for j in top:
-            tier = j.get("tier") or "-"
-            detail.append(f"    \u2022 [{tier}] {j.get('title')} \u2014 {j.get('company')}"
-                          f" \u00b7 {j.get('location') or j.get('country')}"
-                          f" \u00b7 {j.get('opportunity_score')}")
-        if len(new) > len(top):
-            detail.append(f"    _+{len(new) - len(top)} more on the page._")
-    else:
-        essential.append("  *NEW today: none.* Nothing new cleared the screen.")
-
-    if closing:
-        # A deadline is never optional detail — it is the line that changes
-        # what he does today, so the nearest one rides in `essential`.
-        d0, j0 = closing[0]
-        when0 = "today" if d0 == 0 else ("tomorrow" if d0 == 1 else f"in {d0}d")
-        essential.append(f"  *Closing within 7 days: {len(closing)}* \u2014 "
-                         f"soonest {j0.get('company')} {when0}")
-        for d, j in closing[1:3]:
-            when = "today" if d == 0 else ("tomorrow" if d == 1 else f"in {d}d")
-            detail.append(f"    \u2022 {j.get('title')} \u2014 {j.get('company')} \u00b7 {when}")
-
-    st = data.get("stats") or {}
-    by = st.get("by_country") or {}
-    where = " \u00b7 ".join(f"{k} {v}" for k, v in by.items() if v)
-    essential.append(f"  *Standing pipeline: {len(live)} live* \u00b7 "
-                     f"{sum(1 for j in live if j.get('tier') == 'S')} S-tier \u00b7 "
-                     f"{sum(1 for j in live if j.get('application_priority') == 'APPLY NOW')} to apply now")
-    if where:
-        detail.append(f"    {where}")
-    # Coverage, stated rather than implied. 13 of 22 sources is a real limit on
-    # what "none today" means, and hiding it makes an incomplete scrape read as
-    # an empty market — so it stays in essential even when the rows go.
-    ok, att = st.get("sources_ok"), st.get("sources_attempted")
-    if ok and att and ok < att:
-        essential.append(f"    _{ok}/{att} sources answered \u2014 partial coverage._")
-    return [_Opt(essential, detail)]
 
 
 def _life_block() -> list:
