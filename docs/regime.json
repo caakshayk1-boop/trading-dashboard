@@ -1,22 +1,22 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T04:42:03+00:00",
+  "generated_at": "2026-12-11T06:50:40+00:00",
   "today": {
     "regime": "highvol_trend",
-    "close": 25918.45,
-    "vol_ann_pct": 15.1,
-    "vol_pctile": 78.8,
-    "drawdown_pct": 1.56,
+    "close": 25756.2,
+    "vol_ann_pct": 15.5,
+    "vol_pctile": 80.6,
+    "drawdown_pct": 2.17,
     "above_200dma": true,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "t": "Volatile but still trending",
     "d": "Wide ranges with the long trend intact. Stops set for a calm market get hit by noise in this one."
   },
-  "run_days": 13,
+  "run_days": 14,
   "last_year": {
-    "calm_trend": 51,
+    "calm_trend": 50,
     "calm_range": 106,
-    "highvol_trend": 38,
+    "highvol_trend": 39,
     "highvol_mr": 64,
     "crisis": 1
   },
@@ -145,10 +145,6 @@
     "A cell needs 8 closed trades before any figure is shown, and the site's actual bar for trusting one is 30 closed at t >= 2.0. Most cells will not clear either, and the page says so rather than printing a multiplier nothing supports."
   ],
   "history": [
-    {
-      "date": "2024-12-03",
-      "regime": "highvol_trend"
-    },
     {
       "date": "2024-12-04",
       "regime": "highvol_trend"
@@ -2143,6 +2139,10 @@
     },
     {
       "date": "2026-12-10",
+      "regime": "highvol_trend"
+    },
+    {
+      "date": "2026-12-11",
       "regime": "highvol_trend"
     }
   ]
