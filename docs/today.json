@@ -1,7 +1,7 @@
 {
- "build_id": "20261211T192408",
- "date": "2026-12-11",
- "date_str": "Friday, December 11 2026",
+ "build_id": "20261212T090223",
+ "date": "2026-12-12",
+ "date_str": "Saturday, December 12 2026",
  "picks": [
   {
    "symbol": "CELH",
@@ -545,267 +545,266 @@
  },
  "desk": {
   "chess": {
-   "title": "Time Management",
-   "body": "Chess is a timed game. Use 70-80% of your clock in complex positions, blitz transitions and endgames you know. Common mistake: spending 15 minutes in the opening, then rushing in the critical middlegame. Rule: if a position is complicated and you see candidate moves, spend the time here \u2014 not in simple positions. Clock is a resource, not just a constraint.",
-   "index": 15,
+   "title": "Opening: Sicilian Defence Basics",
+   "body": "After 1.e4 c5 \u2014 Black fights for the centre asymmetrically. Black gets queenside counterplay; White gets kingside attack. Most common openings at club level. Learn one variation: Sicilian Najdorf (1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6). It's played by Kasparov, Fischer, Carlsen. Understand the plans before memorising moves.",
+   "index": 16,
    "total": 20
   },
   "wisdom": {
-   "title": "On Discipline and Freedom",
-   "body": "The most disciplined people are the freest. Akshay who wakes at 6am, exercises, studies, then works has more hours and more energy than the one who stays up late and drags through mornings. Discipline is choosing what you want most over what you want now. It's the highest form of self-respect.",
-   "index": 17,
+   "title": "Your Daughter Will Watch Everything",
+   "body": "She'll watch how you handle a setback. How you speak about money. How you treat waiters. How you react when you're wrong. How you love her mother. You are her first example of what a man is. Be the man you'd want her to marry someday. That's the bar.",
+   "index": 18,
    "total": 18
   },
   "book": {
-   "book": "Principles",
-   "author": "Ray Dalio",
-   "chapter": "Pain + Reflection = Progress",
-   "lesson": "Dalio's formula for growth: Pain + Reflection = Progress. Every painful experience \u2014 a mistake, a failure, a loss \u2014 contains information that, if properly processed, makes you better. The mistake most people make is avoiding pain (denial, blame) or wallowing in it (self-pity, rumination) without converting it into learning. Dalio's habit after any significant setback: write down what happened, what you could have done differently, and what principle you need to update or add. He built Bridgewater's entire operating manual from 40 years of documented mistakes and learnings.",
-   "key_quote": "Your mistakes are your most valuable teachers. Only those who extract the lesson grow faster than those who don't make mistakes at all.",
-   "action": "After your next significant failure or setback, write a post-mortem: what happened, why, what you'd do differently, what principle to add.",
-   "index": 17,
+   "book": "The Lean Startup",
+   "author": "Eric Ries",
+   "chapter": "Build-Measure-Learn: Stop Building What Nobody Wants",
+   "lesson": "The biggest waste in startups \u2014 and in corporate innovation \u2014 is building products nobody wants. Ries's solution: the Build-Measure-Learn loop. Start with a hypothesis about what customers want. Build the minimum viable product (MVP) to test it \u2014 not a polished product, just enough to learn. Measure how real customers actually behave. Learn whether your hypothesis was right. Pivot or persevere based on evidence, not ego. The goal is to minimise the total time through the loop. Most teams optimise for building fast. They should optimise for learning fast.",
+   "key_quote": "Speed of learning, not speed of building, is the true competitive advantage of innovative teams.",
+   "action": "Identify one assumption behind your current project. What is the cheapest, fastest test you could run to validate or invalidate it this week?",
+   "index": 18,
    "total": 48,
    "crux": [
-    "Pain + reflection = progress. Pain alone teaches nothing.",
-    "Radical truth and radical transparency, applied consistently, beat politeness.",
-    "Embrace reality and deal with it. Wishing it were different is the expensive option.",
-    "Use the 5-step process: goals \u2192 problems \u2192 diagnosis \u2192 design \u2192 execution.",
-    "Ego and blind spots are the two barriers. Both feel like conviction from inside.",
-    "Be radically open-minded. Fear of looking wrong is more costly than being wrong.",
-    "Thoughtful disagreement: stress-test with believable people rather than argue to win.",
-    "Believability-weighted decision making \u2014 not all opinions carry equal weight.",
-    "Distinguish the machine from yourself. Look at your organisation from above as a designer.",
-    "Problems are fuel. Do not tolerate them, but do not hide them either.",
-    "Diagnose root causes before designing. Most people jump straight to solutions.",
-    "People are wired very differently. Match the person to the role's actual requirements.",
-    "Write your principles down. Undocumented principles are moods.",
-    "Everything is a machine producing outcomes. Fix the machine, not the instance."
+    "A startup is an organisation built to find a repeatable business model under extreme uncertainty.",
+    "Build\u2013Measure\u2013Learn. Speed through the loop is the core competency.",
+    "Validated learning is the unit of progress, not code shipped or hours worked.",
+    "Minimum Viable Product: the smallest thing that tests the riskiest assumption.",
+    "Two leap-of-faith assumptions: value (do they want it?) and growth (how does it spread?).",
+    "Genchi genbutsu \u2014 go and see. Talk to actual users, not to your model of them.",
+    "Vanity metrics (totals, page views) flatter. Actionable metrics (cohort retention, conversion) inform.",
+    "Cohort analysis and split testing are the only honest reads on whether you improved anything.",
+    "Innovation accounting: define the baseline, tune the engine, then pivot or persevere.",
+    "Three growth engines: sticky (retention), viral (referral), paid (unit economics). Pick one.",
+    "Pivot types: zoom-in, zoom-out, customer segment, platform, business architecture, value capture.",
+    "Small batches expose problems immediately. Large batches hide them until launch.",
+    "Stop the line \u2014 fix root causes with five whys rather than shipping over them.",
+    "The question is never 'can we build this?' It is 'should we build this?'"
    ],
    "learnings": [
-    "Reflection is the step that converts a bad experience into an asset.",
-    "Weight opinions by track record, not seniority or volume.",
-    "Diagnosis before design is the discipline almost everyone skips.",
-    "Writing principles down is what makes them testable."
+    "Shipping is not progress. Learning is progress.",
+    "Most feature work is waste because most assumptions are wrong.",
+    "A metric that only goes up is not telling you anything.",
+    "Deciding to pivot late is the expensive part, not the pivot itself."
    ],
    "examples": [
-    "Dalio's 1982 debt-crisis call was catastrophically wrong, cost him the firm, and became the origin of his entire radical-transparency method.",
-    "Bridgewater records nearly every meeting so decisions can be audited by anyone. Discomfort is the design goal.",
-    "The Dot Collector rates people live in meetings, making believability visible instead of political."
+    "Dropbox tested demand with a 3-minute video before building sync. Beta waitlist went 5,000 \u2192 75,000 overnight.",
+    "Zappos began by photographing shoes in local shops and buying at retail per order \u2014 testing willingness to buy online before holding inventory.",
+    "Ries's IMVU spent months on an IM-interoperability feature nobody used. Users didn't want to add friends; they wanted new ones."
    ],
    "adapt": [
-    "Write the trading principles down. 'Regime filter, structure stop, 48h horizon' beats remembering.",
-    "The alert flood is a machine problem, not a bad day. Diagnose the lifecycle rule, don't just clear the backlog.",
-    "Believability weighting on market opinions: the backtest outranks anyone's conviction, including yours.",
-    "Pain + reflection: the Meta restriction is only useful if the caption scoring process changes because of it."
+    "The signal edge measurement was validated learning \u2014 t=+2.87 on daily equity, noise on 1H. That result should drive the roadmap.",
+    "Cohort the newspaper: are the same readers returning, or is it new traffic each morning? Totals won't tell you.",
+    "Five whys on the alert flood: no time stop \u2192 because no lifecycle rule \u2192 because the backtest's horizon was never ported to live code."
    ]
   },
   "way": {
    "minimalism": {
-    "title": "The Box Test",
-    "body": "Pack a category into a box and seal it. If you have not opened it in a month, you do not need what is inside. Most people cannot name the contents a week later.",
-    "action": "Box one category \u2014 cables, kitchen gadgets, old chargers. Date the box.",
-    "index": 7,
+    "title": "Owning Is A Liability",
+    "body": "Every object requires storage, maintenance, insurance, cleaning, moving, and eventual disposal. The purchase price is the smallest number in that list. Accountants of all people should price the full cost.",
+    "action": "Before the next purchase, write the 5-year total cost of ownership.",
+    "index": 8,
     "total": 20,
     "label": "Minimalism"
    },
    "etiquette": {
-    "title": "Say The Difficult Thing Kindly And Once",
-    "body": "Softening it into unrecognisability is not kindness \u2014 it guarantees you say it again, worse, later. Direct and warm. Once.",
-    "action": "Name one thing you have been avoiding saying. Say it plainly today.",
-    "index": 13,
+    "title": "Handle The Bill Without Theatre",
+    "body": "Decide before you arrive. Settle it quietly. The public wrestle over a bill embarrasses everyone at the table.",
+    "action": "Settle the next bill before it reaches the table.",
+    "index": 14,
     "total": 20,
     "label": "Etiquette"
    },
    "stillness": {
-    "title": "Do One Thing At A Time",
-    "body": "The monastic instruction is: when walking, walk; when eating, eat. Multitasking is the belief that attention divides without loss. It does not.",
-    "action": "Do the next task with nothing else open.",
-    "index": 11,
+    "title": "Keep A Line A Day",
+    "body": "One sentence about the day. Not a journal habit that collapses in a week \u2014 one line. In ten years it becomes the only accurate record of your life that exists.",
+    "action": "Write one line tonight. Date it.",
+    "index": 12,
     "total": 20,
     "label": "Stillness"
    },
    "model": {
-    "title": "Opportunity Cost",
-    "body": "The real cost of anything is the best alternative you gave up. Cash sitting idle has a cost. So does a meeting. So does a project you keep alive out of habit.",
-    "action": "Name what your largest time commitment is displacing.",
-    "index": 3,
+    "title": "Base Rates",
+    "body": "Before believing your case is special, ask what usually happens. Most restaurants fail. Most projects overrun. Most traders lose. Your plan starts from that number, not from zero.",
+    "action": "Find the base rate for your current bet before adjusting for your edge.",
+    "index": 4,
     "total": 20,
     "label": "Mental Model"
    },
    "arabic": {
-    "script": "\u0645\u0628\u0631\u0648\u0643",
-    "translit": "mabrook",
-    "meaning": "Congratulations",
-    "use": "Promotions, weddings, new car, new baby. Reply: Allah yibaarik feek.",
-    "index": 19,
+    "script": "\u0627\u0644\u0644\u0647 \u064a\u0639\u0637\u064a\u0643 \u0627\u0644\u062e\u064a\u0631",
+    "translit": "Allah ya'teek al-khayr",
+    "meaning": "May God give you good",
+    "use": "A warm thank-you with more weight than shukran. Good for someone senior.",
+    "index": 20,
     "total": 30,
     "label": "Arabic"
    },
    "drill": {
-    "title": "Reverse-Engineer A Good Model",
-    "body": "Take a model you admire and rebuild its structure from scratch. Copying output teaches nothing; reconstructing the logic teaches everything.",
-    "action": "Rebuild one section of a model you did not write.",
-    "index": 15,
+    "title": "The Five Whys",
+    "body": "Ask why five times to get from symptom to cause. Most analysis stops at why one and fixes a symptom, which guarantees the problem returns.",
+    "action": "Take one recurring problem. Ask why five times. Write each answer.",
+    "index": 16,
     "total": 20,
     "label": "Drill"
    },
    "health": {
-    "title": "Sleep Is The Performance Lever",
-    "body": "Under 7 hours measurably degrades reaction time, glucose control, immune function, and emotional regulation. One night at 4 hours drops next-day insulin sensitivity by around 25%. You cannot out-discipline this.",
-    "action": "Fixed lights-out tonight. Same time tomorrow.",
-    "index": 5,
+    "title": "Light Sets The Clock",
+    "body": "Morning daylight within an hour of waking anchors circadian rhythm and improves sleep that night more reliably than any supplement. Outdoor light is 10\u2013100x brighter than indoor, even when overcast.",
+    "action": "Ten minutes outside within an hour of waking. No sunglasses.",
+    "index": 6,
     "total": 20,
     "label": "Health"
    }
   },
   "quote": {
-   "name": "Daniel Zhang",
-   "quote": "Only those who are willing to take risks will live a meaningful life.",
-   "index": 90,
+   "name": "Masayoshi Son",
+   "quote": "Statistics are like bikinis. What they reveal is suggestive, but what they conceal is vital.",
+   "index": 91,
    "total": 96
   },
   "lesson": {
-   "tradition": "Resilience",
-   "lesson": "Hardships often prepare ordinary people for an extraordinary destiny.",
-   "source": "C.S. Lewis"
+   "tradition": "Focus",
+   "lesson": "Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to a focus.",
+   "source": "Alexander Graham Bell"
   },
   "case": {
-   "title": "Swiggy vs Zomato: The Profitability Race",
-   "story": "Both companies burned billions. Zomato reached profitability first by cutting dark stores, focusing on Blinkit synergies, and raising average order value.",
-   "lesson": "In competitive markets, the winner is often whoever cuts losses fastest and finds profitability before their competitor. Endurance beats speed."
+   "title": "Alibaba: Jack Ma's 1001st Try",
+   "story": "Jack Ma was rejected from Harvard 10 times. KFC rejected him. Failed at multiple businesses. Alibaba launched in 1999 and became a $600B company.",
+   "lesson": "Resilience is the most under-rated competitive advantage. Most people quit. The gap between failure and success is usually just one more attempt."
   },
   "fpna": {
-   "title": "Driver-Based Forecasting",
-   "body": "Build forecasts on business drivers (units, headcount, utilization), not historical % growth.",
-   "index": 2,
+   "title": "Rolling Forecast",
+   "body": "Rolling 12-month forecasts beat static annual budgets. Less time defending, more time deciding.",
+   "index": 3,
    "total": 20
   },
   "cfo": {
-   "title": "CFO Step 3: M&A Fundamentals",
-   "body": "Basic M&A literacy: DCF valuation, EV/EBITDA multiples, due diligence process, SPA (Share Purchase Agreement), earn-out structures. You don't need to be an investment banker, but you need to read a deal memo and ask smart questions.",
-   "index": 8,
+   "title": "CFO Step 4: Board Communication",
+   "body": "CFOs present to the Board. Boards want: Are we on budget? What's the cash position? What risks keep you up at night? Practice speaking to non-finance people. Remove jargon. Lead with the conclusion, not the workings.",
+   "index": 9,
    "total": 15
   },
   "money_hack": {
-   "title": "ELSS Lock-in Trick",
-   "body": "ELSS 3-year lock-in: SIP each month \u2192 each instalment unlocks separately. Best 80C option."
+   "title": "Gold via SGB",
+   "body": "Sovereign Gold Bonds: 2.5% interest + gold price appreciation. No storage cost."
   },
   "dubai": {
-   "title": "Arabic is not required. Reading it helps.",
-   "body": "No finance role in the Gulf requires Arabic. But invoices, government portals and trade licences arrive in it, and being able to read a heading rather than forwarding it is a visible edge.",
-   "targets": "Numbers, months, and twenty document words. That is the whole ask.",
-   "action_label": "Ten minutes",
-   "action": "Learn the Arabic numerals and the words for invoice, tax, and licence.",
-   "index": 15,
+   "title": "Corporate tax changed the job",
+   "body": "The UAE introduced 9% corporate tax from June 2023. Every group now needs someone who can model an effective tax rate, handle transfer pricing between free-zone and mainland entities, and file. That is new demand, and the supply of people who have actually done it is thin.",
+   "targets": "Free-zone qualifying income at 0% is the question that separates the prepared from the rest.",
+   "action_label": "Edge",
+   "action": "Read the FTA corporate tax guide. Two hours buys you a whole interview answer.",
+   "index": 16,
    "total": 30
   },
   "daughter": {
    "months": 11,
-   "days": 351,
+   "days": 352,
    "heading": "Eleven months old.",
    "band": "cruising",
    "born": "2025-12-25"
   },
-  "productivity": "Phone in another room during deep work. Physical distance reduces urge 60%.",
+  "productivity": "End every meeting with: who does what by when. No action = no meeting.",
   "father": [
    {
-    "title": "Practise object permanence",
-    "do": "Hide a toy under a cloth while she watches, then let her pull it off. Repeat with longer delays.",
-    "why": "Around 7\u20138 months this clicks. It is also why separation anxiety starts now \u2014 she has learned you continue to exist when you leave, but not yet that you come back."
+    "title": "Offer food she can hold",
+    "do": "Soft strips she can grip herself \u2014 steamed carrot, banana, well-cooked pasta. Accept the mess.",
+    "why": "Self-feeding at 7 months develops the pincer grip and, more importantly, lets her control intake. Children who regulate their own portions early are less likely to over-eat later."
    },
    {
-    "title": "Respond to the babble",
-    "do": "When she makes a sound, answer as if it were a sentence. Wait. Let her go again.",
-    "why": "Turn-taking is the structure of conversation, learned months before words. The pause is the important part \u2014 filling it teaches her that her turn does not matter."
+    "title": "Protect the sleep routine",
+    "do": "Same order, same lighting, same time \u2014 bath, feed, book, bed. Do it yourself at least twice a week.",
+    "why": "Consistency of sequence matters more than the exact timing. Fathers who own bedtime regularly build a distinct attachment relationship rather than a substitute one."
    }
   ],
   "life_wisdom": [
    {
     "tradition": "Jainism",
-    "term": "Ahimsa",
-    "translation": "Non-violence in thought, word and act",
-    "teaching": "The most demanding version is not physical \u2014 it is refusing to injure with speech or intent, including toward yourself.",
-    "apply": "Notice the sentence you would not say to a colleague, then check whether you say it to yourself about your own work. The standard should be the same."
+    "term": "Syadvada",
+    "translation": "Conditioned assertion \u2014 'in some respect'",
+    "teaching": "Every claim is true only under stated conditions. Jain logic prefixes assertions with 'in some respect' to keep the conditions visible.",
+    "apply": "Attach the assumption to the forecast, out loud: 'growth is 12% \u2014 in the respect that the two new stores open in Q3.' Half of forecasting disputes are actually undeclared conditions."
    },
    {
     "tradition": "Buddhism",
-    "term": "Anicca",
-    "translation": "Impermanence",
-    "teaching": "Everything that arises passes. Applied properly this cuts both ways \u2014 bad quarters end, and so do good ones.",
-    "apply": "In a drawdown or a bad week, ask what will be true in six months. Most acute distress is a mis-estimate of duration."
+    "term": "The Second Arrow",
+    "translation": "Suffering added to pain",
+    "teaching": "The Buddha's image: struck by an arrow, most people fire a second one into themselves \u2014 the story about what the first arrow means.",
+    "apply": "A stopped-out trade is the first arrow. 'I am bad at this' is the second. Only one of them was caused by the market."
    }
   ],
   "spanish": [
    {
-    "word": "\u00bfcu\u00e1nto cuesta?",
-    "meaning": "how much does it cost?",
-    "es": "\u00bfCu\u00e1nto cuesta este?",
-    "en": "How much does this one cost?",
-    "tag": "Everyday"
+    "word": "dormir",
+    "meaning": "to sleep",
+    "es": "Ella todav\u00eda no duerme toda la noche.",
+    "en": "She still does not sleep through the night.",
+    "tag": "Family"
    },
    {
-    "word": "poco a poco",
-    "meaning": "little by little",
-    "es": "Poco a poco se aprende.",
-    "en": "Little by little, one learns.",
-    "tag": "Idiom"
+    "word": "de hecho",
+    "meaning": "in fact / actually",
+    "es": "De hecho, los m\u00e1rgenes mejoraron.",
+    "en": "In fact, margins improved.",
+    "tag": "Business"
    }
   ],
   "vocab": [
    {
-    "word": "Robust",
-    "say": "roh-BUST",
-    "meaning": "Strong enough to withstand stress.",
-    "example": "The forecast is robust to a 10% sales decline.",
-    "note": "Pair it with the stress it survives, or it is just a filler word."
+    "word": "Concede",
+    "say": "kuhn-SEED",
+    "meaning": "To admit a point is valid.",
+    "example": "I concede the timing assumption was optimistic.",
+    "note": "Conceding one point early buys credibility for the ten you defend."
    },
    {
-    "word": "Pragmatic",
-    "say": "prag-MAT-ik",
-    "meaning": "Dealing with things practically rather than ideally.",
-    "example": "The pragmatic route is to phase it over two quarters.",
-    "note": "Useful when you are choosing the workable option over the elegant one."
+    "word": "Ostensibly",
+    "say": "os-TEN-si-blee",
+    "meaning": "Apparently, but perhaps not actually.",
+    "example": "The cost was ostensibly one-off.",
+    "note": "Signals scepticism without accusation. Powerful in a review meeting."
    }
   ],
   "speaking": {
-   "title": "Vary the pace",
-   "drill": "Read a paragraph aloud twice \u2014 once flat, once slowing down on the two most important words.",
-   "why": "Emphasis by pace is more persuasive than emphasis by volume, and it survives a phone line."
+   "title": "Land the number",
+   "drill": "Say five figures out loud with a small pause before each one: 'margin fell \u2026 180 basis points'.",
+   "why": "The pause makes the listener wait for the number, which makes them remember it."
   },
   "interview_tech": [
    {
-    "q": "What is the difference between an associate and a subsidiary in your accounts?",
-    "a": "Control versus significant influence. A subsidiary is controlled \u2014 you consolidate line by line and recognise NCI. An associate is significant influence, presumed at 20\u201350%, accounted for using the equity method: one line on the balance sheet at cost plus your share of post-acquisition reserves, and one line in P&L for your share of profit. Nothing of the associate's revenue or EBITDA enters your group numbers \u2014 a point that catches people out when a joint-venture-heavy group reports headline growth.",
-    "who": "Emaar \u00b7 Chalhoub \u00b7 Nestl\u00e9"
+    "q": "Explain deferred tax to a board member in 60 seconds.",
+    "a": "Accounting profit and taxable profit are computed under different rules, so tax paid this year rarely matches tax on this year's reported profit. Deferred tax records the future consequence of that gap. The classic retail example is accelerated capital allowances on fit-out: you get the tax relief early, so you owe more tax later \u2014 that future obligation sits as a deferred tax liability. It is not cash and it is not a provision for a dispute; it is timing. Say that last sentence, because it is what they are actually worried about.",
+    "who": "Any audit committee"
    },
    {
-    "q": "Compare owned retail, franchise, and concession from a finance perspective.",
-    "a": "Owned: full revenue, full margin, full capex, full lease and staffing risk. Franchise: you book a royalty and wholesale margin \u2014 far lower revenue, far lower risk, and no control over the customer experience. Concession: you occupy space inside a host retailer, pay a percentage of sales rather than fixed rent, so occupancy cost flexes with trading and downside is capped. In the Gulf, franchise is the dominant international-brand model, which is why groups like Alshaya and Al-Futtaim report differently from the brands they carry.",
-    "who": "Alshaya \u00b7 Al-Futtaim \u00b7 Chalhoub"
+    "q": "How do you measure promotional effectiveness properly?",
+    "a": "Incremental margin, not uplift. Take the sales during the promotion, subtract what the baseline would have been without it, subtract the margin given away on units that would have sold at full price anyway, and subtract any cannibalisation of adjacent full-price lines. The result is often negative for deep discounts on already-popular SKUs. Use a control group of comparable stores where operationally possible \u2014 without a counterfactual, every promotion looks successful because sales always rise.",
+    "who": "Tesco \u00b7 Carrefour \u00b7 Americana"
    }
   ],
   "interview_soft": [
    {
-    "q": "Why Dubai? Why now?",
-    "a": "They are screening for whether you have thought about it or are just leaving somewhere. Be concrete: the Gulf retail market's scale and the concentration of regional HQs; UAE corporate tax making the finance function genuinely more technical than it was; and the specific fit between your multi-country consolidation experience and a group operating across GCC markets. Do not lead with tax-free income or lifestyle \u2014 every candidate says it and none of it is about the job.",
-    "who": "Every Gulf search firm"
+    "q": "The board pushes back hard on your numbers in front of everyone. What do you do?",
+    "a": "Do not defend and do not fold. Separate the challenge into fact and judgement. If they have spotted a factual error, concede immediately and precisely \u2014 'you are right, that is the restated base, I will recirculate by Thursday.' Credibility survives errors; it does not survive defensiveness. If it is a judgement call, state your assumption, the sensitivity, and offer the alternative case. Never argue methodology in the room; take it offline with the one director who raised it.",
+    "who": "Any listed board"
    },
    {
-    "q": "How do you prioritise when everything is urgent?",
-    "a": "Give a working rule, not a philosophy. Something like: anything with a statutory deadline is non-negotiable; then anything that changes a decision being made this week; then anything that compounds \u2014 process fixes that stop the same fire recurring; then everything else. The part interviewers actually want: what you stopped doing and who you told. Prioritisation without explicit de-prioritisation is just a longer list.",
-    "who": "Universal"
+    "q": "An employee asks you to approve an expense that is within policy but clearly wrong. What now?",
+    "a": "They are testing whether you hide behind rules. Policy is a floor, not a ceiling. Approve or reject on the substance, explain the reasoning to the person directly, and then fix the policy so the next person is not in the same position. If it involves a senior person, the answer does not change \u2014 that is precisely when it counts. Say plainly that you would escalate to the audit committee if pressured to approve something you believe is wrong.",
+    "who": "Any group with a code of conduct"
    }
   ],
   "cfo_field": [
    {
-    "q": "The offer is decided by the non-technical questions.",
-    "a": "Everyone shortlisted can do the technical work \u2014 that is why they were shortlisted. What separates the offer is whether the panel believes you can hold a room, disagree with a CEO without theatre, and be trusted with bad news. Prepare the failure story properly: what you decided, what it cost, what you changed afterwards. A candidate with no failure story reads as someone who has never owned a decision.",
-    "who": "Why strong CVs lose"
+    "q": "The controller who never leaves the close never becomes CFO.",
+    "a": "The job you are promoted out of is 'the person who produces the numbers'. The job you are promoted into is 'the person who decides what to do about them'. If your calendar is 70% close, reconciliation and audit prep, you are demonstrating that you are excellent at the job you already have. Push the close down: a well-run retail group closes in 5 working days, and every day you shave buys back roughly 12 days a year of capacity to spend on decisions instead of production.",
+    "who": "The single most common plateau"
    },
    {
-    "q": "A forecast that is never wrong is a forecast nobody is using.",
-    "a": "Track forecast accuracy as a metric in its own right \u2014 absolute percentage error by month, by category. Under 5% at group level is good in retail; over 15% and the business has stopped believing you. But an FP&A team that is never wrong is sandbagging, and sandbagging is more expensive than error: it prices in a buffer everyone plans around, and the buffer compounds up the hierarchy.",
-    "who": "What separates FP&A from reporting"
+    "q": "The Gulf pays for scarcity, not for years.",
+    "a": "Salary in the region tracks the intersection of skills, not the length of the CV. CA plus genuine FP&A plus retail plus a system implementation is a much rarer combination than any one of them is deep. If you are negotiating, the leverage is in naming the intersection, not in listing the years. And check the structure: basic versus allowances changes gratuity, which is calculated on basic salary alone.",
+    "who": "Compensation structure"
    }
   ],
   "review": {
@@ -816,14 +815,104 @@
    "week": 50,
    "year": 2026,
    "key": "2026-W50",
-   "weekday": 5,
-   "days_left": 2,
-   "is_review_day": false
+   "weekday": 6,
+   "days_left": 1,
+   "is_review_day": true
   },
   "podcasts": {
    "ok": true,
-   "generated_at": "2026-12-11T01:03:21.462913+00:00",
+   "generated_at": "2026-12-12T01:03:24.034318+00:00",
    "episodes": [
+    {
+     "show": "CA Rachana Ranade",
+     "author": "CA Rachana Phadke Ranade",
+     "category": "Investing",
+     "title": "Atomberg Technologies Ltd. | Key Things You Need to Know | CA Rachana Ranade",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=s2FHeKe_yFY",
+     "takeaways": [
+      "Atomberg Technologies Limited is a technology\u2011led company known for its energy\u2011efficient ceiling fans and also makes kitchen appliances, smart locks and motors for other businesses.",
+      "The episode breaks down the IPO details, including the price band, issue size and objects of the issue."
+     ]
+    },
+    {
+     "show": "Zerodha Varsity",
+     "author": "Zerodha Varsity",
+     "category": "Investing",
+     "title": "Stop using Thumb Rules to decide your Asset Allocation!",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=2zjF09WJ2BI",
+     "takeaways": [
+      "\"How much of my money should I put into equity mutual funds?\" Search online and you'll get a quick answer: 100 minus your age.",
+      "But two people of the same age can need very different portfolios, and neither rule tells you how you'll actually feel when the market falls."
+     ]
+    },
+    {
+     "show": "The Deshbhakt",
+     "author": "The Deshbhakt",
+     "category": "Society",
+     "title": "EXPLAINED- Madurai Deepathoon Row | Will BJP\u2019s Ayodhya Formula Work In Tamil Nadu? | Akash Banerjee",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=ViVaqPU-hLM",
+     "takeaways": [
+      "Did PM Modi fly to Madurai on 6 December to light a lamp or a political fire?",
+      "A day after the Delimitation Bill passed in Parliament - the PM's helicopter was circling the Thiruparankundram hill."
+     ]
+    },
+    {
+     "show": "The Wire",
+     "author": "The Wire",
+     "category": "Politics",
+     "title": "\"Bars, Barricades & Beyond\": Nurturing Hope in the Face of Judicial Apathy | Press Conference",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=FGyQfAYOQ4k",
+     "takeaways": [
+      "On December 9, AISA held a press conference at the Press Club of India, on the eve of Human Rights Day, titled \"Bars, Barricades & Beyond: Nurturing Hope in the Face of Judicial Apathy\" The student leaders and young voices present addressed the shrinking spaces for dissent, the criminalisation of student activism, and the continued imprisonment of young activists.",
+      "Neha Bora, National President AISA,  spoke on the shrinking spaces for democratic dissent, the state's response to student activism, and the use of strict laws against protesters, adding that most people in jail are from underprivileged sections who cannot speak for themselves and do not know who represents them."
+     ]
+    },
+    {
+     "show": "ANI Podcast (clips)",
+     "author": "ANI Podcast with Smita Prakash Clips",
+     "category": "Politics",
+     "title": "\"Now We Don't Need Anyone to Lead Us\": Chandrashekhar Azad on Congress & Dalit Politics",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=g8pM_MxzG48",
+     "takeaways": [
+      "\"Now We Don't Need Anyone to Lead Us\": Chandrashekhar Azad on Congress & Dalit Politics #ANIPodcast #SmitaPrakash #ChandrashekharAzad #dalits #Congress #UttarPradesh #Elections Tune in here: linktr.ee/podcastwithsmitaprakash"
+     ]
+    },
+    {
+     "show": "The Ranveer Show",
+     "author": "Ranveer Allahbadia",
+     "category": "Philosophy",
+     "title": "Airline Business Ka ASLI SACH - Kingfisher , Ahmedabad Crash & MH370 Mystery | Abhinav T | TRS",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=TyIIunMSl9s",
+     "takeaways": [
+      "n this 567th (overall 1072nd) episode of The Ranveer Show, We sits down with Abhinav, Founder & CEO of JR Airlines private jet and charter aviation company, for an eye-opening conversation about private aviation, the business of airlines, plane crashes, fighter jets and the future of flying cars.",
+      "Abhinav shares insights from his years in the charter and helicopter business, from leasing aircraft to building his own fleet."
+     ]
+    },
+    {
+     "show": "Drishti IAS",
+     "author": "Drishti IAS",
+     "category": "Education",
+     "title": "Time and Work for UPSC | CSAT Pathshala \u2013 Lecture 3 | UPSC Prelims 2027 | Drishti IAS",
+     "guest": "",
+     "published": "2026-12-11",
+     "link": "https://www.youtube.com/watch?v=sImdW9JmEBc",
+     "takeaways": [
+      "Welcome to CSAT Pathshala, a dedicated learning series by Drishti IAS to help aspirants strengthen their CSAT preparation for the UPSC Civil Services Examination 2027.",
+      "Imtiyaz Ahmad, Faculty at Drishti IAS, discusses one of the important topics in Quantitative Aptitude \u2013 Time and Work (\u0938\u092e\u092f \u0914\u0930 \u0915\u093e\u0930\u094d\u092f)."
+     ]
+    },
     {
      "show": "Figuring Out",
      "author": "Raj Shamani",
@@ -833,8 +922,8 @@
      "published": "2026-12-10",
      "link": "https://www.youtube.com/watch?v=Z5QqBvkm9fw",
      "takeaways": [
-      "being \"too sweet\" on a first date can be a red flag",
-      "there are three questions everyone should ask before saying yes to a partner"
+      "why being \"too sweet\" on a first date can be a red flag",
+      "the three questions everyone should ask before saying yes to a partner"
      ]
     },
     {
@@ -851,44 +940,6 @@
      ]
     },
     {
-     "show": "The Deshbhakt",
-     "author": "The Deshbhakt",
-     "category": "Society",
-     "title": "India\u2019s Quiet Business Builders | Why India Needs An Army Of New Age Entrepreneurs | Akash Banerjee",
-     "guest": "",
-     "published": "2026-12-10",
-     "link": "https://www.youtube.com/watch?v=FbNSc1_6d-A",
-     "takeaways": [
-      "Bhupinder Singh left Deutsche\u202fBank to lend to India\u2019s underserved millions.",
-      "InCred\u2019s bet on risky unsecured loans is being tested after a \u20b91,500\u202fcrore IPO."
-     ]
-    },
-    {
-     "show": "The Wire",
-     "author": "The Wire",
-     "category": "Politics",
-     "title": "Delimitation: Young Indians Question the Politics Behind the Bill",
-     "guest": "",
-     "published": "2026-12-10",
-     "link": "https://www.youtube.com/watch?v=hwGAEEBAf_U",
-     "takeaways": [
-      "Does increasing the number of MPs necessarily mean better representation?",
-      "And what happens when the balance of political power between states changes?"
-     ]
-    },
-    {
-     "show": "ANI Podcast (clips)",
-     "author": "ANI Podcast with Smita Prakash Clips",
-     "category": "Politics",
-     "title": "\u201cI Tried Many Times, but They Never Included Me in the INDIA Alliance\u201d: Chandrashekhar Azad",
-     "guest": "",
-     "published": "2026-12-10",
-     "link": "https://www.youtube.com/watch?v=CL18tlXMrbU",
-     "takeaways": [
-      "\u201cI Tried Many Times, but They Never Included Me in the INDIA Alliance\u201d: Chandrashekhar Azad #Anipodcast #Smitaprakash #ChandrashekharAzad #India #Akhilesh #Rahul #Yogi #UP #Elections Tune in here: linktr.ee/podcastwithsmitaprakash"
-     ]
-    },
-    {
      "show": "Sid Warrier",
      "author": "Dr Sid Warrier",
      "category": "Health",
@@ -902,19 +953,6 @@
      ]
     },
     {
-     "show": "Drishti IAS",
-     "author": "Drishti IAS",
-     "category": "Education",
-     "title": "Transformation of the Ancient World | NCERT | Class 11 History, Chapter 25",
-     "guest": "",
-     "published": "2026-12-10",
-     "link": "https://www.youtube.com/watch?v=YNs6T7VgeIs",
-     "takeaways": [
-      "This lecture will help you understand the transition in ancient societies, including changes in political structures, economic systems, social relationships and cultural traditions.",
-      "We also explore the important historical developments, emerging institutions and processes that contributed to the transformation of the ancient world and their significance in understanding world history."
-     ]
-    },
-    {
      "show": "Think School",
      "author": "Think School",
      "category": "Business",
@@ -923,8 +961,8 @@
      "published": "2026-12-09",
      "link": "https://www.youtube.com/watch?v=aXkCm26Cqu8",
      "takeaways": [
-      "Most of the money raised in the IPO will be used to repay a loan rather than fund growth.",
-      "Company\u2011serviced hotels break even in three to four months."
+      "most of the money raised in the IPO will be used to repay a loan rather than fund growth",
+      "company\u2011serviced hotels typically break even within three to four months"
      ]
     },
     {
@@ -936,21 +974,8 @@
      "published": "2026-12-09",
      "link": "https://www.youtube.com/watch?v=6K28Qy1QlZs",
      "takeaways": [
-      "Rutuja contributes \u20b92,000 each month toward her education.",
-      "The show has produced 128 episodes over two and a half years."
-     ]
-    },
-    {
-     "show": "CA Rachana Ranade",
-     "author": "CA Rachana Phadke Ranade",
-     "category": "Investing",
-     "title": "FA vs TA: Which One Should a Beginner Learn First? | CA Rachana Ranade",
-     "guest": "",
-     "published": "2026-12-09",
-     "link": "https://www.youtube.com/watch?v=cynVy6tpVqU",
-     "takeaways": [
-      "Relying on only Fundamental Analysis or only Technical Analysis can lead to a loss, even when the company or the chart looks good.",
-      "You can take a simple three\u2011question test to discover which approach suits you, receive a 90\u2011day learning plan, and get a ready checklist for analysing any stock."
+      "Two and a half years later the show has produced 128 episodes.",
+      "Rutuja contributed \u20b92,000 each month toward her education."
      ]
     },
     {
@@ -962,8 +987,8 @@
      "published": "2026-12-09",
      "link": "https://www.youtube.com/watch?v=EhF--ExaNoI",
      "takeaways": [
-      "Why sorting apps by 1\u2011year returns makes you buy right after a fund\u2019s best run is over",
-      "How to use the 8\u2011check Green/Amber/Red scorecard to separate consistent performers from red\u2011flag funds"
+      "Welcome to the Finology Academy of Mutual Funds!",
+      "In this tenth episode, we answer the most common question every investor asks: how to pick the best mutual fund, by building a practical framework to know when a fund is the better deal."
      ]
     },
     {
@@ -975,8 +1000,8 @@
      "published": "2026-12-09",
      "link": "https://www.youtube.com/watch?v=N5gAHKV3HOM",
      "takeaways": [
-      "Renting before buying and choosing a developer with a proven delivery track record are key practical steps for investing in Dubai real estate.",
-      "Rental income can be used to service a mortgage after handover, benefiting from zero income tax and potential capital appreciation."
+      "For anyone considering a move or an investment, the conversation covers the practical side of Dubai real estate: whether to rent before you buy, which neighbourhoods suit which lifestyle, how to choose a developer with a proven delivery track record, and what studios and one-bedroom apartments cost.",
+      "Adel compares Dubai's price per square foot and rental yields with Mumbai, Delhi, Singapore, London and New York, walks through how rental income can service a mortgage after handover, and discusses zero income tax, Salik tolls, capital appreciation and the UAE Golden Visa."
      ]
     },
     {
@@ -993,19 +1018,6 @@
      ]
     },
     {
-     "show": "The Ranveer Show",
-     "author": "Ranveer Allahbadia",
-     "category": "Philosophy",
-     "title": "Top Quantum Physicist : The Universe's Dark Secrets | Hindu Physics | Dr. Mrittunjoy | TRS",
-     "guest": "",
-     "published": "2026-12-09",
-     "link": "https://www.youtube.com/watch?v=7jmJszp7ifA",
-     "takeaways": [
-      "AI has not yet shown independent creativity.",
-      "The question of machine consciousness remains open in science."
-     ]
-    },
-    {
      "show": "WTF is (clips)",
      "author": "Nikhil Kamath Clips",
      "category": "Business",
@@ -1014,8 +1026,8 @@
      "published": "2026-12-08",
      "link": "https://www.youtube.com/watch?v=zHXo0s5ljc4",
      "takeaways": [
-      "Access the full data and references used in this episode below and open them alongside the episode while watching.",
-      "Balaji S. Srinivasan is the founder of Network School, an angel investor, and the author of *The Network State*."
+      "Access the full data and references used in this episode below.",
+      "The episode features Nikhil Kamath, co\u2011founder of Zerodha, and Balaji S. Srinivasan, founder of Network School and author of The Network State."
      ]
     },
     {
@@ -1027,21 +1039,21 @@
      "published": "2026-12-08",
      "link": "https://www.youtube.com/watch?v=rv7saPQrCF8",
      "takeaways": [
-      "How does a young man from a village become part of a movement that changes the way an entire country questions its government?",
-      "Shankar Singh, one of the founding members of the Mazdoor Kisan Shakti Sangathan (MKSS), me to revisit the grassroots struggles that shaped India's Right to Information movement."
+      "Shankar Singh is one of the founding members of the Mazdoor Kisan Shakti Sangathan (MKSS).",
+      "Songs, satire, folk stories and people\u2019s movements helped ordinary citizens raise their voice against corruption, inequality and injustice."
      ]
     },
     {
      "show": "Sadhguru",
      "author": "Sadhguru",
      "category": "Philosophy",
-     "title": "What Bharat Needs To Build A Sporting Culture \u2014 Rohan Bopanna & Sadhguru",
+     "title": "Hard Work, Luck Or Competence: What Really Matters? Rohan Bopanna & Sadhguru",
      "guest": "",
      "published": "2026-12-07",
      "link": "https://www.youtube.com/watch?v=YhG2UAKL4yM",
      "takeaways": [
-      "In a candid conversation with Grand Slam Champion Rohan Bopanna and young athletes at the Center of Sports Excellence, Bengaluru, Sadhguru explores why joy must be the foundation of performance, rather than a reward for victory.",
-      "From focusing on the ball instead of the medal to developing competence instead of depending on luck, Sadhguru offers insights into being at one\u2019s best \u2014 on the court and in life."
+      "Joy should be the foundation of performance rather than a reward for victory.",
+      "Develop competence instead of depending on luck."
      ]
     },
     {
@@ -1053,8 +1065,8 @@
      "published": "2026-12-06",
      "link": "https://www.youtube.com/watch?v=GB9rg0Kgvpc",
      "takeaways": [
-      "Professor Damodar sold his NVIDIA holdings at a loss.",
-      "The episode emphasizes that it is not investment advice and viewers should do their own due diligence."
+      "Professor Damodar sold his NVIDIA holdings, incurring a significant loss.",
+      "The episode emphasizes that it is not investment advice and urges listeners to do their own due diligence."
      ]
     },
     {
@@ -1069,74 +1081,70 @@
       "Episode 387 of the #AskAbhijit show: Ask me your best questions in the Live Chat and Super Chat, and I shall answer them.",
       "Dark Stars to Black Holes: The 250-Year Journey from Impossible Idea to Nobel Prize (The Black Hole Chronicles Book 1) 2."
      ]
-    },
-    {
-     "show": "Zero1 by Zerodha",
-     "author": "Zero1 by Zerodha",
-     "category": "Money",
-     "title": "How to Invest for the Next 10 Years?",
-     "guest": "",
-     "published": "2026-12-05",
-     "link": "https://www.youtube.com/watch?v=_LKImUF17os",
-     "takeaways": [
-      "This is episode 3/5 of our new Zero to 1 investing series.",
-      "Today we plan your Portfolio Strategy and the right way to choose Investments!"
-     ]
     }
    ],
    "shows": 20,
    "source": "each channel's public Atom feed",
-   "built_on": "2026-12-11",
-   "age_days": 0.4,
+   "built_on": "2026-12-12",
+   "age_days": 0.0,
    "is_fallback": false
   },
   "smart_reads": [
    {
-    "source": "Livemint Opinion",
+    "source": "ET Opinion",
     "cat": "money",
-    "title": "Why it may be best for the Fed to wait and watch on rates this time",
-    "link": "https://www.livemint.com/opinion/online-views/why-it-may-be-best-for-the-fed-to-wait-and-watch-on-rates-this-time-11796987268490.html",
-    "summary": "The typical member of the Fed\u2019s rate-setting committee appears inclined to rush to tighten, but Fed chair Kevin Warsh seems open to taking his time with rate increases. Amid conflicting economic information, it would be best for the central bank not to hazard a guess but wait for clarity.",
+    "title": "Variety is the spice of airways life",
+    "link": "https://economictimes.indiatimes.com/opinion/et-editorial/variety-is-the-spice-of-airways-life/articleshow/136665481.cms",
+    "summary": "SpiceJet's troubles highlight the growing concentration in India's aviation market, where IndiGo and Air India together control more than 90% of domestic traffic. High taxes on aviation fuel, airport congestion, infrastructure gaps and high operating costs make it difficult for smaller airlines to compete. The article ",
     "date": "Dec 11, 2026",
-    "_sort": "2026-12-11T11:23:28+00:00",
+    "_sort": "2026-12-11T18:38:53+00:00",
     "smart": {
      "what_happened": [
-      "Typical Fed committee members appear inclined to rush to tighten policy.",
-      "Chair Kevin Warsh signaled openness to waiting for clearer economic data before raising rates."
+      "SpiceJet is experiencing operational difficulties amid a market where IndiGo and Air India together control more than 90% of domestic traffic.",
+      "High aviation fuel taxes, airport congestion, infrastructure gaps and elevated operating costs are cited as challenges for smaller carriers."
      ],
-     "why_it_matters": "A more cautious approach by the Fed could keep financial markets from reacting to premature rate hikes, reduce the risk of slowing growth, and allow monetary policy to be guided by clearer inflation and employment trends, which is crucial for investors and borrowers alike.",
-     "what_to_watch": "The outcome of the next Federal Open Market Committee meeting scheduled for March 20, 2024.",
-     "headline": "Fed chair Warsh open to delaying rate hikes",
-     "read_seconds": 24
+     "why_it_matters": "The dominance of two airlines over the vast majority of domestic flights limits competition, which can lead to higher fares and reduced service quality for passengers. Smaller airlines like SpiceJet face structural cost pressures that hinder their ability to compete, raising concerns about market diversity and resilience in India's aviation sector.",
+     "what_to_watch": "Watch for the next announcement from India's civil aviation regulator regarding changes to aviation fuel tax policy.",
+     "headline": "SpiceJet troubles underscore 90% market share of IndiGo and Air India",
+     "read_seconds": 26
     }
    },
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "High FD interest rate: Top NBFC offers 8.40% returns to senior citizens | Check calculator",
-    "link": "https://www.livemint.com/money/personal-finance/high-fd-interest-rate-top-nbfc-offers-8-40-returns-to-senior-citizens-check-calculator-11796985120389.html",
-    "summary": "Shriram Finance FD interest rate: NBFC Shriram Finance offers an additional 0.50 per cent interest rate to senior citizens on FDs. Women depositors are eligible for an additional benefit of 5 bps, or 0.05 per cent. Cumulatively, Shriram Finance interest rate can go up to 8.40 per cent per annum.",
+    "title": "Retired Air Force Sergeant to get higher pension after AFT resolves 48-year-old rank discrepancy",
+    "link": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
+    "summary": "Sergeant Hari Sharan, who joined the armed forces in January 1963 as an engine fitter, was designated as a Corporal, a junior non-commissioned officer (NCO) military rank, until six months before his retirement.",
     "date": "Dec 11, 2026",
-    "_sort": "2026-12-11T10:41:36+00:00",
+    "_sort": "2026-12-11T17:38:11+00:00",
     "smart": {
      "what_happened": [
-      "Shriram Finance, an NBFC, announced a fixed deposit rate of 8.40% per annum for senior citizens.",
-      "Women depositors receive an additional 0.05% (5 basis points) on top of the base rate."
+      "Sergeant Hari Sharan, who joined in January 1963, was listed as a Corporal until six months before his retirement.",
+      "The AFT settled a 48\u2011year\u2011old rank discrepancy, granting him a higher pension."
      ],
-     "why_it_matters": "The higher rate provides senior citizens with a relatively attractive, low\u2011risk savings option amid a low\u2011interest environment, potentially drawing deposits away from traditional banks and boosting Shriram Finance's funding base. The extra benefit for women depositors may also broaden the product's appeal and support financial inclusion goals.",
-     "what_to_watch": "Track the next fixed deposit rate announcement from Shriram Finance or other NBFCs to see if the competitive pricing trend continues.",
-     "headline": "Shriram Finance offers up to 8.40% FD rate for senior citizens",
-     "read_seconds": 24
+     "why_it_matters": "The correction of a decades\u2011long rank classification means the veteran will receive pension benefits commensurate with his actual service record, highlighting how unresolved personnel errors can affect retirement income for long\u2011serving military members.",
+     "what_to_watch": "Monitor the official implementation date of the pension adjustment for Hari Sharan as announced by the AFT.",
+     "headline": "Retired Air Force Sergeant receives higher pension after rank dispute resolved",
+     "read_seconds": 20
     }
+   },
+   {
+    "source": "Livemint Opinion",
+    "cat": "money",
+    "title": "India\u2019s Canada bet should be about refining, not just ore",
+    "link": "https://www.livemint.com/opinion/online-views/narendra-modi-canada-visit-mark-carney-india-canada-ties-trade-11796967856761.html",
+    "summary": "The test is not only the headline trade target. It is whether Indian companies can invest, build, and process in Canada\u2014and whether Canadian projects can compete for the capital, technology, and long-term demand those firms bring",
+    "date": "Dec 11, 2026",
+    "_sort": "2026-12-11T17:31:32+00:00"
    },
    {
     "source": "NYT Well",
     "cat": "health",
-    "title": "Human Error, Contaminated Treatments: The Dangers of Wellness Clinics",
-    "link": "https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html",
-    "summary": "A death in the Bronx this summer underscores the potential risks of under-regulated med spas and other facilities.",
+    "title": "Drinking Doesn\u2019t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+    "link": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html",
+    "summary": "Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.",
     "date": "Dec 10, 2026",
-    "_sort": "2026-12-10T20:45:28+00:00"
+    "_sort": "2026-12-10T20:41:34+00:00"
    },
    {
     "source": "Psyche",
@@ -1148,11 +1156,11 @@
     "_sort": "2026-12-10T11:00:00+00:00",
     "smart": {
      "what_happened": [
-      "Jane Clark authored an article titled \"How to find your way through a cancer diagnosis\".",
-      "The piece was published on the Psyche platform."
+      "Jane Clark authored an article titled \"How to find your way through a cancer diagnosis\" on Psyche.",
+      "The article offers ways to steady yourself and support those close to you during a cancer diagnosis."
      ],
-     "why_it_matters": "The article offers guidance for individuals coping with a cancer diagnosis and their close supporters, addressing the shock and uncertainty that often accompany such news and providing strategies to maintain emotional stability.",
-     "what_to_watch": "Monitor Psyche for any follow\u2011up articles or updates from Jane Clark on cancer\u2011related mental health support.",
+     "why_it_matters": "Providing practical emotional guidance can help patients and their families manage the shock and uncertainty that accompany a cancer diagnosis, potentially improving mental well\u2011being and coping outcomes.",
+     "what_to_watch": "Monitor Psyche for any follow\u2011up pieces by Jane Clark that expand on support strategies for cancer patients.",
      "headline": "How to find your way through a cancer diagnosis",
      "read_seconds": 20
     }
@@ -1167,12 +1175,12 @@
     "_sort": "2026-12-10T04:23:04+00:00",
     "smart": {
      "what_happened": [
-      "A collection of century-old letters written by a little\u2011known poet to a young girl has been brought to light.",
-      "The letters reveal personal reflections and advice from the poet, offering a rare glimpse into his private thoughts."
+      "A poet from a century ago wrote letters to a young girl, which have now been uncovered.",
+      "The letters contain reflections on self\u2011identity, including the quoted line about thinking versus doing."
      ],
-     "why_it_matters": "The discovery provides scholars and readers with primary source material that can deepen understanding of the poet's work and the cultural context of the era, potentially reshaping literary history and prompting renewed academic interest.",
-     "what_to_watch": "The upcoming publication or exhibition of the letters, which will confirm their contents and accessibility to the public.",
-     "headline": "Centennial letters from forgotten poet to a little girl uncovered",
+     "why_it_matters": "The discovery provides new primary material for scholars of literature and cultural history, offering a rare glimpse into personal correspondence from a bygone era and enriching understanding of the poet's perspectives on self\u2011awareness.",
+     "what_to_watch": "No specific future event is mentioned in the article.",
+     "headline": "Forgotten poet's century-old letters to a little girl revealed",
      "read_seconds": 20
     }
    },
@@ -1183,26 +1191,7 @@
     "link": "https://www.scotthyoung.com/blog/2026/12/09/how-to-study-for-any-exam/",
     "summary": "My 3-step strategy for studying for any exam. Research-based and proven in practice.\nThe post How to Study for Any Exam appeared first on Scott H Young.",
     "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T22:15:55+00:00",
-    "smart": {
-     "what_happened": [
-      "The article outlines a three-step, research\u2011based approach to studying for any exam",
-      "It claims the method is proven in practice"
-     ],
-     "why_it_matters": "Providing a structured, evidence\u2011backed study method can help students improve preparation efficiency and performance on exams, which may impact academic outcomes and related financial decisions such as tuition spending or scholarship eligibility.",
-     "what_to_watch": "Monitor the popularity and engagement metrics of the article on the Scott H Young website for signs of broader adoption of the strategy",
-     "headline": "Scott H Young publishes article on exam study strategy",
-     "read_seconds": 20
-    }
-   },
-   {
-    "source": "ET Opinion",
-    "cat": "money",
-    "title": "India needs faster privatisation of PSUs to boost growth, employment",
-    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/india-needs-faster-privatisation-of-psus-to-boost-growth-employment/articleshow/136601517.cms",
-    "summary": "The government should accelerate PSU privatisation, as private players can improve efficiency, boost profits, create jobs and drive economic growth. Concerns over valuation, employee welfare and ownership can be addressed through transparent processes.",
-    "date": "Dec 09, 2026",
-    "_sort": "2026-12-09T17:50:43+00:00"
+    "_sort": "2026-12-09T22:15:55+00:00"
    },
    {
     "source": "Peter Attia",
@@ -1225,35 +1214,35 @@
   ],
   "lichess_games": [
    {
-    "id": "SUwArXmv",
-    "url": "https://lichess.org/SUwArXmv",
-    "result": "Loss",
-    "icon": "\u274c",
-    "cls": "loss",
+    "id": "qemJO2NQ",
+    "url": "https://lichess.org/qemJO2NQ",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
     "my_side": "White",
-    "my_rating": 1736,
-    "opp_rating": 1747,
-    "opponent": "Mainz05Fan",
-    "me_diff": null,
-    "opp_diff": null,
-    "opening": "Pirc Defense",
-    "eco": "B00",
-    "moves": 46,
-    "termination": "Time Out",
-    "speed": "Rapid",
-    "analysis": "Focus on time management: allocate \u226415\u202fseconds per move in quiet positions; avoid deep calculations that cause timeout.",
+    "my_rating": 1564,
+    "opp_rating": 1498,
+    "opponent": "clmtsstrn",
+    "me_diff": 5,
+    "opp_diff": -5,
+    "opening": "Englund Gambit Declined",
+    "eco": "A40",
+    "moves": 40,
+    "termination": "Resignation",
+    "speed": "Blitz",
+    "analysis": "Focus on early king safety: after 6\u2026Nf6, avoid 7.Qe2 and instead castle immediately; this prevents later queen\u2011side weaknesses and saves ~0.5\u202fpawn\u2011equivalent.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
     "best_move": {},
     "key_facts": [
-     "Rating gap +11 (1736 vs 1747)",
-     "Endgame from move 27",
-     "46 moves \u00b7 Rapid"
+     "Rating gap -66 (1564 vs 1498)",
+     "Endgame from move 26",
+     "40 moves \u00b7 Blitz"
     ],
-    "standout": "Decided on the clock, not the board \u2014 the position was still playable when time ran out.",
+    "standout": "",
     "game_strength": null,
-    "est_fide": 1436,
+    "est_fide": 1164,
     "accuracy": null,
     "acpl": null,
     "analysed": false,
@@ -1317,29 +1306,63 @@
      }
     ],
     "_yest_counts": {
-     "rapid": {
-      "win": 0,
-      "loss": 1,
+     "blitz": {
+      "win": 2,
+      "loss": 0,
       "draw": 0,
       "rp": {
-       "before": 1736,
-       "after": 1736
+       "before": 1559,
+       "after": 1569
       }
      }
     },
-    "_session_date": "2026-12-10",
+    "_session_date": "2026-12-11",
     "_is_yesterday": true
+   },
+   {
+    "id": "qJuSw2of",
+    "url": "https://lichess.org/qJuSw2of",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
+    "my_side": "Black",
+    "my_rating": 1559,
+    "opp_rating": 1483,
+    "opponent": "zamiq13",
+    "me_diff": 5,
+    "opp_diff": -4,
+    "opening": "Philidor Defense",
+    "eco": "C41",
+    "moves": 48,
+    "termination": "Resignation",
+    "speed": "Blitz",
+    "analysis": "Focus on early pawn structure: avoid the passive 3\u2026d6; instead play 3\u2026exd4 or 3\u2026Nf6 to develop, reducing average opponent rating gain\u202f\u2248\u202f30\u202fElo.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": true,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap -76 (1559 vs 1483)",
+     "Endgame from move 28",
+     "48 moves \u00b7 Blitz"
+    ],
+    "standout": "",
+    "game_strength": null,
+    "est_fide": 1159,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
    }
   ],
   "lichess_summary": {
    "mode": "full",
-   "total": 1,
-   "wins": 0,
-   "losses": 1,
+   "total": 2,
+   "wins": 2,
+   "losses": 0,
    "draws": 0,
-   "pct": 0,
-   "icon": "\u274c",
-   "score": "0/1",
+   "pct": 100,
+   "icon": "\u2705",
+   "score": "2/2",
    "trend": [
     {
      "day": "12/11",
@@ -1402,15 +1425,15 @@
    "best_op": "",
    "upsets": 0,
    "collapses": 0,
-   "long_games": 1,
-   "session_summary": "AKK_010, you\u2019re losing every game you play\u20140\u202f% win rate tells you the problem isn\u2019t occasional bad luck, it\u2019s systematic collapse. Your opening repertoire is a black hole; you never reach a playable middlegame, so ditch the current lines immediately and adopt a solid, theory\u2011tested system (e.g., 1.e4\u202fe5\u202fNf3\u202fNc6 for White or the Caro\u2011Kann for Black) and drill the first 10\u201312 moves until they\u2019re second nature. From now on, spend every training hour on basic tactics (mate\u2011in\u20112/3 puzzles) and endgame fundamentals; until you can spot a forced win or draw in 5\u202fminutes, you\u2019ll keep feeding the loss column.",
-   "session_date": "2026-12-10",
+   "long_games": 2,
+   "session_summary": "AKK_010 blitzes through the field with a flawless 2\u20110 record, but the wins are built on a single, over\u2011reliant opening that leaves the board vulnerable as soon as Black deviates. Drop the predictable line immediately and replace it with a flexible, high\u2011complexity system (e.g., a Sicilian Dragon or a Ruy\u202fLopez Berlin) that forces opponents out of book and tests your calculation depth. Until you diversify your repertoire and train concrete defensive motifs against off\u2011beat replies, any slight misstep will turn this spotless streak into a rapid collapse.",
+   "session_date": "2026-12-11",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "lagr7",
-   "rating": 1979,
+   "rating": 1983,
    "level": "\ud83d\udd34 stretch",
    "themes": "Middlegame \u00b7 Advantage \u00b7 Short",
    "tip": "No captures, no checks \u2014 but the threat is overwhelming.",
