@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T06:50:40+00:00",
+  "generated_at": "2026-12-12T06:48:28+00:00",
   "today": {
     "regime": "highvol_trend",
-    "close": 25756.2,
-    "vol_ann_pct": 15.5,
-    "vol_pctile": 80.6,
-    "drawdown_pct": 2.17,
+    "close": 25921.8,
+    "vol_ann_pct": 15.7,
+    "vol_pctile": 81.5,
+    "drawdown_pct": 1.54,
     "above_200dma": true,
     "date": "2026-12-11",
     "t": "Volatile but still trending",
@@ -22,7 +22,7 @@
   },
   "breadth": {
     "above_200dma_pct": 0,
-    "counted": 994,
+    "counted": 996,
     "note": "Shown for context. Not an input to the label above, because pulse.json keeps no history and a regime that cannot be backfilled cannot be measured."
   },
   "regimes": {
