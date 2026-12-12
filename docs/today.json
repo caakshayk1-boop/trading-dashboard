@@ -1,5 +1,5 @@
 {
- "build_id": "20261212T090223",
+ "build_id": "20261212T194250",
  "date": "2026-12-12",
  "date_str": "Saturday, December 12 2026",
  "picks": [
@@ -538,7 +538,7 @@
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "23 days old",
+    "age": "24 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1086,10 +1086,29 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-12",
-   "age_days": 0.0,
+   "age_days": 0.4,
    "is_fallback": false
   },
   "smart_reads": [
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "Gold loan book triples in 3 years, but falling gold prices are threatening borrowing capacity: What lies ahead in 2027?",
+    "link": "https://www.livemint.com/money/personal-finance/gold-loan-book-triples-in-3-years-but-falling-gold-prices-are-threatening-borrowing-capacity-what-lies-ahead-in-2027-11797068173591.html",
+    "summary": "Gold prices are putting pressure on gold-backed borrowing capacity after a sharp rally tripled India's gold loan book in three years. Axis Capital expects gold loan growth to moderate in 2027 as prices remain under pressure.",
+    "date": "Dec 12, 2026",
+    "_sort": "2026-12-12T10:31:46+00:00",
+    "smart": {
+     "what_happened": [
+      "Gold-backed borrowing surged as a sharp rally tripled India's gold loan book over the past three years.",
+      "Falling gold prices are now limiting borrowing capacity, and Axis Capital expects loan growth to moderate in 2027."
+     ],
+     "why_it_matters": "The rapid expansion of gold loans has been a key driver of credit growth in India, but the recent decline in gold prices reduces the collateral value that borrowers can leverage, potentially curbing future loan issuance and affecting banks' loan portfolios and profitability.",
+     "what_to_watch": "Monitor the average gold price trend in the Indian market through the first half of 2027 to gauge its impact on new gold loan disbursements.",
+     "headline": "India's gold loan book triples in three years, growth to slow in 2027",
+     "read_seconds": 20
+    }
+   },
    {
     "source": "ET Opinion",
     "cat": "money",
@@ -1100,32 +1119,13 @@
     "_sort": "2026-12-11T18:38:53+00:00",
     "smart": {
      "what_happened": [
-      "SpiceJet is experiencing operational difficulties amid a market where IndiGo and Air India together control more than 90% of domestic traffic.",
-      "High aviation fuel taxes, airport congestion, infrastructure gaps and elevated operating costs are cited as challenges for smaller carriers."
+      "SpiceJet is facing troubles amid high taxes on aviation fuel, airport congestion, infrastructure gaps and high operating costs.",
+      "IndiGo and Air India together control more than 90% of domestic traffic in India."
      ],
-     "why_it_matters": "The dominance of two airlines over the vast majority of domestic flights limits competition, which can lead to higher fares and reduced service quality for passengers. Smaller airlines like SpiceJet face structural cost pressures that hinder their ability to compete, raising concerns about market diversity and resilience in India's aviation sector.",
-     "what_to_watch": "Watch for the next announcement from India's civil aviation regulator regarding changes to aviation fuel tax policy.",
-     "headline": "SpiceJet troubles underscore 90% market share of IndiGo and Air India",
+     "why_it_matters": "The dominance of IndiGo and Air India limits competition, making it harder for smaller carriers like SpiceJet to survive under costly operating conditions, which could reduce consumer choice and increase fares in the Indian domestic aviation market.",
+     "what_to_watch": "The next quarterly report on domestic traffic market share to see if IndiGo and Air India's combined share remains above 90%.",
+     "headline": "SpiceJet woes underscore >90% market share by IndiGo and Air India",
      "read_seconds": 26
-    }
-   },
-   {
-    "source": "Livemint",
-    "cat": "money",
-    "title": "Retired Air Force Sergeant to get higher pension after AFT resolves 48-year-old rank discrepancy",
-    "link": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
-    "summary": "Sergeant Hari Sharan, who joined the armed forces in January 1963 as an engine fitter, was designated as a Corporal, a junior non-commissioned officer (NCO) military rank, until six months before his retirement.",
-    "date": "Dec 11, 2026",
-    "_sort": "2026-12-11T17:38:11+00:00",
-    "smart": {
-     "what_happened": [
-      "Sergeant Hari Sharan, who joined in January 1963, was listed as a Corporal until six months before his retirement.",
-      "The AFT settled a 48\u2011year\u2011old rank discrepancy, granting him a higher pension."
-     ],
-     "why_it_matters": "The correction of a decades\u2011long rank classification means the veteran will receive pension benefits commensurate with his actual service record, highlighting how unresolved personnel errors can affect retirement income for long\u2011serving military members.",
-     "what_to_watch": "Monitor the official implementation date of the pension adjustment for Hari Sharan as announced by the AFT.",
-     "headline": "Retired Air Force Sergeant receives higher pension after rank dispute resolved",
-     "read_seconds": 20
     }
    },
    {
@@ -1135,7 +1135,17 @@
     "link": "https://www.livemint.com/opinion/online-views/narendra-modi-canada-visit-mark-carney-india-canada-ties-trade-11796967856761.html",
     "summary": "The test is not only the headline trade target. It is whether Indian companies can invest, build, and process in Canada\u2014and whether Canadian projects can compete for the capital, technology, and long-term demand those firms bring",
     "date": "Dec 11, 2026",
-    "_sort": "2026-12-11T17:31:32+00:00"
+    "_sort": "2026-12-11T17:31:32+00:00",
+    "smart": {
+     "what_happened": [
+      "The article discusses whether Indian companies can invest, build, and process in Canada.",
+      "It questions if Canadian projects can compete for the capital, technology, and long\u2011term demand from those firms."
+     ],
+     "why_it_matters": "The shift from exporting raw ore to developing refining capacity in Canada could alter trade dynamics, increase downstream investment, and affect the competitiveness of Canadian mining projects by tying them to India's long\u2011term demand and technology needs.",
+     "what_to_watch": "Monitor for any announced Indian investment or partnership in Canadian refining projects over the next quarter.",
+     "headline": "India's Canada bet should be about refining, not just ore",
+     "read_seconds": 20
+    }
    },
    {
     "source": "NYT Well",
@@ -1144,7 +1154,17 @@
     "link": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html",
     "summary": "Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.",
     "date": "Dec 10, 2026",
-    "_sort": "2026-12-10T20:41:34+00:00"
+    "_sort": "2026-12-10T20:41:34+00:00",
+    "smart": {
+     "what_happened": [
+      "New cardiology guidelines state that alcohol consumption does not benefit heart health.",
+      "The guidelines warn that cannabis use may damage the heart and include recommendations for women, men, children and older adults."
+     ],
+     "why_it_matters": "The guidance from leading cardiology groups signals a shift in clinical thinking about common lifestyle factors, highlighting that moderate alcohol intake should not be promoted for cardiovascular protection and that cannabis could pose a previously under\u2011recognized risk. This may influence physician counseling, public health messaging, and future research priorities around heart disease prevention.",
+     "what_to_watch": "Monitor the release of the full guideline document by the cardiology societies for detailed recommendations and any updates to clinical practice statements.",
+     "headline": "Drinking Doesn\u2019t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+     "read_seconds": 20
+    }
    },
    {
     "source": "Psyche",
@@ -1156,11 +1176,11 @@
     "_sort": "2026-12-10T11:00:00+00:00",
     "smart": {
      "what_happened": [
-      "Jane Clark authored an article titled \"How to find your way through a cancer diagnosis\" on Psyche.",
-      "The article offers ways to steady yourself and support those close to you during a cancer diagnosis."
+      "The article by Jane Clark outlines ways to steady yourself after a cancer diagnosis.",
+      "It also suggests how to support people close to you during the shock and uncertainty."
      ],
-     "why_it_matters": "Providing practical emotional guidance can help patients and their families manage the shock and uncertainty that accompany a cancer diagnosis, potentially improving mental well\u2011being and coping outcomes.",
-     "what_to_watch": "Monitor Psyche for any follow\u2011up pieces by Jane Clark that expand on support strategies for cancer patients.",
+     "why_it_matters": "A cancer diagnosis creates emotional and practical challenges for patients and their families; providing coping strategies can help reduce anxiety, improve mental health, and facilitate better decision\u2011making during treatment.",
+     "what_to_watch": "Look for follow\u2011up guidance from reputable health organizations on mental\u2011health support resources for cancer patients.",
      "headline": "How to find your way through a cancer diagnosis",
      "read_seconds": 20
     }
@@ -1175,12 +1195,12 @@
     "_sort": "2026-12-10T04:23:04+00:00",
     "smart": {
      "what_happened": [
-      "A poet from a century ago wrote letters to a young girl, which have now been uncovered.",
-      "The letters contain reflections on self\u2011identity, including the quoted line about thinking versus doing."
+      "A collection of letters written over a hundred years ago by an obscure poet was made public.",
+      "The correspondence reveals the poet's personal reflections and advice to the young girl."
      ],
-     "why_it_matters": "The discovery provides new primary material for scholars of literature and cultural history, offering a rare glimpse into personal correspondence from a bygone era and enriching understanding of the poet's perspectives on self\u2011awareness.",
-     "what_to_watch": "No specific future event is mentioned in the article.",
-     "headline": "Forgotten poet's century-old letters to a little girl revealed",
+     "why_it_matters": "The letters provide a rare glimpse into the private thoughts of a poet whose work has largely been overlooked, offering scholars new primary source material to reassess his literary contributions and understand the cultural context of the period.",
+     "what_to_watch": "Future academic publications that cite or analyze the newly released letters.",
+     "headline": "Century-old letters from forgotten poet to a little girl discovered",
      "read_seconds": 20
     }
    },
@@ -1230,7 +1250,7 @@
     "moves": 40,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 6\u2026Nf6, avoid 7.Qe2 and instead castle immediately; this prevents later queen\u2011side weaknesses and saves ~0.5\u202fpawn\u2011equivalent.",
+    "analysis": "Focus on early king safety: castle by move\u202f8, avoid queen\u2011side pawn pushes that open lines, and reduce opponent\u2019s counter\u2011attack chances.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1336,7 +1356,7 @@
     "moves": 48,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early pawn structure: avoid the passive 3\u2026d6; instead play 3\u2026exd4 or 3\u2026Nf6 to develop, reducing average opponent rating gain\u202f\u2248\u202f30\u202fElo.",
+    "analysis": "Study endgame technique: convert material advantage faster\u2014practice rook\u2011vs\u2011pawn and king\u2011and\u2011pawn endings to reduce average moves from 48 to \u226430.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1426,18 +1446,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 2,
-   "session_summary": "AKK_010 blitzes through the field with a flawless 2\u20110 record, but the wins are built on a single, over\u2011reliant opening that leaves the board vulnerable as soon as Black deviates. Drop the predictable line immediately and replace it with a flexible, high\u2011complexity system (e.g., a Sicilian Dragon or a Ruy\u202fLopez Berlin) that forces opponents out of book and tests your calculation depth. Until you diversify your repertoire and train concrete defensive motifs against off\u2011beat replies, any slight misstep will turn this spotless streak into a rapid collapse.",
+   "session_summary": "Your single\u2011opening repertoire has delivered a perfect 2\u20110 record, but relying on one line makes you a sitting duck for any prepared opponent\u2014diversify now or watch your win streak evaporate. Identify the opening you\u2019ve used most (the one accounting for 100\u202f% of your games) and add at least two solid, contrasting systems that you can switch to with a single move change, rehearsing them in blitz to cement the ideas. Spend the next week playing 10 games exclusively with these new lines; if you lose more than one, scrap the original and rebuild around the most resilient variation.",
    "session_date": "2026-12-11",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "lagr7",
-   "rating": 1983,
+   "pid": "ZV6wD",
+   "rating": 2029,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Middlegame \u00b7 Advantage \u00b7 Short",
-   "tip": "No captures, no checks \u2014 but the threat is overwhelming.",
-   "url": "https://lichess.org/training/lagr7"
+   "themes": "Very Long \u00b7 Mate In5 \u00b7 Middlegame",
+   "tip": "Lure the king or a key piece onto a bad square with a sacrifice.",
+   "url": "https://lichess.org/training/ZV6wD"
   }
  }
 }
