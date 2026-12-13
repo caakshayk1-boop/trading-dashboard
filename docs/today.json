@@ -1,5 +1,5 @@
 {
- "build_id": "20261213T090230",
+ "build_id": "20261213T172717",
  "date": "2026-12-13",
  "date_str": "Sunday, December 13 2026",
  "picks": [
@@ -411,134 +411,146 @@
  "picks_week": null,
  "open_context": {},
  "ipos": {
-  "count": 9,
+  "count": 6,
   "months": 12,
-  "built_on": "2026-12-06",
+  "built_on": "2026-12-13",
   "summary": {
-   "count": 9,
-   "up": 6,
+   "count": 6,
+   "up": 3,
    "down": 3,
-   "up_pct": 66.7,
-   "median_pct": 10.5
+   "up_pct": 50.0,
+   "median_pct": 1.9
   },
   "rows": [
    {
     "sym": "CORONA",
-    "months_listed": 11.7,
+    "months_listed": 11.9,
     "first_close": 1438.4,
-    "last_close": 2364.6,
-    "since_listing_pct": 64.4,
-    "high": 2539.4,
+    "last_close": 2686.4,
+    "since_listing_pct": 86.8,
+    "high": 2686.4,
     "low": 1347.7,
-    "from_high_pct": -6.9,
+    "from_high_pct": 0.0,
     "below_first_ever": true,
-    "sessions": 240,
+    "sessions": 245,
     "listed_on": "2025-12-15"
    },
    {
-    "sym": "AEQUS",
-    "months_listed": 11.8,
-    "first_close": 151.29,
-    "last_close": 242.29,
-    "since_listing_pct": 60.1,
-    "high": 288.15,
-    "low": 115.11,
-    "from_high_pct": -15.9,
-    "below_first_ever": true,
-    "sessions": 243,
-    "listed_on": "2025-12-10"
-   },
-   {
-    "sym": "MEESHO",
-    "months_listed": 11.8,
-    "first_close": 170.09,
-    "last_close": 268.7,
-    "since_listing_pct": 58.0,
-    "high": 268.7,
-    "low": 134.77,
-    "from_high_pct": 0.0,
-    "below_first_ever": true,
-    "sessions": 243,
-    "listed_on": "2025-12-10"
-   },
-   {
     "sym": "PARKHOSPS",
-    "months_listed": 11.6,
+    "months_listed": 11.9,
     "first_close": 147.95,
-    "last_close": 230.53,
-    "since_listing_pct": 55.8,
+    "last_close": 236.08,
+    "since_listing_pct": 59.6,
     "high": 299.3,
     "low": 143.92,
-    "from_high_pct": -23.0,
+    "from_high_pct": -21.1,
     "below_first_ever": true,
-    "sessions": 238,
+    "sessions": 243,
     "listed_on": "2025-12-17"
    },
    {
     "sym": "ICICIAMC",
-    "months_listed": 11.5,
+    "months_listed": 11.8,
     "first_close": 2585.9,
-    "last_close": 2857.2,
-    "since_listing_pct": 10.5,
+    "last_close": 2889.4,
+    "since_listing_pct": 11.7,
     "high": 3538.5,
     "low": 2585.9,
-    "from_high_pct": -19.3,
+    "from_high_pct": -18.3,
     "below_first_ever": false,
-    "sessions": 236,
+    "sessions": 241,
     "listed_on": "2025-12-19"
+   },
+   {
+    "sym": "ICICIPRULI",
+    "months_listed": 4.9,
+    "first_close": 497.15,
+    "last_close": 458.0,
+    "since_listing_pct": -7.9,
+    "high": 522.35,
+    "low": 407.0,
+    "from_high_pct": -12.3,
+    "below_first_ever": true,
+    "sessions": 101,
+    "listed_on": "2026-07-17"
+   },
+   {
+    "sym": "WAKEFIT",
+    "months_listed": 11.9,
+    "first_close": 192.29,
+    "last_close": 135.38,
+    "since_listing_pct": -29.6,
+    "high": 215.8,
+    "low": 113.04,
+    "from_high_pct": -37.3,
+    "below_first_ever": true,
+    "sessions": 244,
+    "listed_on": "2025-12-15"
    }
   ],
   "worst": [
    {
     "sym": "HEG",
-    "months_listed": 4.6,
+    "months_listed": 4.9,
     "first_close": 587.35,
-    "last_close": 353.8,
-    "since_listing_pct": -39.8,
+    "last_close": 362.25,
+    "since_listing_pct": -38.3,
     "high": 739.25,
     "low": 198.78,
-    "from_high_pct": -52.1,
+    "from_high_pct": -51.0,
     "below_first_ever": true,
-    "sessions": 96,
+    "sessions": 101,
     "listed_on": "2026-07-17"
    },
    {
     "sym": "WAKEFIT",
-    "months_listed": 11.7,
+    "months_listed": 11.9,
     "first_close": 192.29,
-    "last_close": 138.02,
-    "since_listing_pct": -28.2,
+    "last_close": 135.38,
+    "since_listing_pct": -29.6,
     "high": 215.8,
     "low": 113.04,
-    "from_high_pct": -36.0,
+    "from_high_pct": -37.3,
     "below_first_ever": true,
-    "sessions": 239,
+    "sessions": 244,
     "listed_on": "2025-12-15"
    },
    {
     "sym": "ICICIPRULI",
-    "months_listed": 4.6,
+    "months_listed": 4.9,
     "first_close": 497.15,
-    "last_close": 473.0,
-    "since_listing_pct": -4.9,
+    "last_close": 458.0,
+    "since_listing_pct": -7.9,
     "high": 522.35,
     "low": 407.0,
-    "from_high_pct": -9.4,
+    "from_high_pct": -12.3,
     "below_first_ever": true,
-    "sessions": 96,
+    "sessions": 101,
     "listed_on": "2026-07-17"
    }
   ]
  },
  "data_health": {
   "worst": "STALE",
-  "current": 11,
+  "current": 9,
   "total": 12,
   "degraded": [
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "24 days old",
+    "age": "25 days old",
+    "note": "older than its daily refresh"
+   },
+   {
+    "dataset": "Fund screen",
+    "status": "STALE",
+    "age": "7 days old",
+    "note": "older than its weekly refresh"
+   },
+   {
+    "dataset": "Stock screen",
+    "status": "STALE",
+    "age": "24h old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1087,10 +1099,19 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-13",
-   "age_days": 0.0,
+   "age_days": 0.4,
    "is_fallback": false
   },
   "smart_reads": [
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "Gold trading strategy: Reddit user claims  \u20b988,000 profit by timing Fed-led fall and US inflation data",
+    "link": "https://www.livemint.com/money/personal-finance/gold-trading-strategy-reddit-user-claims-88-000-profit-by-timing-fed-led-fall-and-us-inflation-data-in-2026-11797151636068.html",
+    "summary": "A Reddit trader claims to have made  \u20b988,000 by buying gold after a Fed-led price fall and selling five minutes before US inflation data was released, according to a report. The trade highlights the opportunities and risks of short-term gold trading.",
+    "date": "Dec 13, 2026",
+    "_sort": "2026-12-13T09:05:15+00:00"
+   },
    {
     "source": "The Marginalian",
     "cat": "ideas",
@@ -1098,16 +1119,17 @@
     "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
     "summary": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done purely for delight. I in tu",
     "date": "Dec 12, 2026",
-    "_sort": "2026-12-12T18:59:31+00:00"
-   },
-   {
-    "source": "Livemint",
-    "cat": "money",
-    "title": "Nifty 50, gold, silver or crypto: Which asset delivered the best returns for SIP investors in 2026?",
-    "link": "https://www.livemint.com/money/personal-finance/nifty-50-gold-silver-or-crypto-which-asset-delivered-the-best-returns-for-sip-investors-in-2026-11797092958305.html",
-    "summary": "Equities outperformed gold, silver and crypto over one year in 2026, with the Nifty 50 declining just 1.01%, the smallest fall among the assets compared. Gold fell 1.64%, silver 14.35%, Bitcoin 39.91% and Ethereum 45.04%. A  \u20b910,000 monthly SIP in the Nifty 50 grew to  \u20b91,19,345.",
-    "date": "Dec 12, 2026",
-    "_sort": "2026-12-12T16:49:16+00:00"
+    "_sort": "2026-12-12T18:59:31+00:00",
+    "smart": {
+     "what_happened": [
+      "The author spent an hour rolling a jar of face cream back and forth with a two-year-old goddaughter.",
+      "The activity was done purely for delight and had no purpose or end goal."
+     ],
+     "why_it_matters": "The piece underscores how simple, purposeless activities can create joy and connection between adults and young children, illustrating the intrinsic value of play beyond functional outcomes.",
+     "what_to_watch": "The article does not mention any upcoming related events or activities.",
+     "headline": "Author describes hour of purposeless play with toddler",
+     "read_seconds": 26
+    }
    },
    {
     "source": "Peter Attia",
@@ -1119,12 +1141,12 @@
     "_sort": "2026-12-12T12:00:00+00:00",
     "smart": {
      "what_happened": [
-      "The article puts cosmic radiation exposure from flying into perspective",
-      "It reviews evidence on cancer risk for airline crew members"
+      "The article puts the level of cosmic radiation encountered during flights into perspective.",
+      "It examines the evidence linking that exposure to cancer risk for airline crew members."
      ],
-     "why_it_matters": "Understanding the level of cosmic radiation that passengers and crew receive during flights is important for assessing potential long\u2011term health impacts, especially since airline crew members have higher cumulative exposure than occasional travelers, which could influence occupational health guidelines and safety standards.",
-     "what_to_watch": "Future research publications quantifying cancer incidence rates among airline crew relative to their flight hours",
-     "headline": "Study examines cosmic radiation exposure and cancer risk for airline crews",
+     "why_it_matters": "Understanding the amount of ionizing radiation passengers and crew receive is important because prolonged exposure is a known health concern, and assessing the associated cancer risk informs occupational safety standards and potential regulatory actions for the aviation industry.",
+     "what_to_watch": "Monitor upcoming peer\u2011reviewed studies that further quantify crew radiation doses and associated health outcomes.",
+     "headline": "Study reviews cosmic radiation exposure for airline crews",
      "read_seconds": 20
     }
    },
@@ -1138,12 +1160,12 @@
     "_sort": "2026-12-11T18:38:53+00:00",
     "smart": {
      "what_happened": [
-      "SpiceJet is experiencing operational difficulties as IndiGo and Air India together hold more than 90% of domestic traffic.",
-      "High aviation fuel taxes, airport congestion, infrastructure gaps and elevated operating costs are cited as barriers for smaller carriers."
+      "SpiceJet's difficulties highlight that IndiGo and Air India together control more than 90% of domestic traffic in India.",
+      "High aviation fuel taxes, airport congestion, infrastructure gaps and high operating costs are making it hard for smaller airlines to compete."
      ],
-     "why_it_matters": "The dominance of IndiGo and Air India compresses competition in India's aviation sector, making it harder for smaller airlines like SpiceJet to sustain operations and potentially limiting consumer choice and price pressure in the domestic market.",
-     "what_to_watch": "Watch for any Indian government announcement regarding changes to aviation fuel taxes or other cost\u2011relief measures for airlines.",
-     "headline": "SpiceJet troubles underscore >90% market share by IndiGo and Air India",
+     "why_it_matters": "The dominance of two carriers in India's domestic market reduces competition, potentially leading to higher fares and less service diversity, while the cost pressures on smaller airlines raise concerns about their viability and the overall health of the aviation sector.",
+     "what_to_watch": "Monitor any Indian government or regulatory announcements regarding aviation fuel tax reforms in the next quarter.",
+     "headline": "SpiceJet struggles underscore >90% market share of IndiGo and Air India",
      "read_seconds": 26
     }
    },
@@ -1154,17 +1176,7 @@
     "link": "https://www.livemint.com/opinion/online-views/narendra-modi-canada-visit-mark-carney-india-canada-ties-trade-11796967856761.html",
     "summary": "The test is not only the headline trade target. It is whether Indian companies can invest, build, and process in Canada\u2014and whether Canadian projects can compete for the capital, technology, and long-term demand those firms bring",
     "date": "Dec 11, 2026",
-    "_sort": "2026-12-11T17:31:32+00:00",
-    "smart": {
-     "what_happened": [
-      "Indian companies are assessing investment, construction and processing opportunities in Canada.",
-      "Canadian mining projects must compete for Indian capital, technology and long\u2011term demand."
-     ],
-     "why_it_matters": "The shift from exporting raw ore to developing downstream refining capacity could deepen economic ties between India and Canada, lock in longer\u2011term supply contracts, and bring higher\u2011value jobs and revenues to both countries. It also tests whether Canadian projects can meet the standards and scale required by Indian firms, influencing future cross\u2011border capital flows and trade balances.",
-     "what_to_watch": "Monitor for any announced Indian investment or joint\u2011venture agreement involving a Canadian refinery or processing facility within the next quarter.",
-     "headline": "India's Canada bet should be about refining, not just ore",
-     "read_seconds": 20
-    }
+    "_sort": "2026-12-11T17:31:32+00:00"
    },
    {
     "source": "NYT Well",
@@ -1176,12 +1188,12 @@
     "_sort": "2026-12-10T20:41:34+00:00",
     "smart": {
      "what_happened": [
-      "Leading cardiology groups released new guidelines stating that drinking does not help the heart.",
-      "The guidelines warned that cannabis use may damage the heart and gave specific recommendations for women, men, children and older adults."
+      "Leading cardiology societies released guidelines stating that drinking does not help heart health.",
+      "The same guidelines warn that cannabis use may damage the heart and include recommendations for women, men, children, and older adults."
      ],
-     "why_it_matters": "The guidance signals a shift in cardiovascular risk assessment by explicitly linking common substances\u2014alcohol and cannabis\u2014to heart health, which could influence clinical advice, public health messaging, and future research funding focused on lifestyle-related cardiac outcomes.",
-     "what_to_watch": "Watch for the publication of the detailed report from the American Heart Association later this year outlining the evidence behind the recommendations.",
-     "headline": "New guidelines say alcohol offers no heart benefit and cannabis may harm",
+     "why_it_matters": "The guidance challenges common perceptions about alcohol and cannabis, indicating that neither substance provides cardiovascular protection and that cannabis could increase heart risk. This may influence clinical advice, public health messaging, and policy decisions regarding the consumption of these substances.",
+     "what_to_watch": "Monitor how hospitals and insurers incorporate the new cardiology guidelines into treatment protocols and coverage policies.",
+     "headline": "Guidelines say alcohol offers no heart benefit and cannabis may harm",
      "read_seconds": 20
     }
    },
@@ -1231,7 +1243,7 @@
     "moves": 44,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on central pawn structure: after 1.e4 e5\u202f2.Nf3 d6, develop the light\u2011squared bishop to\u202fBd7 or\u202fBc5 before castling; this prevents white\u2019s early d4 push and reduces your average centipawn loss by ~15\u202fpts.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen; aim for Nf6\u2013d5 within 8 moves to avoid cramped Philidor positions.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1249,6 +1261,14 @@
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/13",
+      "wins": 2,
+      "losses": 1,
+      "draws": 0,
+      "total": 3,
+      "pct": 67
+     },
      {
       "day": "12/12",
       "wins": 1,
@@ -1296,14 +1316,6 @@
       "draws": 0,
       "total": 7,
       "pct": 57
-     },
-     {
-      "day": "12/03",
-      "wins": 12,
-      "losses": 5,
-      "draws": 0,
-      "total": 17,
-      "pct": 71
      }
     ],
     "_yest_counts": {
@@ -1337,7 +1349,7 @@
     "moves": 47,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen; aim for Nf3\u2013d2\u2013e4 within 6\u202fmoves, reducing queen\u2011exposure penalties.",
+    "analysis": "Focus on early piece development: move knights to f3/c3 and bishops to d3/e3 within first\u202f6\u202fplies, avoiding queen\u2011side pawn pushes that waste tempo. This cuts opponent\u2019s initiative and improves overall accuracy.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1371,7 +1383,7 @@
     "moves": 53,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen; avoid queen excursions like 4\u2026Qd8\u2011h4, which waste ~15\u202fseconds and risk tempo loss.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen; in the Philidor, aim for ...Nf6, ...Be7, ...0\u20110 within 8 moves to avoid losing tempo and prevent opponent\u2019s central pressure.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1405,7 +1417,7 @@
     "moves": 34,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights before moving the queen (e.g., 1\u2026e5\u202f2\u202fNf3\u202fd6\u202f3\u202fd4\u202fNf6\u202f4\u202fNc3), avoiding queen moves like \u2026Qb6 that waste tempo and invite tactics.",
+    "analysis": "Focus on early piece activity: develop knights before moving the d\u2011pawn; aim for Nf6\u2013d5,\u202fc6\u2013d5 squares within 8 moves, reducing passive Philidor structures.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1433,6 +1445,14 @@
    "icon": "\u274c",
    "score": "1/4",
    "trend": [
+    {
+     "day": "12/13",
+     "wins": 2,
+     "losses": 1,
+     "draws": 0,
+     "total": 3,
+     "pct": 67
+    },
     {
      "day": "12/12",
      "wins": 1,
@@ -1480,14 +1500,6 @@
      "draws": 0,
      "total": 7,
      "pct": 57
-    },
-    {
-     "day": "12/03",
-     "wins": 12,
-     "losses": 5,
-     "draws": 0,
-     "total": 17,
-     "pct": 71
     }
    ],
    "weak_op": "C41 Philidor Defense (1/3 = 33% WR)",
@@ -1495,18 +1507,18 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 3,
-   "session_summary": "Your play is stagnant\u2014three\u2011quarter of your games end in defeat because you never press the initiative, especially after the Philidor\u2019s cramped structure. Stop treating 1.e4 e5\u202f2.Nf3 d6 as a \u201csafe\u201d draw; instead force the center with 3.d4, exchange the d6\u2011pawn quickly, and transition to an open\u2011game where your opponents\u2019 superior tactics can\u2019t hide. Drill the critical Philidor lines (3.d4 exd4 4.Nxd4 Nf6 5.Nc3) until you can execute them automatically, then replace the opening with a more ambitious system like the Ruy\u202fLopez or Scotch Game.",
+   "session_summary": "Your Philidor is a joke\u201430\u2011odd percent win\u2011rate against anyone shows you\u2019re barely scraping by, and you never exploit its inherent counter\u2011play, leaving you defensively passive every time. Stop treating 1\u2026e5\u202fd6 as a \u201csafe\u201d shelter; study the mainline 3\u2026exd4 4.Nxd4\u202fNf6 5.Nc3\u202fBe7 and the sharp 4\u2026c5 break, then drill those positions until you can force a win or at least a comfortable equaliser. From now on, replace every Philidor attempt with a solid 1\u2026e5\u202f2.Nf3\u202fNc6 repertoire (e.g., the Ruy Lopez or Italian) and schedule three focused training sessions this week to internalize the key pawn\u2011break ideas\u2014otherwise you\u2019ll keep bleeding points.",
    "session_date": "2026-12-12",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "ZV6wD",
-   "rating": 1954,
+   "pid": "tAG8m",
+   "rating": 1805,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Very Long \u00b7 Mate In5 \u00b7 Middlegame",
-   "tip": "Lure the king or a key piece onto a bad square with a sacrifice.",
-   "url": "https://lichess.org/training/ZV6wD"
+   "themes": "Endgame \u00b7 Short \u00b7 Rook Endgame",
+   "tip": "King activity and pawn structure dominate. Technique over tactics here.",
+   "url": "https://lichess.org/training/tAG8m"
   }
  }
 }
