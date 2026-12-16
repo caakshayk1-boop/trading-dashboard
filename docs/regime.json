@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T06:49:01+00:00",
+  "generated_at": "2026-12-16T21:57:27+00:00",
   "today": {
     "regime": "highvol_trend",
-    "close": 25706.95,
-    "vol_ann_pct": 15.8,
-    "vol_pctile": 82.3,
-    "drawdown_pct": 2.36,
+    "close": 25900.6,
+    "vol_ann_pct": 15.4,
+    "vol_pctile": 80.0,
+    "drawdown_pct": 1.63,
     "above_200dma": true,
-    "date": "2026-12-16",
+    "date": "2026-12-15",
     "t": "Volatile but still trending",
     "d": "Wide ranges with the long trend intact. Stops set for a calm market get hit by noise in this one."
   },
@@ -22,7 +22,7 @@
   },
   "breadth": {
     "above_200dma_pct": 0,
-    "counted": 997,
+    "counted": 998,
     "note": "Shown for context. Not an input to the label above, because pulse.json keeps no history and a regime that cannot be backfilled cannot be measured."
   },
   "regimes": {
@@ -2142,7 +2142,7 @@
       "regime": "highvol_trend"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "regime": "highvol_trend"
     }
   ]
