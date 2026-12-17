@@ -344,6 +344,55 @@ def _fetch_equity_list() -> list[dict] | None:
     return rows or None
 
 
+def prior_membership(core, previous, today, want):
+    """Only reuse identifiers. No price, score, order or statement is copied.
+    The age is measured from the last successful ranking, even after retries.
+    """
+    if not isinstance(previous, dict) or not isinstance(previous.get("rows"), list):
+        return [], None
+    stamp = previous.get("membership_date") or previous.get("price_date")
+    try:
+        age = (today - datetime.strptime(stamp, "%Y-%m-%d").date()).days
+    except (ValueError, TypeError):
+        return [], None
+    if not 0 <= age <= UNIVERSE_MAX_AGE_DAYS or previous.get("is_fallback"):
+        return [], None
+    symbols = {r["symbol"] for r in core}
+    isins = {r.get("isin") for r in core}
+    out = []
+    for r in previous["rows"]:
+        if not isinstance(r, dict):
+            continue
+        sym, isin = r.get("sym"), r.get("isin")
+        if not (isinstance(sym, str) and re.fullmatch(r"[A-Z0-9&-]{1,20}", sym)
+                and isinstance(isin, str) and re.fullmatch(r"IN[A-Z0-9]{10}", isin)
+                and sym not in symbols and isin not in isins and not sym.startswith("DUMMY")):
+            continue
+        symbols.add(sym)
+        isins.add(isin)
+        out.append(dict(symbol=sym, name=r.get("name") or sym, industry="",
+                        isin=isin, tier="", ext=True))
+    if len(out) > want or len(out) < 0.95 * want:
+        return [], None
+    return out, stamp
+
+
+def recover_membership(core, today):
+    # The seed covers the first recovery when the preceding job already
+    # published just the core. A successful fresh ranking takes precedence.
+    from pathlib import Path
+    for filename in ("docs/screen.json", "cache/screen_membership.json"):
+        try:
+            saved = json.loads((Path(__file__).parent / filename).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        rows, stamp = prior_membership(core, saved, today, UNIVERSE_TARGET - len(core))
+        if rows:
+            log.warning("screen: using %d extension identifiers from %s, refreshing data", len(rows), stamp)
+            return rows, stamp
+    return [], None
+
+
 def extend_universe(core: list[dict], target: int = UNIVERSE_TARGET) -> list[dict]:
     """The most liquid listed names outside the index, up to `target` in total.
 
@@ -2870,6 +2919,12 @@ def build(limit: int | None = None, allow_fetch: bool = True,
     # no business spending the extension's price budget.
     core_size = len(uni)
     ext = extend_universe(uni) if (allow_fetch and not limit) else []
+    membership_date = None
+    full_scan = allow_fetch and not limit and UNIVERSE_TARGET >= 950 and core_size >= 700
+    if full_scan and core_size + len(ext) < UNIVERSE_TARGET * 0.95:
+        ext, membership_date = recover_membership(uni, datetime.now(IST).date())
+        if not ext:
+            return {"ok": False, "error": "no recent complete extension, keep the last complete screen"}
     if ext:
         uni = uni + ext
     # Captured BEFORE `limit` truncates, because the universe LABEL is derived
@@ -2913,6 +2968,9 @@ def build(limit: int | None = None, allow_fetch: bool = True,
 
     if not rows:
         return {"ok": False, "error": "no rows built"}
+
+    if full_scan and len(rows) < 0.95 * UNIVERSE_TARGET:
+        return {"ok": False, "error": "price coverage below 95% of the requested universe"}
 
     # 3) Valuation needs the whole universe in memory, so it is a second pass.
     _valuation_pass(rows)
@@ -3200,10 +3258,12 @@ def build(limit: int | None = None, allow_fetch: bool = True,
         # published under the index's name: the core is NSE's list, the rest is
         # a liquidity-ranked extension, and the label says both.
         "universe": (
-            (f"NSE Nifty Total Market + top-{len(ext)} by turnover"
+            (f"NSE Nifty Total Market + {len(ext)} turnover names selected {membership_date}"
+             if membership_date else f"NSE Nifty Total Market + top-{len(ext)} by turnover"
              if ext else "NSE Nifty Total Market")
             if core_size > 600
             else "NSE Nifty 500 (fallback — Total Market unavailable)"),
+        "membership_date": membership_date or now.date().isoformat(),
         "universe_size": universe_size,
         # The split, so a reader can tell an index constituent from an extension
         # pick without inspecting every row.
