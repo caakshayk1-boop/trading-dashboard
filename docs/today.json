@@ -1,7 +1,7 @@
 {
- "build_id": "20261220T082606",
- "date": "2026-12-20",
- "date_str": "Sunday, December 20 2026",
+ "build_id": "20261221T085509",
+ "date": "2026-12-21",
+ "date_str": "Monday, December 21 2026",
  "picks": [
   {
    "symbol": "APP",
@@ -512,38 +512,38 @@
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "31 days old",
+    "age": "32 days old",
     "note": "older than its daily refresh"
    },
    {
     "dataset": "Stock screen",
     "status": "STALE",
-    "age": "27h old",
+    "age": "2 days old",
     "note": "older than its daily refresh"
    }
   ]
  },
  "desk": {
   "chess": {
-   "title": "Tactics: The Pin",
-   "body": "A pin prevents a piece from moving because moving it would expose a more valuable piece behind it. Absolute pin = pinned to the king (piece cannot move legally). Relative pin = pinned to queen/rook (can move but it's a blunder). Identify pins in every position. Then exploit them.",
-   "index": 4,
+   "title": "Tactics: The Fork",
+   "body": "A fork attacks two pieces simultaneously with one piece. Knight forks are the deadliest \u2014 they move in an L-shape and cannot be blocked. Look for squares your knight can reach that simultaneously attack king + queen, or rook + rook. Practice: set up NxC5+ forking king and rook. Classic beginner trap.",
+   "index": 5,
    "total": 20
   },
   "wisdom": {
-   "title": "On Anger",
-   "body": "Anger is information, not instruction. It tells you a boundary was crossed or a value was violated. But acting on anger rarely solves the problem. Practice: when you feel it rising, say 'I need 5 minutes' and leave the room. Return calm. Then address the issue. You can be firm without being explosive.",
-   "index": 8,
+   "title": "Financial Peace = Emotional Peace",
+   "body": "Money stress is the #1 relationship killer. Getting to AED 30K/month isn't just ambition \u2014 it's removing a major source of family stress. Every step toward financial stability is a step toward being a calmer, more present parent and partner. The job hunt matters. The income matters. It's not selfish. It's foundational.",
+   "index": 9,
    "total": 18
   },
   "book": {
    "book": "Essentialism",
    "author": "Greg McKeown",
-   "chapter": "The Disciplined Pursuit of Less",
-   "lesson": "Essentialism is not about doing less for the sake of it. It's about doing less so you can do the most important things better. McKeown's central question: 'Is this the most important thing I could be doing with my time right now?' Most non-essentialists say yes to almost everything \u2014 more responsibility, more projects, more commitments. They become diffuse, mediocre at many things. The essentialist says yes to almost nothing, then executes the few things with total focus and energy. The paradox: doing less produces more impact because the energy is concentrated.",
-   "key_quote": "If you don't prioritise your life, someone else will.",
-   "action": "List everything on your current plate. Identify the one thing that, if done brilliantly, would make the most difference. Protect that first.",
-   "index": 26,
+   "chapter": "The 90% Rule: If It's Not a Hell Yes, It's a No",
+   "lesson": "McKeown's 90% rule for decisions: when evaluating an opportunity, give it a score from 0 to 100 on fit with your most important criteria. If it scores below 90, say no. This sounds extreme. In practice, it forces clarity: most things we say yes to are 60-70% fits \u2014 good enough, not great. The 60% fits crowd out the 90% opportunities that actually advance your most important goals. Every yes is an implicit no to everything else. The question is not 'is this a good opportunity?' but 'is this the best opportunity I have right now?'",
+   "key_quote": "Every yes costs you a no somewhere else. Make sure the trade is worth it.",
+   "action": "Apply the 90% rule to your next opportunity or request. Score it honestly. If it's below 90, practice saying a polite no.",
+   "index": 27,
    "total": 48,
    "crux": [
     "Almost everything is noise. Very few things are exceptionally valuable.",
@@ -579,229 +579,332 @@
   },
   "way": {
    "minimalism": {
-    "title": "The Cost Of A Bigger House",
-    "body": "More space does not reduce clutter; it raises the threshold at which clutter becomes visible. People fill whatever they have. Then they pay to heat, clean, and furnish it.",
-    "action": "Before upgrading space, try emptying the space you have.",
-    "index": 16,
+    "title": "Travel Light As Practice",
+    "body": "Pack for a week in a carry-on. It teaches, in three days, exactly how little you require \u2014 a lesson that transfers directly home.",
+    "action": "Next trip: carry-on only. Note what you never opened.",
+    "index": 17,
     "total": 20,
     "label": "Minimalism"
    },
    "etiquette": {
-    "title": "Reply Within 24 Hours, Even If Only To Acknowledge",
-    "body": "A three-word acknowledgement beats a perfect reply a week late. Silence is read as disregard, never as busyness. 'Got this \u2014 proper answer Thursday' costs eight seconds.",
-    "action": "Clear every message older than 24 hours with an acknowledgement.",
-    "index": 2,
+    "title": "The Right Hand Rule",
+    "body": "In the Gulf and much of Asia, give and receive with the right hand \u2014 cards, food, documents, money. The left hand carries a specific connotation. This is not a preference; it is the baseline.",
+    "action": "Hand over your next document or card with the right hand, deliberately.",
+    "index": 3,
     "total": 20,
     "label": "Etiquette"
    },
    "stillness": {
-    "title": "High Thinking Requires Simple Living",
-    "body": "The phrase is one instruction, not two. Complexity of life consumes exactly the capacity that deep thought requires. Cut the first to afford the second.",
-    "action": "Name the most complicated part of your week. Remove one layer.",
-    "index": 20,
+    "title": "The First Hour Is Yours",
+    "body": "Whoever touches your attention first sets the agenda for the day. If that is a notification, you have outsourced the day to a stranger's priorities before you were fully awake.",
+    "action": "No screen for the first 30 minutes tomorrow. Nothing else changes.",
+    "index": 1,
     "total": 20,
     "label": "Stillness"
    },
    "model": {
-    "title": "Hanlon's Razor",
-    "body": "Never attribute to malice what incompetence, tiredness, or a missed email explains. The uncharitable read is usually wrong and always expensive.",
-    "action": "Reinterpret one recent slight as a mistake rather than an intent.",
-    "index": 12,
+    "title": "Availability Heuristic",
+    "body": "You judge probability by how easily an example comes to mind. Plane crashes feel likelier than car crashes because they are memorable, not because they are common.",
+    "action": "Check one belief against actual frequency data rather than recall.",
+    "index": 13,
     "total": 20,
     "label": "Mental Model"
    },
    "arabic": {
-    "script": "\u0625\u0646 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647 \u0646\u0644\u062a\u0642\u064a",
-    "translit": "in shaa Allah naltaqi",
-    "meaning": "God willing, we will meet",
-    "use": "Closing a first meeting warmly without committing to a date.",
-    "index": 28,
+    "script": "\u0628\u0627\u0644\u062a\u0648\u0641\u064a\u0642",
+    "translit": "bit-tawfeeq",
+    "meaning": "Good luck / wishing you success",
+    "use": "Before an exam, an interview, a launch. Sincere and common.",
+    "index": 29,
     "total": 30,
     "label": "Arabic"
    },
    "drill": {
-    "title": "The 3-Statement Link",
-    "body": "Net income flows to retained earnings and to the top of cash flow. Closing cash lands on the balance sheet. If you cannot recite this cold, every model you build is fragile.",
-    "action": "Draw all three statements and every link from memory. No reference.",
-    "index": 4,
+    "title": "Explain It To A Ten-Year-Old",
+    "body": "Take the most technical thing you know and explain it with no jargon. If you cannot, you have memorised it rather than understood it. This is the Feynman technique and it is brutal.",
+    "action": "Pick one concept. Explain it in writing with no technical terms.",
+    "index": 5,
     "total": 20,
     "label": "Drill"
    },
    "health": {
-    "title": "Train Balance Before You Need It",
-    "body": "Falls are a leading cause of injury death in older adults, and balance declines silently from midlife. It is trainable at any age and takes 60 seconds a day.",
-    "action": "Stand on one leg, 30 seconds each side. Eyes closed to progress.",
-    "index": 14,
+    "title": "Heat And Cold Are Adjuncts, Not Basics",
+    "body": "Sauna shows dose-dependent cardiovascular association in Finnish cohorts. Cold has weaker evidence and may blunt hypertrophy if taken right after lifting. Neither substitutes for training and sleep.",
+    "action": "Only add these once training, sleep, and protein are consistent.",
+    "index": 15,
     "total": 20,
     "label": "Health"
    }
   },
   "quote": {
    "name": "Jeff Bezos",
-   "quote": "Your brand is what people say about you when you're not in the room.",
-   "index": 3,
+   "quote": "We are stubborn on vision. We are flexible on details.",
+   "index": 4,
    "total": 96
   },
   "lesson": {
-   "tradition": "Character",
-   "lesson": "Character is how you treat those who can do nothing for you.",
-   "source": "Unknown"
+   "tradition": "Simplicity",
+   "lesson": "Simplicity is the ultimate sophistication.",
+   "source": "Leonardo da Vinci"
   },
   "case": {
-   "title": "IKEA: Flat Pack Revolution",
-   "story": "A table leg broke during a photo shoot. An employee removed it to fit the table in a car. Ingvar Kamprad realized flat-pack was the future. IKEA now does $47B revenue.",
-   "lesson": "Your biggest breakthrough might come from solving a logistics problem, not a product problem."
+   "title": "Airbnb: From Cereal Boxes to $75B",
+   "story": "Airbnb founders were broke. They bought cereals, repackaged as 'Obama O's' and 'Cap'n McCain's' to fund the company. First investors said the idea would never work.",
+   "lesson": "Survive first. Every startup has a near-death moment. Resourcefulness separates those who make it."
   },
   "fpna": {
-   "title": "SaaS Metrics",
-   "body": "ARR, MRR, Churn, NRR, CAC, LTV. In tech FP&A, know these cold.",
-   "index": 11,
+   "title": "Three-Statement Model",
+   "body": "P&L \u2192 Balance Sheet \u2192 Cash Flow \u2014 they must tie. If they don't, you have a bug.",
+   "index": 12,
    "total": 20
   },
   "cfo": {
-   "title": "FC Step 2: IFRS Mastery",
-   "body": "IFRS 16 (leases), IFRS 9 (financial instruments), IFRS 15 (revenue recognition) \u2014 these are the FC's bread and butter in Dubai/GCC. Know them technically AND practically. Interviewers will test this. Study one standard per week.",
-   "index": 2,
+   "title": "FC Step 3: Internal Controls",
+   "body": "A Controller without strong controls is a liability. Know COSO framework. Segregation of duties. Maker-checker in AP/AR. SOX lite for listed companies. Document your controls. Auditors love documented processes.",
+   "index": 3,
    "total": 15
   },
   "money_hack": {
-   "title": "No Lifestyle Inflation",
-   "body": "Got a raise? Don't upgrade lifestyle. Invest the increment for 3 years."
+   "title": "Emergency Fund",
+   "body": "6 months of expenses in a liquid FD. Job loss + medical can overlap."
   },
   "dubai": {
-   "title": "Notice period is a negotiation, not a fact",
-   "body": "Gulf employers plan around a 30-day joiner. A 90-day Indian notice period kills live mandates. Buy-out clauses exist in most Indian contracts and employers routinely fund them.",
-   "targets": "Say the real number early. Discovering it in week six loses the offer.",
-   "action_label": "Ask",
-   "action": "Find out your buy-out amount now. It is a line in the contract.",
-   "index": 24,
+   "title": "What a Financial Controller title actually needs",
+   "body": "The jump from FP&A Manager to Controller in the Gulf is statutory reporting plus audit ownership plus a team. If the CV has no signed statutory set on it, that is the gap \u2014 not the years.",
+   "targets": "Controller bands start around AED 40K. It is the next rung, and it is close.",
+   "action_label": "Gap",
+   "action": "Get a statutory reporting line on the CV in the next six months. Any entity, any size.",
+   "index": 25,
    "total": 30
   },
   "daughter": {
    "months": 11,
-   "days": 360,
+   "days": 361,
    "heading": "Eleven months old.",
    "band": "cruising",
    "born": "2025-12-25"
   },
-  "productivity": "Clear inbox to zero before 9 AM. Empty inbox = no mental overhead.",
+  "productivity": "Use Parkinson's Law: shorter deadlines. Work expands to fill time given.",
   "father": [
    {
-    "title": "Wait out the frustration noise",
-    "do": "When she grumbles at a task, wait. Only step in if it escalates to genuine distress.",
-    "why": "There is a difference between frustration and distress, and learning to tell them apart is a skill you build now. Frustration tolerated becomes persistence; frustration always rescued becomes helplessness."
+    "title": "Vary who holds her",
+    "do": "Hand her to grandparents, friends, and colleagues while you stay visible in the room.",
+    "why": "Stranger wariness peaks around now. Practising handovers while you remain in sight teaches that unfamiliar people are safe, without forcing separation at the same time."
    },
    {
-    "title": "Check the floor at her eye level",
-    "do": "Lie on the floor and look across the room from her height. Remove what you find.",
-    "why": "Mobility arrives suddenly. Anything reachable at that height will be in her mouth within days of her crawling, and you will not get advance notice."
+    "title": "Sit her up and step back",
+    "do": "Sit her unsupported on a soft surface within arm's reach, and let her balance.",
+    "why": "Independent sitting typically consolidates around 7\u20138 months. Constant propping delays the postural adjustments she needs to make herself."
    }
   ],
   "life_wisdom": [
    {
     "tradition": "Jainism",
-    "term": "Aparigraha for time",
-    "translation": "Non-possessiveness applied to hours",
-    "teaching": "The vow limits accumulation. Applied beyond property, hoarding commitments is a form of grasping \u2014 saying yes to everything is acquisitiveness in a respectable costume.",
-    "apply": "Say no to one thing this week that you would normally accept out of reflex rather than interest."
+    "term": "Samyak Charitra",
+    "translation": "Right conduct",
+    "teaching": "The third jewel, and deliberately placed after right perception and right knowledge \u2014 you cannot act well on a false picture.",
+    "apply": "When a decision feels hard, check whether it is genuinely a conduct problem or actually a perception problem you have not resolved. Most are the latter."
    },
    {
     "tradition": "Buddhism",
-    "term": "Anatta",
-    "translation": "Non-self",
-    "teaching": "The doctrine that there is no fixed, unchanging self \u2014 what feels like a permanent 'I' is a process, continually reconstructed.",
-    "apply": "When you catch yourself saying 'I am not a numbers-under-pressure person', notice that is a description of a habit, not a fact about you."
+    "term": "Right Livelihood",
+    "translation": "Work that does not require harm",
+    "teaching": "One of the eightfold path's least discussed elements: how you earn matters as much as how you behave outside earning.",
+    "apply": "Ask whether any part of your work depends on someone else not understanding something. That is the test, and it applies to finance more than most fields."
    }
   ],
   "spanish": [
    {
-    "word": "la tienda",
-    "meaning": "the shop / store",
-    "es": "Abrimos una tienda nueva en Dub\u00e1i.",
-    "en": "We are opening a new store in Dubai.",
+    "word": "mejorar",
+    "meaning": "to improve",
+    "es": "Queremos mejorar el margen bruto.",
+    "en": "We want to improve the gross margin.",
     "tag": "Business"
    },
    {
-    "word": "el costo",
-    "meaning": "the cost",
-    "es": "El costo subi\u00f3 por el transporte.",
-    "en": "The cost went up because of shipping.",
+    "word": "el impuesto",
+    "meaning": "the tax",
+    "es": "El impuesto corporativo es del 9%.",
+    "en": "Corporate tax is 9%.",
     "tag": "Business"
    }
   ],
   "vocab": [
    {
-    "word": "Endemic",
-    "say": "en-DEM-ik",
-    "meaning": "Regularly found in a particular place or group.",
-    "example": "Shrinkage at that level is endemic to the format, not to the store.",
-    "note": "Distinguishes a structural feature from a local failure \u2014 useful when defending a manager."
+    "word": "Attenuate",
+    "say": "uh-TEN-yoo-ayt",
+    "meaning": "To reduce in force or effect.",
+    "example": "Hedging attenuates the FX impact but does not remove it.",
+    "note": "The honest word when something is dampened rather than solved."
    },
    {
-    "word": "Spurious",
-    "say": "SPYOOR-ee-uhs",
-    "meaning": "False; not genuine, despite appearing so.",
-    "example": "That correlation is spurious \u2014 both track store openings.",
-    "note": "The exact word for a relationship in the data that is real-looking and meaningless."
+    "word": "Efficacy",
+    "say": "EF-i-kuh-see",
+    "meaning": "The ability to produce the intended result.",
+    "example": "We have no evidence on the efficacy of that promotion.",
+    "note": "Not the same as efficiency. Efficacy is 'does it work', efficiency is 'at what cost'."
    }
   ],
   "speaking": {
-   "title": "Breathe before the hard part",
-   "drill": "Identify the toughest sentence in an answer and take a full breath immediately before it.",
-   "why": "Nerves shorten breath, which raises pitch and speeds delivery precisely when you most need authority."
+   "title": "Cut the throat-clear",
+   "drill": "Notice and eliminate the meaningless opener: 'So\u2026', 'Yeah, so\u2026', 'I guess\u2026'.",
+   "why": "It signals you started talking before you started thinking, even when you did not."
   },
   "interview_tech": [
    {
-    "q": "You suspect fraud in a store's cash handling. What is your first move?",
-    "a": "Do not confront and do not alert. Preserve evidence first \u2014 secure the system logs, till data, CCTV and reconciliations before anyone knows there is a question. Then escalate per policy: internal audit, legal, and whoever the fraud policy names, usually the audit committee chair for anything material or involving management. Only then investigate. The most common and most costly mistake is a well-meaning manager asking questions locally, which destroys evidence and tips off the person involved.",
-    "who": "Any group with an audit committee"
+    "q": "How would you use automation or AI in the finance function without losing control?",
+    "a": "Automate the deterministic and keep judgement human. Good candidates: bank reconciliation matching, invoice coding, intercompany elimination, variance flagging, and first-draft commentary. Bad candidates: provisioning, impairment, anything requiring an assertion to auditors. The control question is auditability \u2014 if you cannot explain how the output was produced and reperform it, it is not usable in a statutory process. Keep a human approval step on anything that posts to the ledger.",
+    "who": "Every CFO agenda, 2024 onward"
    },
    {
-    "q": "How would you build the finance case for entering Saudi Arabia?",
-    "a": "Model it as an option, not a certainty. Entry costs: legal structure and Saudisation obligations under Nitaqat, which drive a materially different payroll cost curve; local content and CITC/ZATCA compliance; e-invoicing (FATOORA) from day one. Revenue: a much larger population than the UAE with different mall economics and a younger consumer. Build the base case on 3\u20135 stores, not the full ambition, with an explicit go/no-go gate after 24 months and a costed exit. The board decision you want is a staged commitment.",
-    "who": "Alshaya \u00b7 Landmark \u00b7 Americana"
+    "q": "Your auditor raises going concern. How do you respond?",
+    "a": "Take it seriously and answer with evidence, not reassurance. Provide a cash flow forecast covering at least twelve months from signing, with the assumptions documented and stress cases run; the status of facilities including expiry dates and covenant projections; and board-approved mitigating actions with dates. If there is material uncertainty, the honest route is disclosure rather than argument \u2014 an unqualified opinion with a material uncertainty paragraph is survivable; a fight with the auditor that ends in a qualification is not.",
+    "who": "Any group under stress"
    }
   ],
   "interview_soft": [
    {
-    "q": "What do you know about our company?",
-    "a": "The disqualifying answer is anything from the homepage. Come with: their last reported results and one number from them, their format or brand mix and how it differs from peers, one strategic move in the last 18 months, and one question you genuinely cannot answer from outside. For a Gulf retail group that means knowing their franchise portfolio, which markets they operate directly versus through partners, and their exposure to mall footfall.",
-    "who": "Every interview, every time"
+    "q": "Tell me about a time you had to say no to a business partner.",
+    "a": "Retail finance says no constantly \u2014 to a buy outside open-to-buy, a promotion that destroys margin, a headcount request without a business case. Pick one and show the method: you did not just refuse, you showed the number that made it a no, and you offered what would make it a yes. The best answers end with the partner coming back with a version you could approve, because that proves the relationship survived.",
+    "who": "Landmark Group \u00b7 P&G \u00b7 Mars"
    },
    {
-    "q": "How do you build credibility in the first 90 days in a new company?",
-    "a": "Deliver one visible thing early and be accurate about everything. Concretely: get the close done cleanly, learn the actual business by walking the stores rather than reading the reports, and find the one number everyone argues about and fix its definition. Do not restructure anything in the first quarter. Credibility in finance is cumulative and fragile \u2014 it comes from being right repeatedly, not from an early bold move.",
-    "who": "Every incoming CFO"
+    "q": "What motivates you, besides money?",
+    "a": "Be concrete or it sounds rehearsed. Good answers name the specific texture of the work: seeing a decision you modelled play out in real numbers weeks later, building a team member into something they were not when they arrived, or the particular satisfaction of a clean close. Avoid 'challenge' and 'growth' unqualified. If money genuinely is a driver \u2014 Dubai, young family \u2014 it is fine to say it is one of several, and honest beats performed modesty.",
+    "who": "Universal"
    }
   ],
   "cfo_field": [
    {
-    "q": "Know your break-even by store, not by chain.",
-    "a": "A chain at group-level profitability can be carrying a quarter of its estate below contribution. Compute store contribution \u2014 gross profit less rent, staff and directly attributable fixed cost \u2014 and rank it. Then, before closing anything: is the lease committed, what does the store contribute to online fulfilment in its catchment, and what is the exit cost. A negative-contribution store with four years left on a non-cancellable lease is usually cheaper to run than to close.",
-    "who": "The analysis that gets you noticed"
+    "q": "Read the cash flow statement first. Always.",
+    "a": "P&L is an opinion, cash is a fact. Open any set of accounts at the cash flow statement, compare operating cash flow to EBITDA over three years, and look at the gap. A business converting 90%+ of EBITDA to operating cash is real. One converting 50% has its profit sitting in working capital or is capitalising something it should be expensing. That one ratio finds more problems than any variance pack.",
+    "who": "The first thing to check, every time"
    },
    {
-    "q": "VAT in the GCC is a cash-flow instrument, not just a compliance task.",
-    "a": "Registration thresholds, filing frequency and the timing of input recovery all move working capital. A group filing quarterly rather than monthly holds recoverable input VAT longer than it needs to. Know the filing calendar in every jurisdiction the group trades in, and know which entity holds the recoverable balance \u2014 a refund stuck in the wrong entity is cash you own and cannot use.",
-    "who": "UAE \u00b7 KSA \u00b7 Oman"
+    "q": "Scenario planning beats a single budget, and costs less than it sounds.",
+    "a": "Three cases \u2014 base, downside, upside \u2014 with the two or three variables that actually move the outcome, not thirty. In retail that is usually like-for-like growth, gross margin, and rent renewals. The value is not the numbers; it is that the board has already discussed the downside before it arrives, so the conversation when it does is about the response rather than about whether it is happening.",
+    "who": "What a board actually wants"
    }
   ],
   "review": {
-   "prompt": "Which number moved, and did you cause it?",
-   "why": "Attribution is harder than measurement and matters more.",
-   "index": 10,
+   "prompt": "What did you say yes to that you should have declined?",
+   "why": "Every yes was a no to something. Name what it displaced.",
+   "index": 11,
    "total": 20,
-   "week": 51,
+   "week": 52,
    "year": 2026,
-   "key": "2026-W51",
-   "weekday": 7,
-   "days_left": 0,
-   "is_review_day": true
+   "key": "2026-W52",
+   "weekday": 1,
+   "days_left": 6,
+   "is_review_day": false
   },
   "podcasts": {
    "ok": true,
-   "generated_at": "2026-12-20T00:26:58.872158+00:00",
+   "generated_at": "2026-12-21T00:55:53.177187+00:00",
    "episodes": [
+    {
+     "show": "Think School",
+     "author": "Think School",
+     "category": "Business",
+     "title": "How to Sell to India\u2019s Richest 1%: The Luxury Business Masterclass",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=7LRf51uMizY",
+     "takeaways": [
+      "The three things that make a wealthy customer renew: speed, access and novelty",
+      "Indulge raised its price 8\u202f\u00d7 and let go of most of its customers."
+     ]
+    },
+    {
+     "show": "Akshat Shrivastava",
+     "author": "Akshat Shrivastava",
+     "category": "Investing",
+     "title": "2027 - a good year for investors? (BUT... buy before it's too late)",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=yGYaeIb_59g",
+     "takeaways": [
+      "How do I think the next year is going to be for investing - where should you invest and where should you avoid?",
+      "I discuss it all in detail in this video."
+     ]
+    },
+    {
+     "show": "Groww",
+     "author": "Groww",
+     "category": "Investing",
+     "title": "Can These 5 Smallcap Stocks Become Midcaps in 2027?",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=45GZMNZQgWA",
+     "takeaways": [
+      "Groww is India\u2019s Best Investment App and the Largest Stock Broker.",
+      "Investment in securities market are subject to market risks, read all the related documents carefully before investing."
+     ]
+    },
+    {
+     "show": "Abhijit Chavda",
+     "author": "Abhijit Chavda",
+     "category": "Geopolitics",
+     "title": "#AskAbhijit 389: Ask Me Anything - In The Comments",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=DTRiFFouL_E",
+     "takeaways": [
+      "Episode 389 of the #AskAbhijit show: Ask me your best questions in the comments, and I shall answer them.",
+      "Dark Stars to Black Holes: The 250-Year Journey from Impossible Idea to Nobel Prize (The Black Hole Chronicles Book 1) 2."
+     ]
+    },
+    {
+     "show": "The Deshbhakt",
+     "author": "The Deshbhakt",
+     "category": "Society",
+     "title": "DECODED - Who Really Benefits From India's Massive Trade Deals With US & EU? | Akash Banerjee",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=x8EajDAowcU",
+     "takeaways": [
+      "The US interim trade deal is still unsigned and its fine\u2011print remains unclear.",
+      "The EU agreement is expected to take months before any benefits are realized."
+     ]
+    },
+    {
+     "show": "The Wire",
+     "author": "The Wire",
+     "category": "Politics",
+     "title": "850-Seat Lok Sabha: 6 Myths About Delimitation, Tested",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=P2titK_upJU",
+     "takeaways": [
+      "Parliament has passed the law to raise the Lok Sabha from 543 to 850 seats, and to redraw every constituency in the country.",
+      "It went through in just two days in each House."
+     ]
+    },
+    {
+     "show": "ANI Podcast (clips)",
+     "author": "ANI Podcast with Smita Prakash Clips",
+     "category": "Politics",
+     "title": "\"My job as head coach is to create a super team, not superstars\": Gautam Gambhir",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=EqpAFGhBV7g",
+     "takeaways": [
+      "\"My job as head coach is to create a super team, not superstars\": Gautam Gambhir #ANIPodcast #SmitaPrakash #GautamGambhir #ODI #India #Cricket #Coach #SocialMedia #Media Tune in here: linktr.ee/podcastwithsmitaprakash"
+     ]
+    },
+    {
+     "show": "Drishti IAS",
+     "author": "Drishti IAS",
+     "category": "Education",
+     "title": "Permutation and Combination for UPSC | CSAT Pathshala \u2013 Lecture 5 | UPSC Prelims 2027 | Drishti IAS",
+     "guest": "",
+     "published": "2026-12-20",
+     "link": "https://www.youtube.com/watch?v=Zb9h9J5F89M",
+     "takeaways": [
+      "Welcome to CSAT Pathshala, a dedicated learning series by Drishti IAS to help aspirants strengthen their CSAT preparation for the UPSC Civil Services Examination 2027.",
+      "Imtiyaz Ahmad, Faculty at Drishti IAS, discusses an important topic in Quantitative Aptitude \u2013 Permutation and Combination (\u0915\u094d\u0930\u092e\u091a\u092f \u0914\u0930 \u0938\u0902\u091a\u092f)."
+     ]
+    },
     {
      "show": "Figuring Out",
      "author": "Raj Shamani",
@@ -811,8 +914,8 @@
      "published": "2026-12-19",
      "link": "https://www.youtube.com/watch?v=5H0IvIbBVx8",
      "takeaways": [
-      "Protecting brand value matters more than selling more cars.",
-      "Luxury cars command high prices because of hand\u2011tuned engines, personalized designs, and the story behind the brand\u2019s iconic symbols."
+      "protecting brand value matters more than selling more cars",
+      "luxury car desirability comes from hand\u2011tuned engines, personalised designs, and the story behind Maserati\u2019s iconic trident"
      ]
     },
     {
@@ -855,57 +958,6 @@
      ]
     },
     {
-     "show": "The Wire",
-     "author": "The Wire",
-     "category": "Politics",
-     "title": "'It's a Bill for Godi-fication of Banks': Prashant Bhushan",
-     "guest": "",
-     "published": "2026-12-19",
-     "link": "https://www.youtube.com/watch?v=XVByRPyzLBk",
-     "takeaways": [
-      "The Wire spoke to senior advocate and renowned public interest lawyer Prashant Bhushan about the proposed Banking Corporate Governance Reforms Bill, 2026, which is set to be introduced in Parliament.",
-      "The Bill proposes raising the foreign investment limit in public sector banks from 20% to 49%, alongside changes to bank governance and board composition."
-     ]
-    },
-    {
-     "show": "ANI Podcast (clips)",
-     "author": "ANI Podcast with Smita Prakash Clips",
-     "category": "Politics",
-     "title": "What a Muslim Archaeologist Saw at the Ayodhya Excavation Site",
-     "guest": "",
-     "published": "2026-12-19",
-     "link": "https://www.youtube.com/watch?v=f8R-Tc4z3r8",
-     "takeaways": [
-      "A Muslim archaeologist observed something at the Ayodhya excavation site."
-     ]
-    },
-    {
-     "show": "Drishti IAS",
-     "author": "Drishti IAS",
-     "category": "Education",
-     "title": "Time and Work for UPSC | Part 3 | CSAT Pathshala \u2013 Lecture 5 | UPSC Prelims 2027 | Drishti IAS",
-     "guest": "",
-     "published": "2026-12-19",
-     "link": "https://www.youtube.com/watch?v=jG960INrQWs",
-     "takeaways": [
-      "Welcome to CSAT Pathshala, a dedicated learning series by Drishti IAS to help aspirants strengthen their CSAT preparation for the UPSC Civil Services Examination 2027.",
-      "Imtiyaz Ahmad, Faculty at Drishti IAS, discusses one of the important topics in Quantitative Aptitude \u2013 Time and Work (\u0938\u092e\u092f \u0914\u0930 \u0915\u093e\u0930\u094d\u092f)."
-     ]
-    },
-    {
-     "show": "Think School",
-     "author": "Think School",
-     "category": "Business",
-     "title": "Modi\u2019s Historic Gamble | Why the EU Trade Deal Could Be India's Biggest Win or Biggest Mistake",
-     "guest": "",
-     "published": "2026-12-18",
-     "link": "https://www.youtube.com/watch?v=sRrRYdHVOlk",
-     "takeaways": [
-      "India has signed a free trade agreement with the European Union.",
-      "For every \u20b91 India earns by selling to Japan, it spends \u20b93.5 buying from Japan."
-     ]
-    },
-    {
      "show": "Pranjal Kamra",
      "author": "Pranjal Kamra",
      "category": "Investing",
@@ -927,47 +979,8 @@
      "published": "2026-12-18",
      "link": "https://www.youtube.com/watch?v=cTloM6t8u2w",
      "takeaways": [
-      "Brokers can close (square off) your trading positions without your permission in certain situations when their Risk Management System triggers it.",
-      "Understanding the triggers for these square\u2011offs can help you avoid unexpected closures of your trades."
-     ]
-    },
-    {
-     "show": "Groww",
-     "author": "Groww",
-     "category": "Investing",
-     "title": "If You\u2019re Starting From \u20b90 in 2027, Invest Like This",
-     "guest": "",
-     "published": "2026-12-18",
-     "link": "https://www.youtube.com/watch?v=SfTLYX_boOc",
-     "takeaways": [
-      "In this complete stock market guide for beginners in Hindi, we explain how to start your investment journey with as little as \u20b9100 a day.",
-      "Learn why investing is important, how inflation affects your savings, the power of compounding, and the benefits of long-term investing."
-     ]
-    },
-    {
-     "show": "The Deshbhakt",
-     "author": "The Deshbhakt",
-     "category": "Society",
-     "title": "Why Was Chhattisgarh Assembly Stormed? | Tribals Across India Reaching A Breaking Point? | Akash B",
-     "guest": "",
-     "published": "2026-12-18",
-     "link": "https://www.youtube.com/watch?v=dgIy7jLp7bc",
-     "takeaways": [
-      "One December morning, protesters stormed the Chhattisgarh Legislative Assembly, bringing years of anger and frustration right to the doors of power.",
-      "To others, it's what happens when a system repeatedly refuses to listen."
-     ]
-    },
-    {
-     "show": "The Ranveer Show",
-     "author": "Ranveer Allahbadia",
-     "category": "Philosophy",
-     "title": "Rakul & Ranveer - Wholesome Heart To Heart Episode | Ramayana, Pyaar & Healing | TRS",
-     "guest": "",
-     "published": "2026-12-18",
-     "link": "https://www.youtube.com/watch?v=YcZ2RuDm0LI",
-     "takeaways": [
-      "In this 569th (overall 1074th) episode of The Ranveer Show, Ranveer Allahbadia sits down with Rakul Preet Singh, actor, for a heartfelt conversation about playing Shurpanakha in Ramayana, her back injury, marriage, mental health and fitness.",
-      "Rakul Preet Singh explains how a back injury from an 80 kg deadlift left her bedridden for weeks while she was shooting De De Pyaar De 2, and how it changed the way she looks at fitness."
+      "Think your broker cannot close your trading positions without your permission?",
+      "There are certain situations where your broker's Risk Management System (RMS) can step in and square off your positions."
      ]
     },
     {
@@ -1010,19 +1023,6 @@
      ]
     },
     {
-     "show": "BeerBiceps",
-     "author": "BeerBiceps",
-     "category": "Overall",
-     "title": "I Finally Made Juhi\u2019s Childhood Dream Come True",
-     "guest": "",
-     "published": "2026-12-17",
-     "link": "https://www.youtube.com/watch?v=32IShClAn3w",
-     "takeaways": [
-      "This entire Europe vlog was produced by WanderOn, and we are grateful to them for helping us bring this trip to life.",
-      "When I was in school, I used to look at the map in geography class and think, one day I want to go to the frigid zone."
-     ]
-    },
-    {
      "show": "WTF is (clips)",
      "author": "Nikhil Kamath Clips",
      "category": "Business",
@@ -1048,34 +1048,100 @@
      ]
     },
     {
-     "show": "Abhijit Chavda",
-     "author": "Abhijit Chavda",
-     "category": "Geopolitics",
-     "title": "#AskAbhijit: Raise Your Standards, episode 5. Your problems, live, one at a time. Free tool below.",
-     "guest": "",
-     "published": "2026-12-14",
-     "link": "https://www.youtube.com/watch?v=i86ASiAtT7s",
+     "show": "Ashish Chanchlani",
+     "author": "ashish chanchlani vines",
+     "category": "Entertainment",
+     "title": "Avengers Doomsday with Ashish Chanchlani Ft. Chris Evans & Kevin Feige | Marvel Studios",
+     "guest": "Ashish Chanchlani Ft. Chris",
+     "published": "2026-12-13",
+     "link": "https://www.youtube.com/watch?v=ELr8qyrGxHY",
      "takeaways": [
-      "I reword every problem before I read it, so that nobody can tell it is yours.",
-      "Send it by Thursday 11:59 PM India time and it goes into this Saturday's episode."
+      "Hello everyone your fav marvel ka 14 is back again with another Interview AFTER 5 YEARS!!",
+      "And is baar toh bhai marvel studios ke direct boss ko le aaya hu main Saath mein hai mere favourite avenger KAPTAAAAN AMRIKAAA CHRIS EVANSSS!"
      ]
     }
    ],
    "shows": 20,
    "source": "each channel's public Atom feed",
-   "built_on": "2026-12-20",
+   "built_on": "2026-12-21",
    "age_days": 0.0,
    "is_fallback": false
   },
   "smart_reads": [
    {
+    "source": "ET Opinion",
+    "cat": "money",
+    "title": "Reforms first, deals later: Why a decade of domestic reforms paved the way for global market access",
+    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/reforms-first-deals-later-why-a-decade-of-domestic-reforms-paved-the-way-for-global-market-access/articleshow/136904496.cms",
+    "summary": "India built capacity through incentives, banking repairs, tax reform and labour codes, then widened access. Agreements with Canada, the United States and the European Union provide tariff preferences for exporters. Agreements recognise certification in India, reducing repeat assessments and encouraging firms to meet re",
+    "date": "Dec 20, 2026",
+    "_sort": "2026-12-20T19:47:27+00:00",
+    "smart": {
+     "what_happened": [
+      "India implemented incentives, banking repairs, tax reforms and labour code changes over a decade.",
+      "It then secured trade agreements with Canada, the United States and the European Union that grant tariff preferences and recognize Indian certification."
+     ],
+     "why_it_matters": "The reforms have built domestic capacity and reduced trade barriers, allowing Indian exporters to access major markets on more favorable terms. By having their certification accepted, firms face fewer repeat assessments, lowering costs and accelerating entry into high\u2011value markets, which could boost export volumes and diversify India's trade portfolio.",
+     "what_to_watch": "Monitor the adoption timeline for Indian certification recognition under the new Canada, US and EU agreements.",
+     "headline": "India's decade of reforms leads to new trade agreements with Canada, US, EU",
+     "read_seconds": 26
+    }
+   },
+   {
     "source": "Livemint",
     "cat": "money",
-    "title": "Year-end mutual fund portfolio review: 7 things DIY investors should check before 2027",
-    "link": "https://www.livemint.com/money/personal-finance/yearend-mutual-fund-portfolio-review-7-things-diy-investors-should-check-before-2027-11797697106129.html",
-    "summary": "Financial experts suggest that investors should not begin the exercise by checking which funds delivered the highest returns. Instead, they should start by evaluating their financial goals, investment horizons and the progress made towards achieving their targets",
+    "title": "RBI VRR Auction: RBI to inject  \u20b91 lakh crore into banking system on December 21 to ease cash shortage",
+    "link": "https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html",
+    "summary": "RBI will inject  \u20b91 lakh crore through a 28-day VRR auction on December 21 as banks face a  \u20b93.06 lakh crore liquidity deficit.",
+    "date": "Dec 20, 2026",
+    "_sort": "2026-12-20T15:20:52+00:00"
+   },
+   {
+    "source": "Livemint Opinion",
+    "cat": "money",
+    "title": "India's industrial policy: How trade pacts can help discipline it",
+    "link": "https://www.livemint.com/opinion/online-views/indias-industrial-policy-how-trade-pacts-can-help-discipline-it-11797622879811.html",
+    "summary": "Make protection, if at all necessary, conditional on exports so that manufacturers get better and are able to compete globally. Having negotiated a network of agreements with its principal markets, India should now use it to bring discipline to its industrial policy.",
+    "date": "Dec 20, 2026",
+    "_sort": "2026-12-20T09:30:16+00:00",
+    "smart": {
+     "what_happened": [
+      "The article proposes that any trade protection India uses should be conditional on export outcomes.",
+      "It notes that India has a network of trade agreements with its principal markets and should use them to discipline industrial policy."
+     ],
+     "why_it_matters": "Linking protection measures to export performance could incentivize manufacturers to improve productivity and global competitiveness, ensuring that trade barriers do not become a permanent shield for inefficient firms and aligning industrial policy with India's broader trade commitments.",
+     "what_to_watch": "Watch for any official announcement or draft legislation that ties tariff or subsidy measures to specific export targets in India's upcoming industrial policy revisions.",
+     "headline": "India urged to tie protection to export performance",
+     "read_seconds": 22
+    }
+   },
+   {
+    "source": "The Marginalian",
+    "cat": "ideas",
+    "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+    "link": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
+    "summary": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn\u2019t see a finished copy of my own book, seven years in the making, until long after its publication. The infinite hours I poured into sear",
     "date": "Dec 19, 2026",
-    "_sort": "2026-12-19T16:39:30+00:00"
+    "_sort": "2026-12-19T17:26:05+00:00",
+    "smart": {
+     "what_happened": [
+      "The twentieth edition of The Marginalian was released in 2026.",
+      "The author spent months in a remote wilderness and did not see a finished copy of his own seven\u2011year book until after its publication."
+     ],
+     "why_it_matters": "The milestone twentieth edition underscores the longevity and continued relevance of The Marginalian as a cultural publication, while the author's delayed access to his own work highlights challenges faced by creators working in isolated environments, potentially influencing future distribution and access strategies for niche literary works.",
+     "what_to_watch": "The release date and content of the twenty\u2011first edition of The Marginalian later in 2026.",
+     "headline": "The Marginalian publishes its twentieth edition",
+     "read_seconds": 26
+    }
+   },
+   {
+    "source": "The Marginalian",
+    "cat": "ideas",
+    "title": "Roots and the Meaning of Life",
+    "link": "https://www.themarginalian.org/2026/12/19/roots/",
+    "summary": "They are so far out of sight for us, creatures of the upper world, that we don&#8217;t readily think of them. But as soon as we do, as soon as we plunge the mind into the cold dark humus to which the body will one day return, they become a spell against despair and a consecration of all that is alive. Beneath our feet,",
+    "date": "Dec 19, 2026",
+    "_sort": "2026-12-19T12:43:27+00:00"
    },
    {
     "source": "Peter Attia",
@@ -1087,69 +1153,13 @@
     "_sort": "2026-12-19T12:00:00+00:00",
     "smart": {
      "what_happened": [
-      "The article discusses opportunistic salpingectomy as a preventive measure for ovarian cancer.",
-      "It notes that the procedure could significantly reduce risk of this deadly cancer."
+      "Opportunistic salpingectomy is being highlighted as a method to reduce ovarian cancer risk.",
+      "The procedure involves removal of the fallopian tubes to prevent a deadly cancer."
      ],
-     "why_it_matters": "Reducing the incidence of ovarian cancer could have major public health benefits, given the disease's high mortality and limited early detection options. If opportunistic salpingectomy proves effective, it could become a widely adopted preventive strategy during unrelated gynecologic surgeries, potentially saving many lives.",
-     "what_to_watch": "Future clinical guideline updates regarding the recommendation of opportunistic salpingectomy during hysterectomy or other pelvic surgeries.",
+     "why_it_matters": "Ovarian cancer is a highly lethal disease, and a strategy that could substantially lower its incidence would have major public health implications. By targeting the fallopian tubes, opportunistic salpingectomy offers a preventive approach that could reduce the number of future cancer cases and associated treatment costs.",
+     "what_to_watch": "Watch for upcoming studies or health authority updates that assess the real\u2011world impact of opportunistic salpingectomy on ovarian cancer rates.",
      "headline": "Opportunistic salpingectomy may lower ovarian cancer risk",
      "read_seconds": 20
-    }
-   },
-   {
-    "source": "ET Opinion",
-    "cat": "money",
-    "title": "Nights can't be a male privilege: How fear of violence limits women's economic opportunities and freedom",
-    "link": "https://economictimes.indiatimes.com/opinion/et-commentary/nights-cant-be-a-male-privilege-how-fear-of-violence-limits-womens-economic-opportunities-and-freedom/articleshow/136861410.cms",
-    "summary": "Women\u2019s concerns about safety restrict work choices, travel, earnings and participation in nighttime economies across cities. Safecity collected over 150,000 reports across 102 countries, recording experiences often missing from police records. Haryana reports show incidents recorded most often between 10 a.m. and noon",
-    "date": "Dec 18, 2026",
-    "_sort": "2026-12-18T18:26:54+00:00",
-    "smart": {
-     "what_happened": [
-      "Women\u2019s safety concerns restrict work choices, travel, earnings and participation in nighttime economies across cities.",
-      "Safecity collected over 150,000 reports from 102 countries, with Haryana incidents most often recorded between 10 a.m. and noon."
-     ],
-     "why_it_matters": "The data shows that fear of violence directly curtails women's economic activity, reducing labor force participation and earnings potential, which can hinder overall economic growth and gender equality in affected regions.",
-     "what_to_watch": "Monitor Safecity\u2019s next release of aggregated safety reports for updates on women's nighttime economic participation.",
-     "headline": "Safety concerns limit women's work and travel in night economies",
-     "read_seconds": 26
-    }
-   },
-   {
-    "source": "The Marginalian",
-    "cat": "ideas",
-    "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
-    "link": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
-    "summary": "&#8220;It is said that his time was easier than ours,&#8221; James Baldwin wrote in his magnificent essay on Shakespeare, &#8220;but I doubt it &#8212; no time can be easy if one is living through it.&#8221; The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of u",
-    "date": "Dec 18, 2026",
-    "_sort": "2026-12-18T17:27:28+00:00"
-   },
-   {
-    "source": "Aeon",
-    "cat": "ideas",
-    "title": "Doulas at the threshold",
-    "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-    "summary": "The war over childbirth pits safety against sovereignty. I\u2019m a doula, and I\u2019ve learned that each side sees only half the risk- by Sunni HartRead on Aeon",
-    "date": "Dec 18, 2026",
-    "_sort": "2026-12-18T11:00:00+00:00"
-   },
-   {
-    "source": "Economic Times",
-    "cat": "money",
-    "title": "How ULIPs can build long-term wealth in 2026-2027",
-    "link": "https://economictimes.indiatimes.com/wealth/invest/how-ulips-can-build-long-term-wealth-in-2026-2027/articleshow/136840145.cms",
-    "summary": "ULIPs pair life insurance protection with market-linked investment, potentially supporting long-term wealth goals. Compare charges, fund allocation, premium affordability, withdrawal rules and existing term cover before deciding. ABSLI Wealth Aspire offers Classic and Assured plans, four investment options and 21 Self-",
-    "date": "Dec 18, 2026",
-    "_sort": "2026-12-18T05:20:01+00:00",
-    "smart": {
-     "what_happened": [
-      "ULIPs pair life insurance protection with market\u2011linked investment to support long\u2011term wealth goals.",
-      "Consumers should compare charges, fund allocation, premium affordability, withdrawal rules and existing term cover before choosing."
-     ],
-     "why_it_matters": "The article highlights that ULIPs offer a dual benefit of protection and market exposure, making them a potential tool for investors aiming to build wealth over multiple years. By emphasizing the need to evaluate costs, allocation, and withdrawal terms, it underscores the importance of due diligence to ensure the product aligns with long\u2011term financial objectives.",
-     "what_to_watch": "Track the performance and uptake of ABSLI Wealth Aspire Classic and Assured plans during 2026\u20112027.",
-     "headline": "ULIPs combine insurance with market-linked investment for wealth",
-     "read_seconds": 26
     }
    },
    {
@@ -1182,39 +1192,48 @@
   ],
   "lichess_games": [
    {
-    "id": "hl3j16XL",
-    "url": "https://lichess.org/hl3j16XL",
+    "id": "dt7C0MKX",
+    "url": "https://lichess.org/dt7C0MKX",
     "result": "Loss",
     "icon": "\u274c",
     "cls": "loss",
     "my_side": "White",
-    "my_rating": 1549,
-    "opp_rating": 1454,
-    "opponent": "opontorno",
+    "my_rating": 1537,
+    "opp_rating": 1453,
+    "opponent": "rollmops94",
     "me_diff": -7,
-    "opp_diff": 8,
-    "opening": "Englund Gambit",
-    "eco": "A40",
-    "moves": 22,
+    "opp_diff": 22,
+    "opening": "Queen's Pawn Game",
+    "eco": "D00",
+    "moves": 35,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early king safety: after 1\u2026e5?\u202f2\u202fNf3\u202fexd4\u202f3\u202fNxd4, avoid 4\u2026Bc5?; instead play 4\u2026Nf6, develop knights, castle quickly, and prevent losing material within 10 moves.Your opening choice left the king exposed and allowed a quick material loss; prioritize solid development and early castling to avoid losing pieces within the first ten moves.",
+    "analysis": "Focus on early piece development: finish knights and bishops before moving the queen; aim to castle by move\u202f12 to avoid losing tempo and exposing the king.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
     "best_move": {},
     "key_facts": [
-     "Rating gap -95 (1549 vs 1454)",
-     "22 moves \u00b7 Blitz"
+     "Rating gap -84 (1537 vs 1453)",
+     "Endgame from move 23",
+     "35 moves \u00b7 Blitz"
     ],
     "standout": "",
     "game_strength": null,
-    "est_fide": 1149,
+    "est_fide": 1137,
     "accuracy": null,
     "acpl": null,
     "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/20",
+      "wins": 1,
+      "losses": 3,
+      "draws": 0,
+      "total": 4,
+      "pct": 25
+     },
      {
       "day": "12/18",
       "wins": 1,
@@ -1262,31 +1281,143 @@
       "draws": 3,
       "total": 50,
       "pct": 50
-     },
-     {
-      "day": "12/12",
-      "wins": 1,
-      "losses": 3,
-      "draws": 0,
-      "total": 4,
-      "pct": 25
      }
     ],
-    "_yest_counts": {},
-    "_session_date": "2026-12-19",
+    "_yest_counts": {
+     "blitz": {
+      "win": 1,
+      "loss": 3,
+      "draw": 0,
+      "rp": {
+       "before": 1542,
+       "after": 1530
+      }
+     }
+    },
+    "_session_date": "2026-12-20",
     "_is_yesterday": true
+   },
+   {
+    "id": "KsPQs0L4",
+    "url": "https://lichess.org/KsPQs0L4",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
+    "my_side": "Black",
+    "my_rating": 1532,
+    "opp_rating": 1531,
+    "opponent": "Ulli-Diaubalick",
+    "me_diff": 5,
+    "opp_diff": -6,
+    "opening": "Philidor Defense",
+    "eco": "C41",
+    "moves": 58,
+    "termination": "Resignation",
+    "speed": "Blitz",
+    "analysis": "Focus on converting the slight endgame edge: improve piece coordination and king activity\u2014aim for a clear plan to force pawn promotion within 12 moves.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": true,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap -1 (1532 vs 1531)",
+     "Endgame from move 35",
+     "58 moves \u00b7 Blitz"
+    ],
+    "standout": "",
+    "game_strength": null,
+    "est_fide": 1132,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
+   },
+   {
+    "id": "PEYC5Bps",
+    "url": "https://lichess.org/PEYC5Bps",
+    "result": "Loss",
+    "icon": "\u274c",
+    "cls": "loss",
+    "my_side": "White",
+    "my_rating": 1538,
+    "opp_rating": 1520,
+    "opponent": "B0ner_King6969",
+    "me_diff": -6,
+    "opp_diff": 6,
+    "opening": "English Defense",
+    "eco": "A40",
+    "moves": 30,
+    "termination": "Checkmate",
+    "speed": "Blitz",
+    "analysis": "Focus on early central control: develop knights to f3/c3, play d4\u202f+\u202fc4, avoid passive English moves that let Black dominate.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": false,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap -18 (1538 vs 1520)",
+     "Endgame from move 20",
+     "30 moves \u00b7 Blitz"
+    ],
+    "standout": "",
+    "game_strength": null,
+    "est_fide": 1138,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
+   },
+   {
+    "id": "CC8YmRXt",
+    "url": "https://lichess.org/CC8YmRXt",
+    "result": "Loss",
+    "icon": "\u274c",
+    "cls": "loss",
+    "my_side": "Black",
+    "my_rating": 1542,
+    "opp_rating": 1663,
+    "opponent": "MyPawnsAreStrong",
+    "me_diff": -4,
+    "opp_diff": 3,
+    "opening": "King's Gambit",
+    "eco": "C30",
+    "moves": 41,
+    "termination": "Checkmate",
+    "speed": "Blitz",
+    "analysis": "Focus on early king safety: after 1.e4 e5\u202f2.f4 exf4\u202f3.Nf3 g5, avoid 4.h4?; instead play 4...d6 and 5...Be7, then castle by move\u202f8. This prevents the forced mate you suffered.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": true,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap +121 (1542 vs 1663)",
+     "Endgame from move 30",
+     "41 moves \u00b7 Blitz"
+    ],
+    "standout": "",
+    "game_strength": null,
+    "est_fide": 1142,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
    }
   ],
   "lichess_summary": {
    "mode": "full",
-   "total": 1,
-   "wins": 0,
-   "losses": 1,
+   "total": 4,
+   "wins": 1,
+   "losses": 3,
    "draws": 0,
-   "pct": 0,
+   "pct": 25,
    "icon": "\u274c",
-   "score": "0/1",
+   "score": "1/4",
    "trend": [
+    {
+     "day": "12/20",
+     "wins": 1,
+     "losses": 3,
+     "draws": 0,
+     "total": 4,
+     "pct": 25
+    },
     {
      "day": "12/18",
      "wins": 1,
@@ -1334,33 +1465,25 @@
      "draws": 3,
      "total": 50,
      "pct": 50
-    },
-    {
-     "day": "12/12",
-     "wins": 1,
-     "losses": 3,
-     "draws": 0,
-     "total": 4,
-     "pct": 25
     }
    ],
    "weak_op": "",
    "best_op": "",
    "upsets": 0,
    "collapses": 0,
-   "long_games": 0,
-   "session_summary": "Your opening choices are leaving you defenseless\u2014every game you\u2019ve played ends in a loss, so the \u201cweakest opening\u201d is effectively every one you try. Stop relying on dubious gambits and adopt a solid, classical repertoire (e.g.,\u202f1.e4\u202for\u202f1.d4\u202ffollowed by the Caro\u2011Kann or Queen\u2019s Gambit Declined) to build a sound pawn structure and limit tactical chaos. Spend the next 10\u202fhours reviewing master games in that line, then drill the first 12 moves until you can play them without thinking; only then will you stop feeding the opponent free points.",
-   "session_date": "2026-12-19",
+   "long_games": 2,
+   "session_summary": "**Verdict:** Your 25\u202f% win rate shows you\u2019re barely scraping past the 200\u2011Elo floor; the opening that costs you the most points is the **London System**, where you consistently fall into passive setups and get out\u2011maneuvered in the middlegame. Focus immediately on mastering a single, aggressive repertoire\u2014e.g., the **Sicilian Defense (Najdorf)** as Black and the **King\u2019s Indian Attack** as White\u2014until you can play the first 10 moves without hesitation. Stop drifting into \u201cnice\u201d positions, start forcing concrete tactical battles, and schedule daily 30\u2011minute endgame drills to convert the few advantages you do obtain.",
+   "session_date": "2026-12-20",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "3XuAm",
-   "rating": 2019,
+   "pid": "aRsBu",
+   "rating": 1803,
    "level": "\ud83d\udd34 stretch",
-   "themes": "Middlegame \u00b7 Short \u00b7 Crushing",
-   "tip": "Pin a piece to the king or queen \u2014 it can't move without material loss.",
-   "url": "https://lichess.org/training/3XuAm"
+   "themes": "Short \u00b7 Discovered Check \u00b7 Corner Mate",
+   "tip": "Two simultaneous checks \u2014 the king must move.",
+   "url": "https://lichess.org/training/aRsBu"
   }
  }
 }
