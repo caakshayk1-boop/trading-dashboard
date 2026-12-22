@@ -1,5 +1,5 @@
 {
- "build_id": "20261222T090235",
+ "build_id": "20261222T110105",
  "date": "2026-12-22",
  "date_str": "Tuesday, December 22 2026",
  "picks": [
@@ -512,7 +512,7 @@
    {
     "dataset": "Careers feed",
     "status": "STALE",
-    "age": "33 days old",
+    "age": "34 days old",
     "note": "older than its daily refresh"
    }
   ]
@@ -1059,18 +1059,37 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2026-12-22",
-   "age_days": 0.0,
+   "age_days": 0.1,
    "is_fallback": false
   },
   "smart_reads": [
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "PNB's 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect",
-    "link": "https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html",
-    "summary": "Punjab National Bank\u2019s 444-day fixed deposit offers annual interest of 6.85% to general customers, 7.35% to senior citizens and 7.45% to super senior citizens on eligible domestic deposits below  \u20b93 crore. Revised rates took effect on December 18, 2026.",
-    "date": "Dec 21, 2026",
-    "_sort": "2026-12-21T18:29:54+00:00"
+    "title": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi",
+    "link": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-22-dec-retail-rates-city-chennai-delhi-mumbai-bangalore-coimbatore-kolkata-11797901963225.html",
+    "summary": "Gold, silver prices today, 22 December 2026: Check retail prices of 18K, 22K and 24K gold and 999 Fine silver in your cities \u2014 Delhi, Chennai, Ahmedabad, Mumbai, Bengaluru, Hyderabad, Kolkata and Coimbatore on Tuesday.&amp;nbsp;",
+    "date": "Dec 22, 2026",
+    "_sort": "2026-12-22T02:30:34+00:00"
+   },
+   {
+    "source": "Livemint Opinion",
+    "cat": "money",
+    "title": "Mint Quick Edit | Credit is surging: Policymakers should be on alert for any risks",
+    "link": "https://www.livemint.com/opinion/online-views/mint-quick-edit-credit-is-surging-policymakers-should-be-on-alert-for-any-risks-11797867649200.html",
+    "summary": "Rising bank loans amid moderate consumption is a puzzling combination that may not be fully explained by festive spending. Regulators should watch closely. Persistently high borrowing could spell trouble.",
+    "date": "Dec 22, 2026",
+    "_sort": "2026-12-22T01:31:05+00:00",
+    "smart": {
+     "what_happened": [
+      "Bank loan growth is accelerating while consumer spending remains moderate.",
+      "Policymakers are urged to monitor the persistent increase in borrowing for potential risks."
+     ],
+     "why_it_matters": "The combination of expanding credit and unchanged consumption suggests that household debt may be growing faster than income, which could increase financial vulnerability and heighten the chance of loan defaults if economic conditions deteriorate, prompting regulators to stay vigilant.",
+     "what_to_watch": "Track upcoming central bank statements for any mention of tightening credit standards or loan growth monitoring.",
+     "headline": "Bank loans rise as consumption stays moderate, regulators warned",
+     "read_seconds": 20
+    }
    },
    {
     "source": "ET Opinion",
@@ -1082,12 +1101,12 @@
     "_sort": "2026-12-21T17:12:29+00:00",
     "smart": {
      "what_happened": [
-      "India's trade agreements are viewed as a channel to spur private investment and boost exports.",
-      "Experts say predictable regulations, lower factory setup costs, and export\u2011oriented FDI are essential to expand manufacturing capacity."
+      "India's trade agreements are being positioned to spur private investment and boost exports.",
+      "Officials say predictable regulations, lower factory setup costs and export\u2011oriented FDI are needed to expand manufacturing capacity."
      ],
-     "why_it_matters": "Turning trade agreements into tangible manufacturing projects could diversify India's export base, create jobs, and reduce reliance on low\u2011value services, thereby strengthening the country's balance of payments and enhancing its competitiveness in global supply chains.",
-     "what_to_watch": "The volume of export\u2011oriented foreign direct investment announced for the next fiscal year.",
-     "headline": "India must turn trade deals into fresh manufacturing investments",
+     "why_it_matters": "Converting trade agreements into tangible manufacturing projects could diversify India's export base, create jobs, and reduce reliance on low\u2011cost services, thereby strengthening the country's trade balance and economic growth.",
+     "what_to_watch": "Implementation of the announced regulatory reforms aimed at making manufacturing regulations more predictable.",
+     "headline": "India seeks to turn trade deals into manufacturing investment",
      "read_seconds": 20
     }
    },
@@ -1101,15 +1120,6 @@
     "_sort": "2026-12-21T14:39:22+00:00"
    },
    {
-    "source": "Economic Times",
-    "cat": "money",
-    "title": "Why Flexibility Matters in Changing Markets: ICICI Prudential Flexi Cap Fund",
-    "link": "https://economictimes.indiatimes.com/wealth/invest/why-flexibility-matters-in-changing-markets-icici-prudential-flexi-cap-fund/articleshow/136915256.cms",
-    "summary": "ICICI Prudential Flexi Cap Fund invests across market capitalisations, adjusting exposure as market conditions change. Its research considers fundamentals, prospects, valuations and liquidity, with at least 65% invested in equity. Between May and October 2026, large-cap exposure rose, mid-cap exposure increased, and sm",
-    "date": "Dec 21, 2026",
-    "_sort": "2026-12-21T11:49:27+00:00"
-   },
-   {
     "source": "Peter Attia",
     "cat": "health",
     "title": "Magnesium: risks of deficiency, how to correct it, supplement options, potential cognitive and sleep benefits, and more (AMA #54 rebroadcast",
@@ -1119,12 +1129,12 @@
     "_sort": "2026-12-21T05:15:00+00:00",
     "smart": {
      "what_happened": [
-      "Peter Attia posted an AMA rebroadcast (AMA #54) covering magnesium deficiency, correction methods, supplement options, and potential cognitive and sleep benefits.",
-      "The post was published on the Peter Attia MD website."
+      "An AMA episode was rebroadcast covering magnesium deficiency risks, correction methods, supplement options, and potential cognitive and sleep benefits.",
+      "Peter Attia noted that the more deficient a person is in magnesium, the greater the benefit they receive from supplementing."
      ],
-     "why_it_matters": "The discussion highlights the health impacts of inadequate magnesium intake and outlines ways to address deficiency, which is relevant for readers concerned about nutrition, cognitive function, and sleep quality.",
-     "what_to_watch": "Watch for any follow\u2011up posts on the Peter Attia MD site that provide updated research or dosage recommendations for magnesium supplementation.",
-     "headline": "Peter Attia discusses magnesium deficiency risks and supplementation",
+     "why_it_matters": "The discussion highlights the health implications of magnesium deficiency and educates readers on how supplementation can address those risks, which is relevant for individuals concerned about nutrition, cognitive function, and sleep quality.",
+     "what_to_watch": "Monitor Peter Attia's future posts for specific dosage recommendations and clinical evidence related to magnesium supplementation.",
+     "headline": "Peter Attia discusses magnesium deficiency and supplementation",
      "read_seconds": 24
     }
    },
@@ -1138,12 +1148,12 @@
     "_sort": "2026-12-19T17:26:05+00:00",
     "smart": {
      "what_happened": [
-      "The twentieth edition of The Marginalian was released in 2026.",
-      "The author spent the year in a remote wilderness and did not see a finished copy of his own book, which took seven years to write, until after its publication."
+      "The twentieth edition of The Marginalian was published in 2026",
+      "The author spent much of the year in a remote wilderness and did not see a finished copy of his own book until long after its publication"
      ],
-     "why_it_matters": "The release of the twentieth edition highlights the continued relevance of The Marginalian\u2019s curated content, while the author's remote writing experience underscores how creators can produce long\u2011term projects outside traditional publishing environments, potentially influencing future editorial and distribution strategies.",
-     "what_to_watch": "The announcement date of the twenty\u2011first edition of The Marginalian, expected in the next calendar year.",
-     "headline": "The Marginalian publishes its twentieth edition in 2026",
+     "why_it_matters": "Reaching a twentieth edition marks a milestone for The Marginalian, indicating sustained readership and influence in cultural and literary circles, while the author's remote writing experience underscores the challenges of producing and distributing books in isolated conditions, highlighting potential supply chain and access issues for authors working outside traditional hubs.",
+     "what_to_watch": "The release schedule and distribution details of the author's next book, expected after a seven\u2011year development period",
+     "headline": "The Marginalian reaches its twentieth edition amid remote wilderness writing",
      "read_seconds": 26
     }
    },
@@ -1193,7 +1203,7 @@
     "moves": 45,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Focus on reducing time consumption: aim for sub\u201130\u2011second moves in familiar positions; practice typical D02 plans to avoid unnecessary thinking.",
+    "analysis": "Focus on early piece coordination: develop knights before moving the queen; aim for Nf3\u2011d2\u2011e4 within 6 moves to reduce time pressure.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1299,7 +1309,7 @@
     "moves": 42,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Strengthen your early king safety: after 1.e4 e5\u202f2.Nf3 d6\u202f3.d4 Nd7, avoid the passive \u2026c6\u2011c5 plan; instead develop with \u2026Nf6, \u2026Be7, castle promptly, and keep the king out of the center\u2014reducing unnecessary pawn moves that cost ~30\u202fcentipawns per move.",
+    "analysis": "Focus on early central control: after 1.e4 e5\u202f2.Nf3 d6, develop with 3...Nf6, avoid 4...Be7; aim for \u2026Nbd7, \u2026c5, and exchange at d4 to reduce opponent\u2019s space.Your opening lacks central pressure\u2014after 1.e4 e5\u202f2.Nf3 d6 you should play 3\u2026Nf6, then \u2026Nbd7, \u2026c5, and exchange on d4 to limit White\u2019s space and improve piece activity.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1333,7 +1343,7 @@
     "moves": 60,
     "termination": "Time Out",
     "speed": "Blitz",
-    "analysis": "Improve opening preparation: study Modern Defense theory, memorize 10 key lines, and practice 5\u2011move sequences to avoid early time trouble.",
+    "analysis": "Focus on early king safety: castle by move\u202f7, avoid leaving the king on\u202fe1 after 5\u2026g6; it reduces time pressure dramatically.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1367,7 +1377,7 @@
     "moves": 39,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early queen development: avoid 5.Qd2 and 7.Qe2; instead play Nf3, Bd3, and castle by move\u202f10, keeping the queen off vulnerable squares. This will reduce unnecessary queen moves (\u22483 per game) and improve piece coordination.",
+    "analysis": "Focus on early piece coordination: develop knights before moving the queen; in this game you spent 5 moves on queen maneuvers, losing ~15\u202fpts of accuracy. Reduce queen moves in the opening to under 2.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1401,7 +1411,7 @@
     "moves": 44,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on endgame technique: convert winning material faster\u2014practice basic mates and rook\u202fvs\u202fpawn fundamentals to reduce average moves from 44 to \u226430.",
+    "analysis": "Focus on early queen\u2011side pawn tension: after 1.d4 d5\u202f2.c4 c6\u202f3.Nc3 Nf6\u202f4.Nf3 e6\u202f5.e3 Nbd7\u202f6.Bd3 dxc4, you delayed ...b5 too long, allowing White to consolidate. Aim to execute ...b5\u2011\u2026b4 promptly (by move\u202f12) to seize space and generate counter\u2011play, reducing passive maneuvering and improving overall efficiency.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1491,14 +1501,14 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 4,
-   "session_summary": "**Verdict:** Your 80\u202f% win rate masks a glaring opening flaw\u2014your preferred 1.e4 lines consistently surrender a solid pawn structure after Black\u2019s \u2026c5\u202f2.Nf3\u202fd6\u202f3.d4\u202fcxd4\u202f4.Nxd4\u202fNf6\u202f5.Nc3\u202fa6 (the Najdorf), where you fall into passive piece placement and miss the critical \u2026e5 break. Switch to the aggressive 1.d4\u202fNf6\u202f2.c4\u202fe6\u202f3.Nf3\u202fBb4+ (the Nimzo\u2011Indian) where you\u2019ve already scored 3\u20110; it forces Black into a structural concession and gives you clear middlegame targets. From now on, drill the Najdorf\u2011type pawn\u2011sacrifice refutations (\u2026e5, \u2026b5\u2011b4 ideas) until you can convert the extra tempo into a winning attack, then make the Nimzo\u2011Indian your primary weapon.",
+   "session_summary": "**Verdict:** Your record shows you dominate most opponents, but the only opening you ever lose with \u2013 the **King\u2019s Indian Attack** \u2013 is a fatal leak; drop it immediately or overhaul its move order. Every win comes from grinding out the **London System**, so make it your default weapon and deepen your middlegame plans there. Stop treating \u201cwins are enough\u201d as an excuse; schedule daily 30\u2011minute drills on the King\u2019s Indian Attack\u2019s critical refutations, then replace it with a more reliable system before your next tournament.",
    "session_date": "2026-12-21",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "zEkxA",
-   "rating": 1858,
+   "rating": 2003,
    "level": "\ud83d\udd34 stretch",
    "themes": "Middlegame \u00b7 Advantage \u00b7 Very Long",
    "tip": "Pin a piece to the king or queen \u2014 it can't move without material loss.",
