@@ -1,82 +1,26 @@
 {
- "build_id": "20261226T100144",
- "date": "2026-12-26",
- "date_str": "Saturday, December 26 2026",
+ "build_id": "20261227T090247",
+ "date": "2026-12-27",
+ "date_str": "Sunday, December 27 2026",
  "picks": [
   {
    "symbol": "APP",
    "name": "APP",
-   "ext20": 16.68,
-   "vol_ratio": 1.24,
-   "price": 491.71,
-   "change_1d": 9.25,
-   "mom_1m": 25.8,
-   "mom_3m": 49.6,
-   "score": 94,
-   "target": 738.01,
-   "stop_loss": 421.42,
+   "ext20": 13.09,
+   "vol_ratio": 1.04,
+   "price": 505.65,
+   "change_1d": 1.84,
+   "mom_1m": 32.7,
+   "mom_3m": 64.0,
+   "score": 92,
+   "target": 732.0,
+   "stop_loss": 447.12,
    "target_basis": "the 52-week high",
    "stop_basis": "the 20-day average",
-   "horizon_basis": "50% to go at its recent 16.5%/month",
-   "rr": 3.5,
-   "atr": 28.5,
-   "high_52w": 738.01,
-   "timeframe": "3-6 months",
-   "currency": "$",
-   "factors": [
-    {
-     "k": "Above 20-day avg",
-     "w": 25,
-     "e": 25.0
-    },
-    {
-     "k": "Above 50-day avg",
-     "w": 20,
-     "e": 20.0
-    },
-    {
-     "k": "Averages stacked",
-     "w": 15,
-     "e": 15.0
-    },
-    {
-     "k": "1-month thrust",
-     "w": 20,
-     "e": 20.0
-    },
-    {
-     "k": "3-month trend",
-     "w": 10,
-     "e": 10.0
-    },
-    {
-     "k": "Volume confirming",
-     "w": 10,
-     "e": 3.8
-    }
-   ],
-   "ema20": 421.42,
-   "tv": "APP",
-   "thesis": "+26% in a month against +50% over three \u2014 the trend is accelerating, not maturing."
-  },
-  {
-   "symbol": "ZS",
-   "name": "ZS",
-   "ext20": 10.31,
-   "vol_ratio": 0.53,
-   "price": 284.45,
-   "change_1d": 5.78,
-   "mom_1m": 43.8,
-   "mom_3m": 35.3,
-   "score": 90,
-   "target": 346.3,
-   "stop_loss": 257.86,
-   "target_basis": "2x the 14-day range beyond the 52-week high (the high is too close to be worth the stop)",
-   "stop_basis": "the 20-day average",
-   "horizon_basis": "22% to go at its recent 11.8%/month",
-   "rr": 2.33,
-   "atr": 18.36,
-   "high_52w": 309.58,
+   "horizon_basis": "45% to go at its recent 21.3%/month",
+   "rr": 3.87,
+   "atr": 24.41,
+   "high_52w": 732.0,
    "timeframe": "1-3 months",
    "currency": "$",
    "factors": [
@@ -108,88 +52,32 @@
     {
      "k": "Volume confirming",
      "w": 10,
-     "e": 0.0
+     "e": 1.6
     }
    ],
-   "ema20": 257.86,
-   "tv": "ZS",
-   "thesis": "+44% in a month against +35% over three \u2014 the trend is accelerating, not maturing."
+   "ema20": 447.12,
+   "tv": "APP",
+   "thesis": "+33% in a month against +64% over three \u2014 the trend is accelerating, not maturing."
   },
   {
-   "symbol": "CELH",
-   "name": "CELH",
-   "ext20": 6.52,
-   "vol_ratio": 0.8,
-   "price": 35.8,
-   "change_1d": 3.53,
-   "mom_1m": 9.3,
-   "mom_3m": 21.8,
-   "score": 70,
-   "target": 59.31,
-   "stop_loss": 33.61,
-   "target_basis": "the 52-week high",
+   "symbol": "ZS",
+   "name": "ZS",
+   "ext20": 8.26,
+   "vol_ratio": 0.63,
+   "price": 289.42,
+   "change_1d": 0.76,
+   "mom_1m": 25.0,
+   "mom_3m": 45.2,
+   "score": 90,
+   "target": 338.23,
+   "stop_loss": 267.34,
+   "target_basis": "2x the 14-day range beyond the 52-week high (the high is too close to be worth the stop)",
    "stop_basis": "the 20-day average",
-   "horizon_basis": "66% to go at its recent 7.3%/month",
-   "rr": 10.72,
-   "atr": 2.07,
-   "high_52w": 59.31,
-   "timeframe": "6-12 months",
-   "currency": "$",
-   "factors": [
-    {
-     "k": "Above 20-day avg",
-     "w": 25,
-     "e": 21.3
-    },
-    {
-     "k": "Above 50-day avg",
-     "w": 20,
-     "e": 16.8
-    },
-    {
-     "k": "Averages stacked",
-     "w": 15,
-     "e": 13.5
-    },
-    {
-     "k": "1-month thrust",
-     "w": 20,
-     "e": 12.4
-    },
-    {
-     "k": "3-month trend",
-     "w": 10,
-     "e": 6.2
-    },
-    {
-     "k": "Volume confirming",
-     "w": 10,
-     "e": 0.0
-    }
-   ],
-   "ema20": 33.61,
-   "tv": "CELH",
-   "thesis": "+22% three-month trend, +6.5% above the 20-day, volume 0.80x normal."
-  },
-  {
-   "symbol": "AVGO",
-   "name": "AVGO",
-   "ext20": 13.67,
-   "vol_ratio": 1.32,
-   "price": 391.05,
-   "change_1d": 0.51,
-   "mom_1m": 10.5,
-   "mom_3m": 7.3,
-   "score": 68,
-   "target": 493.32,
-   "stop_loss": 344.03,
-   "target_basis": "the 52-week high",
-   "stop_basis": "the 20-day average",
-   "horizon_basis": "26% to go at its recent 2.4%/month",
-   "rr": 2.17,
-   "atr": 18.35,
-   "high_52w": 493.32,
-   "timeframe": "6-12 months",
+   "horizon_basis": "17% to go at its recent 15.1%/month",
+   "rr": 2.21,
+   "atr": 14.33,
+   "high_52w": 309.58,
+   "timeframe": "about a month",
    "currency": "$",
    "factors": [
     {
@@ -200,68 +88,12 @@
     {
      "k": "Above 50-day avg",
      "w": 20,
-     "e": 19.6
+     "e": 20.0
     },
     {
      "k": "Averages stacked",
      "w": 15,
-     "e": 2.2
-    },
-    {
-     "k": "1-month thrust",
-     "w": 20,
-     "e": 13.9
-    },
-    {
-     "k": "3-month trend",
-     "w": 10,
-     "e": 2.1
-    },
-    {
-     "k": "Volume confirming",
-     "w": 10,
-     "e": 4.6
-    }
-   ],
-   "ema20": 344.03,
-   "tv": "AVGO",
-   "thesis": "+10% in a month against +7% over three \u2014 the trend is accelerating, not maturing."
-  },
-  {
-   "symbol": "AXON",
-   "name": "AXON",
-   "ext20": 15.15,
-   "vol_ratio": 1.02,
-   "price": 440.81,
-   "change_1d": 6.32,
-   "mom_1m": 46.6,
-   "mom_3m": -4.0,
-   "score": 65,
-   "target": 665.07,
-   "stop_loss": 382.81,
-   "target_basis": "the 52-week high",
-   "stop_basis": "the 20-day average",
-   "horizon_basis": "three-month drift is flat or negative \u2014 no pace to extrapolate",
-   "rr": 3.87,
-   "atr": 20.92,
-   "high_52w": 665.07,
-   "timeframe": "no estimate",
-   "currency": "$",
-   "factors": [
-    {
-     "k": "Above 20-day avg",
-     "w": 25,
-     "e": 25.0
-    },
-    {
-     "k": "Above 50-day avg",
-     "w": 20,
-     "e": 18.3
-    },
-    {
-     "k": "Averages stacked",
-     "w": 15,
-     "e": 0.0
+     "e": 15.0
     },
     {
      "k": "1-month thrust",
@@ -271,17 +103,185 @@
     {
      "k": "3-month trend",
      "w": 10,
+     "e": 10.0
+    },
+    {
+     "k": "Volume confirming",
+     "w": 10,
+     "e": 0.0
+    }
+   ],
+   "ema20": 267.34,
+   "tv": "ZS",
+   "thesis": "+25% in a month against +45% over three \u2014 the trend is accelerating, not maturing."
+  },
+  {
+   "symbol": "AVGO",
+   "name": "AVGO",
+   "ext20": 10.35,
+   "vol_ratio": 1.08,
+   "price": 398.38,
+   "change_1d": -0.32,
+   "mom_1m": 32.6,
+   "mom_3m": 14.2,
+   "score": 79,
+   "target": 492.41,
+   "stop_loss": 361.01,
+   "target_basis": "the 52-week high",
+   "stop_basis": "the 20-day average",
+   "horizon_basis": "24% to go at its recent 4.7%/month",
+   "rr": 2.52,
+   "atr": 17.32,
+   "high_52w": 492.41,
+   "timeframe": "3-6 months",
+   "currency": "$",
+   "factors": [
+    {
+     "k": "Above 20-day avg",
+     "w": 25,
+     "e": 25.0
+    },
+    {
+     "k": "Above 50-day avg",
+     "w": 20,
+     "e": 19.1
+    },
+    {
+     "k": "Averages stacked",
+     "w": 15,
+     "e": 8.8
+    },
+    {
+     "k": "1-month thrust",
+     "w": 20,
+     "e": 20.0
+    },
+    {
+     "k": "3-month trend",
+     "w": 10,
+     "e": 4.0
+    },
+    {
+     "k": "Volume confirming",
+     "w": 10,
+     "e": 2.0
+    }
+   ],
+   "ema20": 361.01,
+   "tv": "AVGO",
+   "thesis": "+33% in a month against +14% over three \u2014 the trend is accelerating, not maturing."
+  },
+  {
+   "symbol": "AXON",
+   "name": "AXON",
+   "ext20": 10.1,
+   "vol_ratio": 1.03,
+   "price": 440.53,
+   "change_1d": 3.92,
+   "mom_1m": 38.0,
+   "mom_3m": 3.7,
+   "score": 66,
+   "target": 665.07,
+   "stop_loss": 400.12,
+   "target_basis": "the 52-week high",
+   "stop_basis": "the 20-day average",
+   "horizon_basis": "51% to go at its recent 1.2%/month",
+   "rr": 5.56,
+   "atr": 21.56,
+   "high_52w": 665.07,
+   "timeframe": "over a year at this pace",
+   "currency": "$",
+   "factors": [
+    {
+     "k": "Above 20-day avg",
+     "w": 25,
+     "e": 25.0
+    },
+    {
+     "k": "Above 50-day avg",
+     "w": 20,
+     "e": 15.9
+    },
+    {
+     "k": "Averages stacked",
+     "w": 15,
+     "e": 3.2
+    },
+    {
+     "k": "1-month thrust",
+     "w": 20,
+     "e": 20.0
+    },
+    {
+     "k": "3-month trend",
+     "w": 10,
+     "e": 1.1
+    },
+    {
+     "k": "Volume confirming",
+     "w": 10,
+     "e": 1.4
+    }
+   ],
+   "ema20": 400.12,
+   "tv": "AXON",
+   "thesis": "+38% in a month against +4% over three \u2014 the trend is accelerating, not maturing."
+  },
+  {
+   "symbol": "SJVN.NS",
+   "name": "SJVN",
+   "ext20": 9.52,
+   "vol_ratio": 2.72,
+   "price": 62.2,
+   "change_1d": -8.03,
+   "mom_1m": 12.2,
+   "mom_3m": -1.7,
+   "score": 65,
+   "target": 86.98,
+   "stop_loss": 56.79,
+   "target_basis": "the 52-week high",
+   "stop_basis": "the 20-day average",
+   "horizon_basis": "three-month drift is flat or negative \u2014 no pace to extrapolate",
+   "rr": 4.58,
+   "atr": 2.94,
+   "high_52w": 86.98,
+   "timeframe": "no estimate",
+   "currency": "\u20b9",
+   "factors": [
+    {
+     "k": "Above 20-day avg",
+     "w": 25,
+     "e": 25.0
+    },
+    {
+     "k": "Above 50-day avg",
+     "w": 20,
+     "e": 13.8
+    },
+    {
+     "k": "Averages stacked",
+     "w": 15,
+     "e": 0.5
+    },
+    {
+     "k": "1-month thrust",
+     "w": 20,
+     "e": 16.2
+    },
+    {
+     "k": "3-month trend",
+     "w": 10,
      "e": 0.0
     },
     {
      "k": "Volume confirming",
      "w": 10,
-     "e": 1.3
+     "e": 10.0
     }
    ],
-   "ema20": 382.81,
-   "tv": "AXON",
-   "thesis": "+47% in a month against -4% over three \u2014 the trend is accelerating, not maturing."
+   "ema20": 56.79,
+   "tv": "NSE:SJVN",
+   "thesis": "2.7x normal volume behind a +12% month \u2014 participation is confirming the move."
   }
  ],
  "engine": [
@@ -506,7 +506,7 @@
  },
  "data_health": {
   "worst": "STALE",
-  "current": 11,
+  "current": 8,
   "total": 12,
   "degraded": [
    {
@@ -514,272 +514,289 @@
     "status": "STALE",
     "age": "38 days old",
     "note": "older than its daily refresh"
+   },
+   {
+    "dataset": "Fund screen",
+    "status": "STALE",
+    "age": "7 days old",
+    "note": "older than its weekly refresh"
+   },
+   {
+    "dataset": "New listings",
+    "status": "STALE",
+    "age": "7 days old",
+    "note": "older than its weekly refresh"
+   },
+   {
+    "dataset": "Stock screen",
+    "status": "STALE",
+    "age": "27h old",
+    "note": "older than its daily refresh"
    }
   ]
  },
  "desk": {
   "chess": {
-   "title": "Strategy: Weak Squares",
-   "body": "A weak square is one that cannot be defended by a pawn. d5 is weak for Black if the c6 and e6 pawns are gone or never played. Plant a knight on a weak square \u2014 it becomes an 'outpost.' From d5, a knight controls 8 squares and cannot be chased. Outpost knight + weak squares = long-term advantage.",
-   "index": 10,
+   "title": "Strategy: Open Files for Rooks",
+   "body": "Rooks need open files to be active. An open file has no pawns. A semi-open file has only enemy pawns. Double rooks on an open file (called 'Rooks on 7th') is a deadly battery. Strategy: open files by pawn trades, then occupy them immediately. Don't leave your rooks passive on the back rank.",
+   "index": 11,
    "total": 20
   },
   "wisdom": {
-   "title": "The Identity Question",
-   "body": "Who are you when the job title is gone, when the market is closed, when your daughter is asleep? Define yourself by what you do, not what you've achieved. 'I am someone who learns daily. I love deeply. I show up.' These don't depend on AED 30K or a Dubai visa. They're yours now.",
-   "index": 14,
+   "title": "Letting Go of Control",
+   "body": "You can control your effort. You cannot control outcomes. The job market, the Instagram algorithm, the baby's sleep schedule \u2014 all outside your control. Epictetus: 'Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.'",
+   "index": 15,
    "total": 18
   },
   "book": {
-   "book": "Outliers",
-   "author": "Malcolm Gladwell",
-   "chapter": "The 10,000 Hour Rule and What It Actually Means",
-   "lesson": "Gladwell popularised the 10,000 hour rule from Anders Ericsson's research: world-class expertise requires roughly 10,000 hours of deliberate practice. But the key word is deliberate \u2014 not just doing something for 10,000 hours, but practising with specific feedback, at the edge of your ability, working on weaknesses. The Beatles didn't just play 10,000 hours; they played 1,200 live shows in Hamburg, often 8 hours a night, which forced rapid skill development under pressure. Bill Gates didn't just use computers; he had access to one of the world's first terminals at 13 and coded obsessively for years before dropping out of Harvard.",
-   "key_quote": "Talent is overrated. Accumulated deliberate practice, often enabled by unusual early access, is underrated.",
-   "action": "In your primary skill (FP&A), identify the one sub-skill you're weakest at. Design deliberate practice for it: feedback, difficulty, repetition.",
-   "index": 32,
+   "book": "Mindset",
+   "author": "Carol Dweck",
+   "chapter": "Fixed vs Growth Mindset: The Belief That Changes Everything",
+   "lesson": "Dweck's 30 years of research found that children (and adults) hold one of two fundamental beliefs about their abilities. Fixed mindset: abilities are innate \u2014 you're either smart or you're not. This leads to avoiding challenges (to avoid looking dumb), giving up when things get hard, and feeling threatened by others' success. Growth mindset: abilities develop through dedication and hard work. This leads to embracing challenges, persisting through setbacks, and finding inspiration in others' success. The most important finding: the mindset is not fixed. It can be changed by learning about it.",
+   "key_quote": "The belief that your abilities are fixed is the only thing that makes them fixed.",
+   "action": "Notice your self-talk after a failure today. Is it fixed ('I'm not good at this') or growth ('I haven't learned this yet')? The word 'yet' is the most powerful in the growth mindset.",
+   "index": 33,
    "total": 48,
    "crux": [
-    "Success is not self-made. It is opportunity, timing, culture, and accumulated advantage.",
-    "The 10,000-hour rule: elite performance requires enormous accumulated practice \u2014 and the chance to get it.",
-    "Access to practice hours is unevenly distributed. That access is the hidden variable.",
-    "Accumulated advantage: a small early edge compounds into a large late gap.",
-    "Relative age effects: Canadian hockey rosters skew to January birthdays because of cut-off dates.",
-    "Being born at the right moment matters enormously \u2014 1955 for personal computing, 1830s for US industry.",
-    "IQ has a threshold. Past roughly 120, more does not predict more achievement.",
-    "Practical intelligence \u2014 knowing how to talk to people with power \u2014 is taught by families, not schools.",
-    "Concerted cultivation versus natural growth: class shapes entitlement to ask.",
-    "Cultural legacy persists for generations, in honour cultures and in cockpit hierarchies.",
-    "Power Distance Index explains real airline crashes: junior officers who could not contradict captains.",
-    "Meaningful work needs autonomy, complexity, and a relationship between effort and reward.",
-    "Rice-paddy cultures build a different relationship with persistence than wheat cultures.",
-    "We should stop asking what successful people are like and start asking where they came from."
+    "Two mindsets: fixed (abilities are static) and growth (abilities develop through effort).",
+    "Fixed mindset makes every task a verdict on your worth, so it avoids risk.",
+    "Growth mindset treats effort and failure as the mechanism of improvement.",
+    "Praising talent produces fragility. Praising process produces resilience.",
+    "'Not yet' is the most useful phrase in learning.",
+    "Fixed mindset avoids challenges that might reveal limits \u2014 and so never finds them.",
+    "Effort is what talent requires, not a substitute for it.",
+    "Criticism is data in a growth mindset and an attack in a fixed one.",
+    "Others' success is inspiration in one frame, threat in the other.",
+    "Mindsets are domain-specific. You can be growth-oriented at work and fixed about maths.",
+    "Fixed-mindset relationships expect compatibility; growth-mindset relationships expect work.",
+    "CEO disease: fixed-mindset leaders need to be the smartest person and suppress bad news.",
+    "You can change mindset by noticing the fixed voice and answering it deliberately."
    ],
    "learnings": [
-    "Hours matter, and so does who gets the chance to accumulate them.",
-    "Timing is an unearned input that looks like merit afterwards.",
-    "Cultural defaults operate below awareness and change outcomes.",
-    "Systems can be redesigned to widen access. That is the actionable part."
+    "How you explain a failure determines whether you get anything from it.",
+    "Talent praise is a trap. Process praise builds durability.",
+    "Avoiding challenge to protect self-image caps growth permanently.",
+    "'Not yet' converts a verdict into a timeline."
    ],
    "examples": [
-    "The Beatles played roughly 1,200 live sets in Hamburg before their first success \u2014 an unusual volume of practice hours.",
-    "Bill Joy had near-unlimited computer time at Michigan in 1971 when almost nobody did.",
-    "Korean Air's accident rate fell dramatically after adopting English in the cockpit and flattening hierarchy."
+    "Dweck's students given 'you're smart' avoided harder puzzles; those praised for effort chose them and improved.",
+    "Michael Jordan was cut from varsity and became famous for practice volume, not gifts.",
+    "Lee Iacocca's fixed mindset at Chrysler: early success, then defensiveness, suppressed dissent, and decline."
    ],
    "adapt": [
-    "The CA qualification is accumulated hours nobody can shortcut. Treat it as the asset it is.",
-    "Timing: AI-assisted finance work in 2026 is the 1955 birthdate. Being early is the advantage.",
-    "Practical intelligence is what the Dubai search actually needs \u2014 asking, following up, negotiating.",
-    "Your daughter's advantage will be an environment where questions get answered. Build that deliberately."
+    "The trading ledger is a learning instrument, not a verdict. -0.029R on 1H is information, not judgement.",
+    "Rejection from a Dubai role is 'not yet' with a specific gap. Name the gap.",
+    "Praise your daughter's effort and persistence, not how clever she is. It starts this early.",
+    "The 8/8 APEX stop-outs were a diagnosis of the exit rule, not of your ability."
    ]
   },
   "way": {
    "minimalism": {
-    "title": "The 90/90 Rule",
-    "body": "Have you used it in the last 90 days? Will you in the next 90? If both answers are no, it is storage, not ownership. You are paying rent on it in square feet and attention.",
-    "action": "Pick one drawer. Apply 90/90 to every item in it.",
-    "index": 2,
+    "title": "Decision Fatigue Is The Real Cost",
+    "body": "A cluttered wardrobe costs you a decision every morning. Obama and Jobs wore the same thing daily for a reason \u2014 not style, bandwidth. Every trivial choice you delete is one more available for the choices that matter.",
+    "action": "Choose tomorrow's clothes tonight. Notice the morning it buys back.",
+    "index": 3,
     "total": 20,
     "label": "Minimalism"
    },
    "etiquette": {
-    "title": "Phone Face Down, Or Away",
-    "body": "A visible phone halves the perceived quality of a conversation \u2014 measurably, in studies. Face down is the minimum. Out of sight is the standard.",
-    "action": "Phone in your bag, not on the table, for every conversation today.",
-    "index": 8,
+    "title": "Ask One More Question",
+    "body": "Most people wait to talk. The one who asks a second follow-up is remembered as the best conversationalist in the room, having said almost nothing.",
+    "action": "Ask a second follow-up before offering your own view.",
+    "index": 9,
     "total": 20,
     "label": "Etiquette"
    },
    "stillness": {
-    "title": "Memento Mori",
-    "body": "You will die. Marcus Aurelius wrote it to himself daily while running an empire. Not morbid \u2014 clarifying. It sorts the urgent from the important in about four seconds.",
-    "action": "Ask of one commitment: would this matter if I had a year left?",
-    "index": 6,
+    "title": "Voluntary Discomfort",
+    "body": "The Stoics practised poverty deliberately \u2014 plain food, cold, hard beds. Not self-punishment. Rehearsal, so that losing comfort stops being frightening.",
+    "action": "Cold shower. Or skip one meal. Notice it is survivable.",
+    "index": 7,
     "total": 20,
     "label": "Stillness"
    },
    "model": {
-    "title": "Via Negativa",
-    "body": "Improvement by removal. Subtracting a bad habit, a bad client, or a bad process is more reliable than adding a good one, and the effect is immediate.",
-    "action": "Remove one thing today rather than adding an improvement.",
-    "index": 18,
+    "title": "Bottleneck Theory",
+    "body": "A system moves at the speed of its slowest constraint. Optimising anything else produces zero throughput gain and feels productive, which is why it is so common.",
+    "action": "Identify the real bottleneck in your week. Work only on that.",
+    "index": 19,
     "total": 20,
     "label": "Mental Model"
    },
    "arabic": {
-    "script": "\u0625\u0646 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647",
-    "translit": "in shaa Allah",
-    "meaning": "God willing",
-    "use": "Attached to any future plan. Culturally expected \u2014 its absence sounds presumptuous about the future.",
-    "index": 4,
+    "script": "\u0627\u0644\u062d\u0645\u062f \u0644\u0644\u0647",
+    "translit": "al-hamdu lillah",
+    "meaning": "Praise be to God",
+    "use": "The standard answer to 'how are you'. Also used on hearing good news.",
+    "index": 5,
     "total": 30,
     "label": "Arabic"
    },
    "drill": {
-    "title": "Steelman The Other Side",
-    "body": "Argue the opposing position better than its advocates do. Until you can, you do not understand your own position \u2014 you just prefer it.",
-    "action": "Write the strongest case against a view you hold firmly.",
-    "index": 10,
+    "title": "Recall, Don't Reread",
+    "body": "Close the material and write what you remember. Retrieval builds memory; rereading builds only the feeling of knowing, which is why students who reread do worse.",
+    "action": "Close the last thing you studied. Write everything you recall. Then check.",
+    "index": 11,
     "total": 20,
     "label": "Drill"
    },
    "health": {
-    "title": "Consistency Beats Optimisation",
-    "body": "The perfect protocol you follow 30% of the time loses to the adequate one you follow 90% of the time. Every fitness argument online is about the last 5% and ignores the first 95%.",
-    "action": "Pick the minimum session you would do on your worst week. That is your floor.",
-    "index": 20,
+    "title": "VO2max Is The Strongest Predictor",
+    "body": "Cardiorespiratory fitness predicts all-cause mortality better than smoking status, blood pressure, or cholesterol. Moving from the bottom quartile to merely above-average is the single largest risk reduction available to you \u2014 larger than any drug.",
+    "action": "One 20-minute session where holding a conversation is difficult.",
+    "index": 1,
     "total": 20,
     "label": "Health"
    }
   },
   "quote": {
    "name": "Warren Buffett",
-   "quote": "Be fearful when others are greedy and greedy when others are fearful.",
-   "index": 9,
+   "quote": "Someone is sitting in the shade today because someone planted a tree long ago.",
+   "index": 10,
    "total": 96
   },
   "lesson": {
-   "tradition": "Legacy",
-   "lesson": "Plant trees under whose shade you do not plan to sit.",
-   "source": "Greek Proverb"
+   "tradition": "Stoicism",
+   "lesson": "You have power over your mind \u2014 not outside events. Realize this, and you will find strength.",
+   "source": "Marcus Aurelius"
   },
   "case": {
-   "title": "Nokia: The Rise and Fall",
-   "story": "Nokia had 40% global mobile market share in 2007. By 2013, market share was near zero. They failed to see that software, not hardware, was the future.",
-   "lesson": "Market leaders die by defending yesterday's success. The biggest threat is always your own arrogance."
+   "title": "Zomato: Unit Economics Before Growth",
+   "story": "Zomato spent \u20b9100 to acquire a customer who spent \u20b980. They kept growing. The lesson came when investors demanded profitability. Now Zomato is profitable.",
+   "lesson": "Growth that destroys unit economics is not growth \u2014 it's subsidized revenue. Always know your LTV:CAC ratio."
   },
   "fpna": {
-   "title": "Dubai FP&A Stack",
-   "body": "AED 30K+ roles: CA/ACCA + Power BI + SAP or Oracle + IFRS 9/16. Targets: ADNOC, Emirates, MAF, DP World.",
-   "index": 17,
+   "title": "Power BI for FP&A",
+   "body": "Replace Excel pivots. Connect to ERP source. Saves 5+ hours/month on month-end decks.",
+   "index": 18,
    "total": 20
   },
   "cfo": {
-   "title": "CFO Step 3: M&A Fundamentals",
-   "body": "Basic M&A literacy: DCF valuation, EV/EBITDA multiples, due diligence process, SPA (Share Purchase Agreement), earn-out structures. You don't need to be an investment banker, but you need to read a deal memo and ask smart questions.",
-   "index": 8,
+   "title": "CFO Step 4: Board Communication",
+   "body": "CFOs present to the Board. Boards want: Are we on budget? What's the cash position? What risks keep you up at night? Practice speaking to non-finance people. Remove jargon. Lead with the conclusion, not the workings.",
+   "index": 9,
    "total": 15
   },
   "money_hack": {
-   "title": "ELSS Lock-in Trick",
-   "body": "ELSS 3-year lock-in: SIP each month \u2192 each instalment unlocks separately. Best 80C option."
+   "title": "Gold via SGB",
+   "body": "Sovereign Gold Bonds: 2.5% interest + gold price appreciation. No storage cost."
   },
   "dubai": {
-   "title": "Why applications stall at 60%",
-   "body": "Most Gulf portals reject on missing fields, not on merit. Passport number, visa status, notice period, current and expected salary. Leave one blank and the application never reaches a human.",
-   "targets": "Expected salary blank is read as 'unclear', which is worse than a high number.",
-   "action_label": "Fix",
-   "action": "Keep a text file with every field the portals ask for. Paste, do not retype.",
-   "index": 30,
+   "title": "The stack that clears AED 30K",
+   "body": "CA or ACCA, plus SAP or Oracle, plus Power BI, plus IFRS 9 and 16. That is the whole gate. Miss one and you are competing on price.",
+   "targets": "Targets: ADNOC \u00b7 Emirates \u00b7 Majid Al Futtaim \u00b7 DP World \u00b7 FAB \u00b7 Emaar.",
+   "action_label": "Keyword tip",
+   "action": "Put \"IFRS 16 implementation\" and \"rolling forecast\" in the cover letter. Recruiters grep for exactly those two strings.",
+   "index": 1,
    "total": 30
   },
   "daughter": {
    "months": 12,
-   "days": 366,
+   "days": 367,
    "heading": "12 months old.",
    "band": "cruising",
    "born": "2025-12-25"
   },
-  "productivity": "90-min deep work sprints. No phone. Door closed. Results compound.",
+  "productivity": "Write tomorrow's top 3 tasks tonight. Wake up with a plan.",
   "father": [
    {
-    "title": "Sing the same song at the same moment",
-    "do": "Attach one song to one transition \u2014 nappy change, bath, car seat.",
-    "why": "Predictable audio cues reduce transition resistance because she knows what comes next. It is the cheapest behavioural tool available at this age."
+    "title": "Put her in front of a mirror",
+    "do": "Hold her at a mirror and name both of you.",
+    "why": "Self-recognition does not arrive until around 18 months, so she is currently treating the reflection as another baby \u2014 which is exactly why it holds her attention and drives social behaviours."
    },
    {
-    "title": "Give her something to solve",
-    "do": "Put a favourite toy just inside an open container so she has to reach in.",
-    "why": "Means-end reasoning \u2014 using one action to achieve a separate goal \u2014 is developing now. Small solvable problems build it; unsolvable ones just frustrate."
+    "title": "Ask her mother what she needs",
+    "do": "Ask directly, once, and act on the answer without negotiating it.",
+    "why": "The most reliable predictor of a child's early environment is the functioning of the partnership around them. This is a fatherhood task, not a marital one."
    }
   ],
   "life_wisdom": [
    {
     "tradition": "Jainism",
-    "term": "Anekantavada",
-    "translation": "Many-sidedness",
-    "teaching": "Reality has more facets than any single viewpoint can hold. The classic image is blind men describing an elephant \u2014 each is accurate and each is incomplete.",
-    "apply": "In a disagreement, state the other person's position better than they did before you argue against it. If you cannot, you have not understood it yet."
+    "term": "Aparigraha",
+    "translation": "Non-attachment / non-possessiveness",
+    "teaching": "Accumulation beyond need becomes a burden that owns you. The vow is not poverty; it is limiting want deliberately.",
+    "apply": "Set a ceiling before you need one. Decide what income is enough now, in a number, so that lifestyle does not silently absorb every increment."
    },
    {
     "tradition": "Buddhism",
-    "term": "Papa\u00f1ca",
-    "translation": "Mental proliferation",
-    "teaching": "The mind's tendency to spin a single perception into an elaborate narrative \u2014 one ambiguous email becoming a theory about your standing at work.",
-    "apply": "When you notice the story running, return to what actually happened, stated in one sentence with no interpretation. The gap is usually startling."
+    "term": "Impermanence of success",
+    "translation": "Anicca applied upward",
+    "teaching": "Impermanence is usually offered as consolation in difficulty. It applies symmetrically: the good quarter, the promotion, the peak are equally conditioned.",
+    "apply": "On a good week, note it explicitly and hold it lightly. The habit of not over-identifying with wins is what makes losses survivable."
    }
   ],
   "spanish": [
    {
-    "word": "la tasa",
-    "meaning": "the rate",
-    "es": "La tasa de inter\u00e9s cambi\u00f3 ayer.",
-    "en": "The interest rate changed yesterday.",
+    "word": "la factura",
+    "meaning": "the invoice",
+    "es": "Todav\u00eda no recibimos la factura.",
+    "en": "We have not received the invoice yet.",
     "tag": "Business"
    },
    {
-    "word": "el riesgo",
-    "meaning": "the risk",
-    "es": "Ese riesgo es demasiado alto.",
-    "en": "That risk is too high.",
+    "word": "a tiempo",
+    "meaning": "on time",
+    "es": "Nunca entrega a tiempo.",
+    "en": "He never delivers on time.",
     "tag": "Business"
    }
   ],
   "vocab": [
    {
-    "word": "Notwithstanding",
-    "say": "not-with-STAN-ding",
-    "meaning": "In spite of.",
-    "example": "Notwithstanding the shortfall, cash generation held.",
-    "note": "Can lead the sentence or follow the noun. A single well-placed use signals command of register."
+    "word": "Ostensible",
+    "say": "os-TEN-si-buhl",
+    "meaning": "Stated as true, but possibly not.",
+    "example": "The ostensible reason for the variance was FX.",
+    "note": "Adjective form of 'ostensibly'. Signals doubt politely enough to survive minutes."
    },
    {
-    "word": "Exigency",
-    "say": "EK-si-juhn-see",
-    "meaning": "An urgent need or demand.",
-    "example": "Cash exigencies drove the decision, not strategy.",
-    "note": "Explains a decision made under pressure without excusing it."
+    "word": "Perfunctory",
+    "say": "puhr-FUNGK-tuh-ree",
+    "meaning": "Done as a duty, without care.",
+    "example": "The reconciliation had become perfunctory.",
+    "note": "Describes a control that exists on paper and has stopped working."
    }
   ],
   "speaking": {
-   "title": "Vary sentence length",
-   "drill": "Speak for 90 seconds deliberately alternating one short sentence and one longer one.",
-   "why": "Monotone rhythm loses a room faster than monotone pitch. Your writing already does this \u2014 make speech match."
+   "title": "Kill the upspeak on numbers",
+   "drill": "Say ten figures aloud, dropping pitch on the last syllable of each.",
+   "why": "Rising pitch on a number makes it sound like an estimate. You rarely want that."
   },
   "interview_tech": [
    {
-    "q": "How does IFRS 16 change the picture for a retailer with 60 leases?",
-    "a": "Operating leases come on balance sheet as a right-of-use asset and a lease liability. Rent expense is replaced by depreciation plus interest, so EBITDA rises \u2014 often materially for retail \u2014 while EBIT moves little. Interest is front-loaded, so early-life leases depress net income versus the old treatment. Watch three consequences: gearing ratios jump and can breach covenants written pre-IFRS 16; EBITDA-based multiples are no longer comparable to history; and store-level return metrics need restating or you will misjudge performance.",
-    "who": "Al-Futtaim \u00b7 Carrefour MAF \u00b7 H&M"
+    "q": "Like-for-like sales are +3% but total sales are \u22122%. What is happening?",
+    "a": "The existing estate is growing while the total base shrank \u2014 you closed stores, or a material store left the LFL set. LFL strips out openings and closures, so the gap is the net space effect. Ask: was the closure deliberate portfolio pruning, in which case \u22122% total with +3% LFL and better margin is a good outcome; or did leases expire without replacement, which is a pipeline failure. Follow with sales density per sqm \u2014 that tells you whether the remaining estate is genuinely stronger.",
+    "who": "Marks & Spencer \u00b7 Americana \u00b7 Alshaya"
    },
    {
-    "q": "Explain working capital optimisation to a non-finance retail board.",
-    "a": "Working capital is cash tied up in running the business \u2014 stock on shelves and money owed to you, less money you owe suppliers. Every day of stock is cash sitting in a warehouse instead of in the bank. Frame it in days and rupees, not ratios: 'we hold 95 days of stock; every day we cut releases AED 1.1M in cash we can spend on new stores instead of borrowing.' Boards act on that. They do not act on 'DIO improved 4%.'",
-    "who": "Landmark Group \u00b7 Lulu \u00b7 Walmart"
+    "q": "You are consolidating Malaysia and Indonesia. Where do FX translation differences land?",
+    "a": "Functional currency results are translated at the closing rate for assets and liabilities, average rate for P&L, and the difference goes to other comprehensive income as a foreign currency translation reserve \u2014 not through P&L. It only recycles to P&L on disposal of the foreign operation. The trap: intercompany balances that are effectively permanent investment belong in the net investment, so their FX also goes to OCI. Getting that wrong puts noise through earnings every quarter.",
+    "who": "Landmark Group \u00b7 Unilever \u00b7 Shell"
    }
   ],
   "interview_soft": [
    {
-    "q": "Why do you want to be a CFO, and why in retail?",
-    "a": "Structure: motive, evidence, specificity. Weak answers say 'growth' and 'leadership'. Strong answer names the work: 'I want the seat where capital allocation is decided, not just reported. In FP&A I model the store investment case; the CFO decides which twelve of thirty get built. Retail because the feedback loop is daily \u2014 you see whether the decision worked in the sales line the next week, which is not true in most industries.' Then one proof point with a number attached.",
-    "who": "Standard opener, every CFO search"
+    "q": "What is your biggest professional failure?",
+    "a": "Pick a real one with a number, not a disguised strength. The structure: what you owned, what specifically you got wrong, what it cost, what you changed in your process, and evidence the change held. The disqualifying answers are 'I work too hard' and any failure where the fault lands on someone else. If you cannot name the cost in money or time, it was not a real failure and they will know.",
+    "who": "Amazon (Bar Raiser) \u00b7 P&G \u00b7 Nestl\u00e9"
    },
    {
-    "q": "How do you build a finance team, and how do you handle an underperformer?",
-    "a": "Building: hire for one clear gap, not a generalist; define what good looks like in writing before the first review, not after. Underperformance: the honest answer is that you probably waited too long once, and learned from it. Structure \u2014 early specific feedback with examples, an agreed plan with dates, documented check-ins, and a decision at the end of it either way. The failure mode they are probing for is a manager who avoids the conversation and lets the team carry someone for a year.",
-    "who": "GE \u00b7 Unilever \u00b7 Al-Futtaim"
+    "q": "Where do you see yourself in five years?",
+    "a": "Answer the real question: are you a flight risk and do you understand the ladder. Be specific about the next rung rather than the summit \u2014 'Financial Controller for a multi-market group, then Finance Director with commercial ownership, then CFO. What I need in between is treasury depth and a full M&A cycle, which is part of why this role interests me.' Naming what you lack reads as self-aware, not weak.",
+    "who": "Universal"
    }
   ],
   "cfo_field": [
    {
-    "q": "Know your break-even by store, not by chain.",
-    "a": "A chain at group-level profitability can be carrying a quarter of its estate below contribution. Compute store contribution \u2014 gross profit less rent, staff and directly attributable fixed cost \u2014 and rank it. Then, before closing anything: is the lease committed, what does the store contribute to online fulfilment in its catchment, and what is the exit cost. A negative-contribution store with four years left on a non-cancellable lease is usually cheaper to run than to close.",
-    "who": "The analysis that gets you noticed"
+    "q": "Read the cash flow statement first. Always.",
+    "a": "P&L is an opinion, cash is a fact. Open any set of accounts at the cash flow statement, compare operating cash flow to EBITDA over three years, and look at the gap. A business converting 90%+ of EBITDA to operating cash is real. One converting 50% has its profit sitting in working capital or is capitalising something it should be expensing. That one ratio finds more problems than any variance pack.",
+    "who": "The first thing to check, every time"
    },
    {
-    "q": "VAT in the GCC is a cash-flow instrument, not just a compliance task.",
-    "a": "Registration thresholds, filing frequency and the timing of input recovery all move working capital. A group filing quarterly rather than monthly holds recoverable input VAT longer than it needs to. Know the filing calendar in every jurisdiction the group trades in, and know which entity holds the recoverable balance \u2014 a refund stuck in the wrong entity is cash you own and cannot use.",
-    "who": "UAE \u00b7 KSA \u00b7 Oman"
+    "q": "Scenario planning beats a single budget, and costs less than it sounds.",
+    "a": "Three cases \u2014 base, downside, upside \u2014 with the two or three variables that actually move the outcome, not thirty. In retail that is usually like-for-like growth, gross margin, and rent renewals. The value is not the numbers; it is that the board has already discussed the downside before it arrives, so the conversation when it does is about the response rather than about whether it is happening.",
+    "who": "What a board actually wants"
    }
   ],
   "review": {
@@ -790,25 +807,180 @@
    "week": 52,
    "year": 2026,
    "key": "2026-W52",
-   "weekday": 6,
-   "days_left": 1,
+   "weekday": 7,
+   "days_left": 0,
    "is_review_day": true
   },
   "podcasts": {
    "ok": true,
-   "generated_at": "2026-12-26T01:02:53.610726+00:00",
+   "generated_at": "2026-12-27T01:03:28.094414+00:00",
    "episodes": [
+    {
+     "show": "Figuring Out",
+     "author": "Raj Shamani",
+     "category": "Business",
+     "title": "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO605 Raj Shamani",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=YRCwfsryyLg",
+     "takeaways": [
+      "India\u2019s credit market is projected to grow 75\u202ftimes over the next 25\u202fyears.",
+      "Women borrowers who track their CIBIL scores perform twice as well."
+     ]
+    },
+    {
+     "show": "Think School",
+     "author": "Think School",
+     "category": "Business",
+     "title": "World Emergency: Why Are Governments and Banks Suddenly Under Threat?",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=j0avbl-spJg",
+     "takeaways": [
+      "Cybersecurity stocks like Palo Alto Networks, Fortinet and CrowdStrike surged by 106%\u2011153% after a US government document was published on Dec\u202f2\u202f2026.",
+      "In the following month, the combined value of 15 listed cybersecurity companies increased 24% in just 24 days while the Nasdaq\u202f100 fell 2.5%."
+     ]
+    },
+    {
+     "show": "Ankur Warikoo",
+     "author": "warikoo",
+     "category": "Career",
+     "title": "How Much Money Did We Make in 2026? My Last Income Reveal",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=nzZpubTCXZQ",
+     "takeaways": [
+      "Five months of expenses left at 40",
+      "Our estimated 2026 revenue and profit"
+     ]
+    },
+    {
+     "show": "WTF is (clips)",
+     "author": "Nikhil Kamath Clips",
+     "category": "Business",
+     "title": "Did You Notice UPI Actually Killed Tipping At Restaurants?",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=-I2UcsgH1fU",
+     "takeaways": [
+      "Access the full data and references used in this episode below.",
+      "Please open this alongside the episode while watching."
+     ]
+    },
+    {
+     "show": "Zero1 by Zerodha",
+     "author": "Zero1 by Zerodha",
+     "category": "Money",
+     "title": "5 Financial Checks to Start 2027 Right",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=gdXuAFFRvO4",
+     "takeaways": [
+      "2027 has already started, and all of you would have made big resolutions for this year.",
+      "But big differences come from small changes."
+     ]
+    },
+    {
+     "show": "Groww",
+     "author": "Groww",
+     "category": "Investing",
+     "title": "Easiest Way to Start Trading like a PRO!",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=Y6JlMRpAbO4",
+     "takeaways": [
+      "Want to learn how to start trading in 2027?",
+      "In this complete trading guide for beginners in Hindi, we explain everything you need to know before starting your stock market trading journey."
+     ]
+    },
+    {
+     "show": "Abhijit Chavda",
+     "author": "Abhijit Chavda",
+     "category": "Geopolitics",
+     "title": "#AskAbhijit: Raise Your Standards, episode 6. Your problems, live, one at a time. Free tool below.",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=g9wVvYllgIA",
+     "takeaways": [
+      "I reword every problem before I read it, so that nobody can tell it is yours.",
+      "Send it by Thursday 11:59 PM India time and it goes into this Saturday's episode."
+     ]
+    },
+    {
+     "show": "The Deshbhakt",
+     "author": "The Deshbhakt",
+     "category": "Society",
+     "title": "AI-powered Cyberattacks Being Used To Rob Banks? | How Can You Safeguard Your Money | Akash Banerjee",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=SmEOLSpnWMI",
+     "takeaways": [
+      "A massive cyber heist at Bank of Maharashtra saw over \u20b992 crore being siphoned off through 1,113 transactions - this despite warnings about suspicious IP addresses being shared with banks weeks earlier.",
+      "From Kotak Mahindra to Indian Bank to Punjab & Sind Bank and CSB Bank, a series of cyber incidents has raised serious questions about the security infrastructure of India's banking system."
+     ]
+    },
+    {
+     "show": "The Wire",
+     "author": "The Wire",
+     "category": "Politics",
+     "title": "850 \u0938\u0940\u091f\u094b\u0902 \u092e\u0947\u0902 \u0915\u0948\u0938\u0947 \u091a\u0932\u0947\u0917\u093e \u0938\u0902\u0938\u0926? | Central Hall",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=NBVIrmJ7SSw",
+     "takeaways": [
+      "The conversation explores the proposed expansion of the Lok Sabha to 850 seats, women\u2019s reservation, delimitation, and their potential impact on Indian democracy and the 2029 General Elections.",
+      "The panel examines the BJP\u2019s long-term political strategy, the future of parliamentary democracy, the INDIA Alliance, and the emerging political equations in Uttar Pradesh, Bihar, Maharashtra, and Tamil Nadu."
+     ]
+    },
+    {
+     "show": "ANI Podcast (clips)",
+     "author": "ANI Podcast with Smita Prakash Clips",
+     "category": "Politics",
+     "title": "\u201cIt Was a Wise Decision\u201d: S. Gurumurthy on Linking Delimitation to Women's Reservation",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=J_V_D_jfi_U",
+     "takeaways": [
+      "Gurumurthy on Linking Delimitation to Women's Reservation #ANIPodcast #SmitaPrakash #SGurumurthy #Delimitation #WomensReservation #WomensReservationBill #Parliament #IndianPolitics Tune in here: linktr.ee/podcastwithsmitaprakash"
+     ]
+    },
+    {
+     "show": "The Ranveer Show",
+     "author": "Ranveer Allahbadia",
+     "category": "Philosophy",
+     "title": "SAVE YOUR 2027 - Dark Side Of Indian Finance - New Year Special | Sharan X Ranveer | TRS",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=aqF9K0aCars",
+     "takeaways": [
+      "Send money home with Taptap Send and use promo code BEERBICEPS on your first transfer to receive a bonus (new users only, US/Canada must send $100+).",
+      "The episode covers debt traps, investing in 2027, FDs, mutual funds, and the impact of the RBI rate hike on your money."
+     ]
+    },
+    {
+     "show": "Sadhguru",
+     "author": "Sadhguru",
+     "category": "Philosophy",
+     "title": "Sadhguru and Radhe Buy Groundnuts & Chill at Kadalekai Parishe",
+     "guest": "",
+     "published": "2026-12-26",
+     "link": "https://www.youtube.com/watch?v=KC4d2pc6xS4",
+     "takeaways": [
+      "On World Soil Day, at Basavanagudi\u2019s Kadalekai Parishe, Sadhguru shared childhood memories of eating groundnuts straight from the field and reflected with Radhe on the agricultural roots of this much-loved festival.",
+      "Before the conversation, they took a vibrant stroll through the Parishe, chatting with local vendors, browsing the stalls, and picking up some groundnuts along the way."
+     ]
+    },
     {
      "show": "Drishti IAS",
      "author": "Drishti IAS",
      "category": "Education",
-     "title": "Structure of Government in British India | NCERT | Class 12 History | Chapter 5 | Part 1",
+     "title": "Class 11 NCERT Geography Complete Revision | Marathon Class | One Shot | Drishti IAS",
      "guest": "",
      "published": "2026-12-26",
-     "link": "https://www.youtube.com/watch?v=kG63-0LMgRo",
+     "link": "https://www.youtube.com/watch?v=_oRE0xHLg8A",
      "takeaways": [
-      "The session covers the administrative and governmental structure established by the British in India, the evolution of colonial administration, the role of the British Parliament and the East India Company, and the development of various administrative institutions and systems of governance.",
-      "This lecture will help you understand the nature of British administration in India, the major constitutional and administrative developments, and the institutional framework through which the British governed the country."
+      "In this special Class 11 NCERT Geography Marathon Revision Class, Priyanka Mam takes you through the complete Class 11 NCERT Geography syllabus in one go, making it easier for students to revise all the important concepts in a single session.",
+      "This marathon session is especially useful for students who want to revise the entire Class 11 NCERT Geography syllabus in one place and strengthen their understanding of important geographical concepts."
      ]
     },
     {
@@ -846,46 +1018,8 @@
      "published": "2026-12-25",
      "link": "https://www.youtube.com/watch?v=Lu9BDYBUQrk",
      "takeaways": [
-      "The fastest and most affordable way to upskill yourself in AI.",
-      "The last workshop of the year is happening on 27\u202fDecember\u202f2026."
-     ]
-    },
-    {
-     "show": "ANI Podcast (clips)",
-     "author": "ANI Podcast with Smita Prakash Clips",
-     "category": "Politics",
-     "title": "S. Gurumurthy on Meenakshipuram Conversions & Hindu-Muslim Divide in Tamil Nadu",
-     "guest": "",
-     "published": "2026-12-25",
-     "link": "https://www.youtube.com/watch?v=4BNsN48nPZE",
-     "takeaways": [
-      "Gurumurthy on Meenakshipuram Conversions & Hindu-Muslim Divide in Tamil Nadu #ANIPodcast #SmitaPrakash #SGurumurthy #TamilNadu #Meenakshipuram #Conversions #HinduMuslim #Politics Tune in here: linktr.ee/podcastwithsmitaprakash"
-     ]
-    },
-    {
-     "show": "Figuring Out",
-     "author": "Raj Shamani",
-     "category": "Business",
-     "title": "Train Your Brain to Win: Focus & Confidence | Gio Valiante | FO605",
-     "guest": "",
-     "published": "2026-12-24",
-     "link": "https://www.youtube.com/watch?v=4d8dtl9FwMA",
-     "takeaways": [
-      "Why chasing validation makes us worse at what we do.",
-      "Confidence separates finalists from champions."
-     ]
-    },
-    {
-     "show": "Think School",
-     "author": "Think School",
-     "category": "Business",
-     "title": "If You're in your 20's and Broke, WATCH THIS | 4 Founders on Making Your First \u20b91 Crore!",
-     "guest": "",
-     "published": "2026-12-24",
-     "link": "https://www.youtube.com/watch?v=LarhufNWGIc",
-     "takeaways": [
-      "The safest way to make money is to first become useful to people who already have it.",
-      "The biggest mistake in your 20s isn\u2019t starting with no money; it\u2019s chasing money before you become useful to anyone."
+      "The fastest and most affordable way to upskill yourself in AI is highlighted.",
+      "The last workshop of the year takes place on 27\u202fDecember\u202f2026."
      ]
     },
     {
@@ -902,19 +1036,6 @@
      ]
     },
     {
-     "show": "The Wire",
-     "author": "The Wire",
-     "category": "Politics",
-     "title": "\"Sustainable Development is Crucial in the Face of Climate Change\" | Book Shook",
-     "guest": "",
-     "published": "2026-12-24",
-     "link": "https://www.youtube.com/watch?v=KBEAk2nSGvY",
-     "takeaways": [
-      "His book, which is part memoir and part historical record, takes readers behind the scenes of the negotiations that shaped the global agenda.",
-      "He spoke to The Wire about why sustainable development is crucial in the face of climate change and other uncertainties, and why good governance and involving local communities in decision-making are crucial to ensure such responsible development."
-     ]
-    },
-    {
      "show": "Sid Warrier",
      "author": "Dr Sid Warrier",
      "category": "Health",
@@ -925,71 +1046,6 @@
      "takeaways": [
       "Siddharth Warrier shares 6 lessons from his first HYROX race on patience, discomfort, heart rate, resilience, preparation and rest, and the brain science behind them.",
       "You can use them whether or not you ever plan to race."
-     ]
-    },
-    {
-     "show": "Ankur Warikoo",
-     "author": "warikoo",
-     "category": "Career",
-     "title": "How I\u2019d Invest My Salary in 2027 at \u20b930K, \u20b975K and \u20b91.5 Lakh a Month",
-     "guest": "",
-     "published": "2026-12-23",
-     "link": "https://www.youtube.com/watch?v=_y__ffMeWO0",
-     "takeaways": [
-      "Why the date you need your money matters",
-      "How to split \u20b93,000 between equity and gold or REITs"
-     ]
-    },
-    {
-     "show": "Groww",
-     "author": "Groww",
-     "category": "Investing",
-     "title": "5 High Growth Undervalued Indian Stocks to Research for 2027",
-     "guest": "",
-     "published": "2026-12-23",
-     "link": "https://www.youtube.com/watch?v=tyvuoE5fdJo",
-     "takeaways": [
-      "Can a company deliver strong earnings growth, generate healthy cash flows and still trade at a relatively low valuation?",
-      "In this video, we analyse five Indian stocks worth researching for 2027, focusing on businesses where valuation, growth potential and financial strength could create interesting opportunities."
-     ]
-    },
-    {
-     "show": "The Deshbhakt",
-     "author": "The Deshbhakt",
-     "category": "Society",
-     "title": "Who Created Maharashtra\u2019s Drought Crisis? | Did Politicians Leave Farmers To Die? | Akash Banerjee",
-     "guest": "",
-     "published": "2026-12-23",
-     "link": "https://www.youtube.com/watch?v=MwhNe_X8kes",
-     "takeaways": [
-      "Maharashtra\u2019s farmers have been in crisis even before the ongoing drought took hold.",
-      "Thousands of families were already struggling with debt, failed crops and the absence of reliable irrigation."
-     ]
-    },
-    {
-     "show": "Sadhguru",
-     "author": "Sadhguru",
-     "category": "Philosophy",
-     "title": "Sadhguru 360 - Ep #9: From Darkness To Light | 4K UHD",
-     "guest": "",
-     "published": "2026-12-23",
-     "link": "https://www.youtube.com/watch?v=jdc5FI4ezpk",
-     "takeaways": [
-      "Sadhguru offers simple practices to cultivate stability, balance, and vibrancy during Margazhi.",
-      "He explores why Christmas is celebrated on 25\u202fDecember and its connection to the return of sunlight."
-     ]
-    },
-    {
-     "show": "WTF is (clips)",
-     "author": "Nikhil Kamath Clips",
-     "category": "Business",
-     "title": "How To Build A New City In India | Nikhil Kamath x Balaji Srinivasan",
-     "guest": "",
-     "published": "2026-12-22",
-     "link": "https://www.youtube.com/watch?v=3kRpeNlodEc",
-     "takeaways": [
-      "Access the full data and references used in this episode below.",
-      "Please open this alongside the episode while watching."
      ]
     },
     {
@@ -1017,50 +1073,11 @@
       "How do I think the next year is going to be for investing - where should you invest and where should you avoid?",
       "I discuss it all in detail in this video."
      ]
-    },
-    {
-     "show": "Abhijit Chavda",
-     "author": "Abhijit Chavda",
-     "category": "Geopolitics",
-     "title": "#AskAbhijit 389: Trade Deals, IPL, AI, Khmer Rouge, Yeltsin, Gamma Rays, Rome, Ottomans, Berlin Wall",
-     "guest": "",
-     "published": "2026-12-20",
-     "link": "https://www.youtube.com/watch?v=DTRiFFouL_E",
-     "takeaways": [
-      "Episode 389 of the #AskAbhijit show: Ask me your best questions in the comments, and I shall answer them.",
-      "Dark Stars to Black Holes: The 250-Year Journey from Impossible Idea to Nobel Prize (The Black Hole Chronicles Book 1) 2."
-     ]
-    },
-    {
-     "show": "Zero1 by Zerodha",
-     "author": "Zero1 by Zerodha",
-     "category": "Money",
-     "title": "EP5: One market crash can ruin your retirement",
-     "guest": "",
-     "published": "2026-12-19",
-     "link": "https://www.youtube.com/watch?v=7CFhxT6ybjI",
-     "takeaways": [
-      "If you've watched till here, congratulations!",
-      "You've just completed the final episode of our Investing for Beginners series."
-     ]
-    },
-    {
-     "show": "Pranjal Kamra",
-     "author": "Pranjal Kamra",
-     "category": "Investing",
-     "title": "Best Health Insurance Plans 2027",
-     "guest": "",
-     "published": "2026-12-18",
-     "link": "https://www.youtube.com/watch?v=eNVOUY9iMBE",
-     "takeaways": [
-      "In this video, Finology breaks down its 2027 research methodology and reveals its top 3 health insurance picks.",
-      "You\u2019ll get a transparent two-stage filter: first narrowing 32 Indian insurers down to 5 using multi-year CSR (FY23\u2013FY26, excluding newer players without enough track record), complaints per 10,000 claims, ICR (FY23\u2013FY25), IRDAI-above-floor solvency, and a 10,000+ cashless hospital network, then auditing policy mechanics (restrictions, waiting periods, restoration, add-ons, and long-term affordability) to match picks for families, chronic-care needs, and digital-first buyers."
-     ]
     }
    ],
    "shows": 20,
    "source": "each channel's public Atom feed",
-   "built_on": "2026-12-26",
+   "built_on": "2026-12-27",
    "age_days": 0.0,
    "is_fallback": false
   },
@@ -1068,11 +1085,30 @@
    {
     "source": "Livemint",
     "cat": "money",
-    "title": "Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule",
-    "link": "https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html",
-    "summary": "Bank holiday today: Banks across India are closed on 26 December for the fourth Saturday, followed by the Sunday weekly holiday on 27 December. Branches will reopen on 28 December (Monday), ending the three-day closure that began with Christmas on 25 December.",
+    "title": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
+    "link": "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html",
+    "summary": "An RBI study finds customers still face refund delays, recovery calls and incorrect credit records even after repaying loans or closing accounts.",
     "date": "Dec 26, 2026",
-    "_sort": "2026-12-26T01:31:28+00:00"
+    "_sort": "2026-12-26T15:38:59+00:00",
+    "smart": {
+     "what_happened": [
+      "The RBI study found that customers continue to receive recovery calls after fully repaying loans or closing accounts.",
+      "It identified five banking failures, including refund delays, recovery calls and incorrect credit records."
+     ],
+     "why_it_matters": "The findings highlight systemic issues in banks' post\u2011loan processes that can erode consumer confidence, affect credit scores and expose institutions to regulatory scrutiny, potentially leading to stricter oversight and remediation requirements.",
+     "what_to_watch": "Monitor the RBI's next circular on enforcement actions related to the identified banking failures, expected within the next quarter.",
+     "headline": "RBI study finds loan refunds delayed and recovery calls persist",
+     "read_seconds": 20
+    }
+   },
+   {
+    "source": "Economic Times",
+    "cat": "money",
+    "title": "Financial changes from January  2027: New banking rules, SMS alerts, compensation for digital fraud, credit card charges, tax changes and mo",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/financial-changes-from-january-2027-new-banking-rules-sms-alerts-compensation-for-digital-fraud-credit-card-charges-tax-changes-and-more/articleshow/137054098.cms",
+    "summary": "From January 2027, customers will see banking changes involving alerts, compensation and fees. RBI rules will set tighter standards for lenders and agents selling products or recovering loans. Eligible victims of qualifying banking fraud may recover 85% of losses, capped at Rs 25,000. Axis Bank will alter rewards and A",
+    "date": "Dec 26, 2026",
+    "_sort": "2026-12-26T11:02:24+00:00"
    },
    {
     "source": "ET Opinion",
@@ -1084,32 +1120,13 @@
     "_sort": "2026-12-25T17:35:49+00:00",
     "smart": {
      "what_happened": [
-      "Each exchange should maintain a minimum number of strikes close to the market price",
-      "Too many strikes scatter liquidity, while wider, round strikes gather liquidity and tighten spreads, as noted for the Sensex"
+      "The article argues that each exchange should maintain a minimum number of option strikes close to the underlying market price.",
+      "It notes that narrow strikes enable precise hedging, while too many strikes disperse liquidity and widen spreads."
      ],
-     "why_it_matters": "Keeping a limited set of near\u2011the\u2011money strikes allows investors to express precise protection or view levels without resorting to broader strikes, which can dilute liquidity and widen bid\u2011ask spreads, thereby affecting the efficiency and cost of options trading.",
-     "what_to_watch": "Any regulatory or exchange proposals that define the required minimum number of near\u2011market strikes",
-     "headline": "Exchanges urged to keep minimum near\u2011market option strikes",
+     "why_it_matters": "Keeping a limited set of strikes near the market price can concentrate order flow, improving liquidity depth and tightening bid\u2011ask spreads. This benefits market participants by reducing transaction costs for hedging and speculative strategies, and it may enhance price discovery in heavily traded indices such as the Sensex.",
+     "what_to_watch": "Watch for any regulatory or exchange announcements specifying a required minimum number of near\u2011the\u2011money strikes for listed options.",
+     "headline": "Exchanges urged to keep limited strikes near market price",
      "read_seconds": 26
-    }
-   },
-   {
-    "source": "Livemint Opinion",
-    "cat": "money",
-    "title": "Mint Quick Edit | The capital market regulator's demat account inactivity proposal will add to investment friction",
-    "link": "https://www.livemint.com/opinion/quick-edit/mint-quick-edit-capital-market-regulator-sebi-demat-inactive-account-long-term-investment-kyc-norms-rule-11798118775295.html",
-    "summary": "The Securities and Exchange Board of India's plan to label demat accounts inactive after 24 months of no transactions seems inspired by the central bank's freezing of bank accounts. But the two account types are different. The capital markets regulator should find other ways of checking fraud.",
-    "date": "Dec 25, 2026",
-    "_sort": "2026-12-25T01:30:16+00:00",
-    "smart": {
-     "what_happened": [
-      "The Securities and Exchange Board of India proposes to mark demat accounts as inactive after 24 months of no transactions.",
-      "The proposal is compared to the RBI\u2019s bank\u2011account freezing policy, prompting calls for alternative fraud\u2011prevention methods."
-     ],
-     "why_it_matters": "Labeling demat accounts inactive could create additional friction for investors who hold dormant securities, potentially delaying transactions and increasing compliance costs. It also signals a regulatory shift toward tighter monitoring of account activity, which may affect market liquidity and investor confidence.",
-     "what_to_watch": "The release of SEBI\u2019s final guidelines or official notification on the inactivity rule, including the effective date.",
-     "headline": "SEBI plans to label demat accounts inactive after 24 months",
-     "read_seconds": 24
     }
    },
    {
@@ -1137,7 +1154,17 @@
     "link": "https://peterattiamd.com/magnesium/",
     "summary": "\u201cThe more deficient you are in magnesium, the more you will be helped by supplementing magnesium.\u201d \u2014Peter Attia\nThe post Magnesium: risks of deficiency, how to correct it, supplement options, potential cognitive and sleep benefits, and more (AMA #54 rebroadcast) appeared first on Peter Attia MD.",
     "date": "Dec 21, 2026",
-    "_sort": "2026-12-21T05:15:00+00:00"
+    "_sort": "2026-12-21T05:15:00+00:00",
+    "smart": {
+     "what_happened": [
+      "The AMA rebroadcast covered risks of magnesium deficiency and ways to correct it.",
+      "It also addressed supplement options and potential cognitive and sleep benefits."
+     ],
+     "why_it_matters": "Understanding magnesium deficiency and its correction is important because low magnesium levels are linked to various health issues, and supplementation may improve cognitive function and sleep quality, which are relevant concerns for many readers.",
+     "what_to_watch": "Watch for future Peter Attia blog posts that reference new research on magnesium supplementation.",
+     "headline": "Peter Attia AMA discusses magnesium deficiency risks and supplementation",
+     "read_seconds": 24
+    }
    },
    {
     "source": "Scott Young",
@@ -1169,43 +1196,48 @@
   ],
   "lichess_games": [
    {
-    "id": "XwevRYDL",
-    "url": "https://lichess.org/XwevRYDL",
+    "id": "pqdmQ3tf",
+    "url": "https://lichess.org/pqdmQ3tf",
     "result": "Win",
     "icon": "\u2705",
     "cls": "win",
-    "my_side": "White",
-    "my_rating": 1513,
-    "opp_rating": 1525,
-    "opponent": "Sergey_Africa",
-    "me_diff": 6,
-    "opp_diff": -5,
-    "opening": "Caro-Kann Defense",
-    "eco": "B12",
-    "moves": 50,
-    "termination": "Resignation",
+    "my_side": "Black",
+    "my_rating": 1519,
+    "opp_rating": 1608,
+    "opponent": "SHT333",
+    "me_diff": 7,
+    "opp_diff": -8,
+    "opening": "Philidor Defense",
+    "eco": "C41",
+    "moves": 62,
+    "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "",
+    "analysis": "Focus on early piece activity: develop knights to f6/e5 before moving the queen; aim for \u22642\u202f% pawn\u2011structure errors in the first 10 moves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
     "best_move": {},
     "key_facts": [
-     "Accuracy 53% vs their 54%",
-     "Average centipawn loss 77",
-     "7 inaccuracies \u00b7 1 mistake \u00b7 6 blunders",
-     "Rating gap +12 (1513 vs 1525)",
-     "Endgame from move 25",
-     "50 moves \u00b7 Blitz"
+     "Rating gap +89 (1519 vs 1608)",
+     "Endgame from move 38",
+     "62 moves \u00b7 Blitz"
     ],
-    "standout": "A genuine comeback: the engine had you 6.0 pawns down at the low point and you still won.",
-    "game_strength": 1400,
-    "est_fide": 1113,
-    "accuracy": 53,
-    "acpl": 77,
-    "analysed": true,
+    "standout": "Finished by checkmate on move 62 \u2014 you converted rather than letting it drift.",
+    "game_strength": null,
+    "est_fide": 1119,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false,
     "_mode": "full",
     "_trend": [
+     {
+      "day": "12/26",
+      "wins": 4,
+      "losses": 3,
+      "draws": 0,
+      "total": 7,
+      "pct": 57
+     },
      {
       "day": "12/25",
       "wins": 1,
@@ -1253,41 +1285,109 @@
       "draws": 0,
       "total": 4,
       "pct": 25
-     },
-     {
-      "day": "12/18",
-      "wins": 1,
-      "losses": 4,
-      "draws": 0,
-      "total": 5,
-      "pct": 20
      }
     ],
     "_yest_counts": {
      "blitz": {
-      "win": 1,
-      "loss": 0,
+      "win": 4,
+      "loss": 3,
       "draw": 0,
       "rp": {
-       "before": 1513,
-       "after": 1519
+       "before": 1519,
+       "after": 1527
       }
      }
     },
-    "_session_date": "2026-12-25",
+    "_session_date": "2026-12-26",
     "_is_yesterday": true
+   },
+   {
+    "id": "gnbN1azQ",
+    "url": "https://lichess.org/gnbN1azQ",
+    "result": "Loss",
+    "icon": "\u274c",
+    "cls": "loss",
+    "my_side": "Black",
+    "my_rating": 1525,
+    "opp_rating": 1479,
+    "opponent": "sbbf",
+    "me_diff": -6,
+    "opp_diff": 6,
+    "opening": "Vienna Game",
+    "eco": "C25",
+    "moves": 39,
+    "termination": "Resignation",
+    "speed": "Blitz",
+    "analysis": "Focus on early central control: after 1.e4 e5 2.Nc3, play 2\u2026Nf6 (instead of 2\u2026Nc6) to challenge White\u2019s center and avoid the passive Vienna Gambit lines that led to your losing position.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": false,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap -46 (1525 vs 1479)",
+     "Endgame from move 24",
+     "39 moves \u00b7 Blitz"
+    ],
+    "standout": "",
+    "game_strength": null,
+    "est_fide": 1125,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
+   },
+   {
+    "id": "WJ5Swd06",
+    "url": "https://lichess.org/WJ5Swd06",
+    "result": "Win",
+    "icon": "\u2705",
+    "cls": "win",
+    "my_side": "Black",
+    "my_rating": 1519,
+    "opp_rating": 1558,
+    "opponent": "Nicky027",
+    "me_diff": 6,
+    "opp_diff": -7,
+    "opening": "Philidor Defense",
+    "eco": "C41",
+    "moves": 63,
+    "termination": "Checkmate",
+    "speed": "Blitz",
+    "analysis": "Focus on reducing unnecessary pawn moves: after 1.e4 e5 2.Nf3 d6, develop knights before pushing ...c5 or ...f5; aim for piece activity, not extra pawn pushes. This will cut average centipawn loss by ~30\u202fcp and boost accuracy above 85\u202f%.",
+    "is_upset": false,
+    "is_collapse": false,
+    "is_long": true,
+    "best_move": {},
+    "key_facts": [
+     "Rating gap +39 (1519 vs 1558)",
+     "Endgame from move 23",
+     "63 moves \u00b7 Blitz"
+    ],
+    "standout": "Finished by checkmate on move 63 \u2014 you converted rather than letting it drift.",
+    "game_strength": null,
+    "est_fide": 1119,
+    "accuracy": null,
+    "acpl": null,
+    "analysed": false
    }
   ],
   "lichess_summary": {
    "mode": "full",
-   "total": 1,
-   "wins": 1,
-   "losses": 0,
+   "total": 3,
+   "wins": 2,
+   "losses": 1,
    "draws": 0,
-   "pct": 100,
+   "pct": 67,
    "icon": "\u2705",
-   "score": "1/1",
+   "score": "2/3",
    "trend": [
+    {
+     "day": "12/26",
+     "wins": 4,
+     "losses": 3,
+     "draws": 0,
+     "total": 7,
+     "pct": 57
+    },
     {
      "day": "12/25",
      "wins": 1,
@@ -1335,33 +1435,25 @@
      "draws": 0,
      "total": 4,
      "pct": 25
-    },
-    {
-     "day": "12/18",
-     "wins": 1,
-     "losses": 4,
-     "draws": 0,
-     "total": 5,
-     "pct": 20
     }
    ],
-   "weak_op": "",
-   "best_op": "",
+   "weak_op": "C41 Philidor Defense (2/2 = 100% WR)",
+   "best_op": "C41 Philidor Defense (2/2 = 100% WR)",
    "upsets": 0,
    "collapses": 0,
-   "long_games": 1,
-   "session_summary": "",
-   "session_date": "2026-12-25",
+   "long_games": 2,
+   "session_summary": "Your 67\u202f% win rate masks a dangerous over\u2011reliance on the Philidor: you only ever win when you force the opponent into the exact lines you\u2019ve memorized, and any deviation will explode your position. Stop treating the Philidor as a \u201cbest opening\u201d and replace it with a flexible, theory\u2011light system (e.g., the London System or a solid King\u2019s Indian setup) that forces the opponent to solve problems instead of you. Immediately study the most common Philidor refutations, build a repertoire of at least two alternative first moves, and practice them in rapid games before returning to the main line.",
+   "session_date": "2026-12-26",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
-   "pid": "uy83z",
-   "rating": 1760,
-   "level": "\ud83d\udfe1 at level",
-   "themes": "Exposed King \u00b7 Middlegame \u00b7 Long",
-   "tip": "Three-move combination. The first move must be forcing.",
-   "url": "https://lichess.org/training/uy83z"
+   "pid": "SzQDy",
+   "rating": 2078,
+   "level": "\ud83d\udd34 stretch",
+   "themes": "Middlegame \u00b7 Discovered Check \u00b7 Attraction",
+   "tip": "Lure the king or a key piece onto a bad square with a sacrifice.",
+   "url": "https://lichess.org/training/SzQDy"
   }
  }
 }
