@@ -1,5 +1,5 @@
 {
- "build_id": "20261227T090247",
+ "build_id": "20261227T091058",
  "date": "2026-12-27",
  "date_str": "Sunday, December 27 2026",
  "picks": [
@@ -413,100 +413,100 @@
  "ipos": {
   "count": 3,
   "months": 12,
-  "built_on": "2026-12-20",
+  "built_on": "2026-12-27",
   "summary": {
    "count": 3,
    "up": 1,
    "down": 2,
    "up_pct": 33.3,
-   "median_pct": -9.1
+   "median_pct": -10.0
   },
   "rows": [
    {
-    "sym": "ICICIAMC",
-    "months_listed": 12.0,
-    "first_close": 2585.9,
-    "last_close": 2897.1,
-    "since_listing_pct": 12.0,
-    "high": 3538.5,
-    "low": 2585.9,
-    "from_high_pct": -18.1,
+    "sym": "MAHSCOOTER",
+    "months_listed": 0.9,
+    "first_close": 12643.0,
+    "last_close": 12777.0,
+    "since_listing_pct": 1.1,
+    "high": 12833.0,
+    "low": 12643.0,
+    "from_high_pct": -0.4,
     "below_first_ever": false,
-    "sessions": 246,
-    "listed_on": "2025-12-19"
+    "sessions": 5,
+    "listed_on": "2026-11-30"
    },
    {
     "sym": "ICICIPRULI",
-    "months_listed": 5.1,
+    "months_listed": 5.3,
     "first_close": 497.15,
-    "last_close": 451.9,
-    "since_listing_pct": -9.1,
+    "last_close": 447.25,
+    "since_listing_pct": -10.0,
     "high": 522.35,
     "low": 407.0,
-    "from_high_pct": -13.5,
+    "from_high_pct": -14.4,
     "below_first_ever": true,
-    "sessions": 106,
+    "sessions": 110,
     "listed_on": "2026-07-17"
    },
    {
     "sym": "HEG",
-    "months_listed": 5.1,
+    "months_listed": 5.3,
     "first_close": 587.35,
-    "last_close": 362.1,
-    "since_listing_pct": -38.4,
+    "last_close": 323.25,
+    "since_listing_pct": -45.0,
     "high": 739.25,
     "low": 198.78,
-    "from_high_pct": -51.0,
+    "from_high_pct": -56.3,
     "below_first_ever": true,
-    "sessions": 106,
+    "sessions": 110,
     "listed_on": "2026-07-17"
    }
   ],
   "worst": [
    {
     "sym": "HEG",
-    "months_listed": 5.1,
+    "months_listed": 5.3,
     "first_close": 587.35,
-    "last_close": 362.1,
-    "since_listing_pct": -38.4,
+    "last_close": 323.25,
+    "since_listing_pct": -45.0,
     "high": 739.25,
     "low": 198.78,
-    "from_high_pct": -51.0,
+    "from_high_pct": -56.3,
     "below_first_ever": true,
-    "sessions": 106,
+    "sessions": 110,
     "listed_on": "2026-07-17"
    },
    {
     "sym": "ICICIPRULI",
-    "months_listed": 5.1,
+    "months_listed": 5.3,
     "first_close": 497.15,
-    "last_close": 451.9,
-    "since_listing_pct": -9.1,
+    "last_close": 447.25,
+    "since_listing_pct": -10.0,
     "high": 522.35,
     "low": 407.0,
-    "from_high_pct": -13.5,
+    "from_high_pct": -14.4,
     "below_first_ever": true,
-    "sessions": 106,
+    "sessions": 110,
     "listed_on": "2026-07-17"
    },
    {
-    "sym": "ICICIAMC",
-    "months_listed": 12.0,
-    "first_close": 2585.9,
-    "last_close": 2897.1,
-    "since_listing_pct": 12.0,
-    "high": 3538.5,
-    "low": 2585.9,
-    "from_high_pct": -18.1,
+    "sym": "MAHSCOOTER",
+    "months_listed": 0.9,
+    "first_close": 12643.0,
+    "last_close": 12777.0,
+    "since_listing_pct": 1.1,
+    "high": 12833.0,
+    "low": 12643.0,
+    "from_high_pct": -0.4,
     "below_first_ever": false,
-    "sessions": 246,
-    "listed_on": "2025-12-19"
+    "sessions": 5,
+    "listed_on": "2026-11-30"
    }
   ]
  },
  "data_health": {
   "worst": "STALE",
-  "current": 8,
+  "current": 9,
   "total": 12,
   "degraded": [
    {
@@ -517,12 +517,6 @@
    },
    {
     "dataset": "Fund screen",
-    "status": "STALE",
-    "age": "7 days old",
-    "note": "older than its weekly refresh"
-   },
-   {
-    "dataset": "New listings",
     "status": "STALE",
     "age": "7 days old",
     "note": "older than its weekly refresh"
@@ -1092,12 +1086,12 @@
     "_sort": "2026-12-26T15:38:59+00:00",
     "smart": {
      "what_happened": [
-      "The RBI study found that customers continue to receive recovery calls after fully repaying loans or closing accounts.",
-      "It identified five banking failures, including refund delays, recovery calls and incorrect credit records."
+      "The RBI study found that customers still receive recovery calls after repaying loans or closing accounts.",
+      "It identified five banking failures that lead to refund delays, recovery calls and incorrect credit records."
      ],
-     "why_it_matters": "The findings highlight systemic issues in banks' post\u2011loan processes that can erode consumer confidence, affect credit scores and expose institutions to regulatory scrutiny, potentially leading to stricter oversight and remediation requirements.",
-     "what_to_watch": "Monitor the RBI's next circular on enforcement actions related to the identified banking failures, expected within the next quarter.",
-     "headline": "RBI study finds loan refunds delayed and recovery calls persist",
+     "why_it_matters": "The findings highlight systemic issues in loan settlement and credit reporting that can affect borrowers' cash flow and credit scores, potentially increasing regulatory scrutiny and prompting banks to improve their post\u2011repayment processes.",
+     "what_to_watch": "Monitor the RBI's next communication for any new guidelines or enforcement actions related to the five failures identified in the study.",
+     "headline": "RBI study finds five banking failures causing refund delays",
      "read_seconds": 20
     }
    },
@@ -1108,7 +1102,17 @@
     "link": "https://economictimes.indiatimes.com/wealth/invest/financial-changes-from-january-2027-new-banking-rules-sms-alerts-compensation-for-digital-fraud-credit-card-charges-tax-changes-and-more/articleshow/137054098.cms",
     "summary": "From January 2027, customers will see banking changes involving alerts, compensation and fees. RBI rules will set tighter standards for lenders and agents selling products or recovering loans. Eligible victims of qualifying banking fraud may recover 85% of losses, capped at Rs 25,000. Axis Bank will alter rewards and A",
     "date": "Dec 26, 2026",
-    "_sort": "2026-12-26T11:02:24+00:00"
+    "_sort": "2026-12-26T11:02:24+00:00",
+    "smart": {
+     "what_happened": [
+      "From January 2027 RBI will enforce tighter standards for lenders, agents and loan recovery practices.",
+      "Eligible victims of qualifying banking fraud can recover up to 85% of losses, capped at Rs 25,000."
+     ],
+     "why_it_matters": "The tighter regulatory standards aim to improve consumer protection and reduce abusive lending practices, while the compensation scheme provides a safety net for fraud victims, potentially lowering the financial impact of digital scams and influencing banks' risk management and customer service processes.",
+     "what_to_watch": "Monitor the RBI's official notification release date and subsequent compliance timelines announced by major banks such as Axis Bank.",
+     "headline": "RBI introduces new banking rules and fraud compensation effective Jan 2027",
+     "read_seconds": 26
+    }
    },
    {
     "source": "ET Opinion",
@@ -1117,17 +1121,7 @@
     "link": "https://economictimes.indiatimes.com/opinion/et-commentary/options-trading-each-exchange-should-maintain-a-minimum-number-of-strikes-near-the-market-price/articleshow/137046827.cms",
     "summary": "Narrow strikes allow precise views. A fund seeking protection at a given level can buy a strike close to that level, not the nearest wide one. Wider, round strikes gather liquidity, leading to deeper order books and tighter bid-ask spreads. Too many strikes scatter liquidity. Even in the Sensex, strikes in multiples of",
     "date": "Dec 25, 2026",
-    "_sort": "2026-12-25T17:35:49+00:00",
-    "smart": {
-     "what_happened": [
-      "The article argues that each exchange should maintain a minimum number of option strikes close to the underlying market price.",
-      "It notes that narrow strikes enable precise hedging, while too many strikes disperse liquidity and widen spreads."
-     ],
-     "why_it_matters": "Keeping a limited set of strikes near the market price can concentrate order flow, improving liquidity depth and tightening bid\u2011ask spreads. This benefits market participants by reducing transaction costs for hedging and speculative strategies, and it may enhance price discovery in heavily traded indices such as the Sensex.",
-     "what_to_watch": "Watch for any regulatory or exchange announcements specifying a required minimum number of near\u2011the\u2011money strikes for listed options.",
-     "headline": "Exchanges urged to keep limited strikes near market price",
-     "read_seconds": 26
-    }
+    "_sort": "2026-12-25T17:35:49+00:00"
    },
    {
     "source": "Aeon",
@@ -1136,7 +1130,17 @@
     "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
     "summary": "Everybody weighs up risks, whether trivial or life-changing. Here\u2019s a radically better way to understand what risk is- by Duncan PritchardRead on Aeon",
     "date": "Dec 24, 2026",
-    "_sort": "2026-12-24T11:00:00+00:00"
+    "_sort": "2026-12-24T11:00:00+00:00",
+    "smart": {
+     "what_happened": [
+      "The article explores a radically better way to understand what risk is.",
+      "It distinguishes between trivial risks and life\u2011changing risks."
+     ],
+     "why_it_matters": "Understanding risk more precisely helps individuals and organizations make clearer decisions about safety, investment, and policy, potentially reducing costly misjudgments that arise from vague or overly broad definitions of risk.",
+     "what_to_watch": "Future publications by Duncan Pritchard or Aeon that expand on the non\u2011foolish risk framework.",
+     "headline": "Duncan Pritchard explains concept of non-foolish risk",
+     "read_seconds": 20
+    }
    },
    {
     "source": "NYT Well",
@@ -1157,11 +1161,11 @@
     "_sort": "2026-12-21T05:15:00+00:00",
     "smart": {
      "what_happened": [
-      "The AMA rebroadcast covered risks of magnesium deficiency and ways to correct it.",
-      "It also addressed supplement options and potential cognitive and sleep benefits."
+      "The AMA #54 was rebroadcast covering magnesium deficiency risks and how to correct them.",
+      "It also examined supplement options and potential cognitive and sleep benefits, noting that greater deficiency leads to greater benefit from supplementation."
      ],
-     "why_it_matters": "Understanding magnesium deficiency and its correction is important because low magnesium levels are linked to various health issues, and supplementation may improve cognitive function and sleep quality, which are relevant concerns for many readers.",
-     "what_to_watch": "Watch for future Peter Attia blog posts that reference new research on magnesium supplementation.",
+     "why_it_matters": "Magnesium plays a critical role in many physiological processes, and deficiency can affect cardiovascular health, muscle function, cognition, and sleep. Understanding the risks and effective ways to correct deficiency helps clinicians and individuals make informed decisions about supplementation and dietary intake, potentially improving overall health outcomes.",
+     "what_to_watch": "The Peter Attia MD website for the full AMA #54 rebroadcast and any related follow\u2011up materials.",
      "headline": "Peter Attia AMA discusses magnesium deficiency risks and supplementation",
      "read_seconds": 24
     }
@@ -1212,7 +1216,7 @@
     "moves": 62,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on early piece activity: develop knights to f6/e5 before moving the queen; aim for \u22642\u202f% pawn\u2011structure errors in the first 10 moves.",
+    "analysis": "Focus on early piece activity: develop knights before moving the queen; aim to castle by move\u202f9 to reduce unnecessary queen shuffles.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1318,7 +1322,7 @@
     "moves": 39,
     "termination": "Resignation",
     "speed": "Blitz",
-    "analysis": "Focus on early central control: after 1.e4 e5 2.Nc3, play 2\u2026Nf6 (instead of 2\u2026Nc6) to challenge White\u2019s center and avoid the passive Vienna Gambit lines that led to your losing position.",
+    "analysis": "Focus on early king safety: after 1.e4 e5 2.Nc3 Nf6, avoid 3.g3; instead play 3...Nc6, develop, and castle by move\u202f8 to prevent the decisive attack that cost you the game.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": false,
@@ -1352,7 +1356,7 @@
     "moves": 63,
     "termination": "Checkmate",
     "speed": "Blitz",
-    "analysis": "Focus on reducing unnecessary pawn moves: after 1.e4 e5 2.Nf3 d6, develop knights before pushing ...c5 or ...f5; aim for piece activity, not extra pawn pushes. This will cut average centipawn loss by ~30\u202fcp and boost accuracy above 85\u202f%.",
+    "analysis": "Focus on early piece coordination: develop knights before moving the queen; your queen sorties (moves\u202f9\u201112) cost ~2\u202fseconds per move and allowed Nicky027 to seize central space. Streamline to Nf6\u2011Bd6\u20110\u20110 within 6 moves.",
     "is_upset": false,
     "is_collapse": false,
     "is_long": true,
@@ -1442,14 +1446,14 @@
    "upsets": 0,
    "collapses": 0,
    "long_games": 2,
-   "session_summary": "Your 67\u202f% win rate masks a dangerous over\u2011reliance on the Philidor: you only ever win when you force the opponent into the exact lines you\u2019ve memorized, and any deviation will explode your position. Stop treating the Philidor as a \u201cbest opening\u201d and replace it with a flexible, theory\u2011light system (e.g., the London System or a solid King\u2019s Indian setup) that forces the opponent to solve problems instead of you. Immediately study the most common Philidor refutations, build a repertoire of at least two alternative first moves, and practice them in rapid games before returning to the main line.",
+   "session_summary": "Your Philidor is a hollow shell\u2014winning two games by luck, not by grasping the critical ...d5 break or the central pawn tension that should crush an unprepared opponent. Stop treating the opening as a gimmick and drill the key ideas: immediate ...exd4, rapid development with ...Bg4 and ...Nd7\u2011f8\u2011e6, and force a decisive pawn\u2011storm on the queenside before White can consolidate. Until you can consistently convert the Philidor into a weapon that wins on principle, drop it entirely and replace it with a sound, theory\u2011tested system like the Classical French or the Caro\u2011Kann, where you can actually earn your 67% win rate.",
    "session_date": "2026-12-26",
    "is_yesterday": true,
    "token_missing": false
   },
   "lichess_puzzle": {
    "pid": "SzQDy",
-   "rating": 2078,
+   "rating": 2096,
    "level": "\ud83d\udd34 stretch",
    "themes": "Middlegame \u00b7 Discovered Check \u00b7 Attraction",
    "tip": "Lure the king or a key piece onto a bad square with a sacrifice.",
