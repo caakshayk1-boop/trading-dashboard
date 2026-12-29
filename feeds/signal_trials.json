@@ -1,9 +1,9 @@
 {
   "schema": "signal-trials/1",
   "status": "deferred",
-  "session_date": "2026-12-28",
-  "published_at": "2026-12-29T06:43:28.772661+05:30",
-  "operational_run_at": "2026-12-29T06:43:28.772661+05:30",
+  "session_date": "2026-12-29",
+  "published_at": "2026-12-30T02:30:54.235513+05:30",
+  "operational_run_at": "2026-12-30T02:30:54.235513+05:30",
   "market_data_date": null,
   "engines": {
     "pulse": {
@@ -12,6 +12,9 @@
       "plans": [],
       "journal": [],
       "diagnostics": [
+        {
+          "code": "calendar_unverified"
+        },
         {
           "code": "outside_forward_publication_window"
         },
@@ -41,6 +44,9 @@
       "plans": [],
       "journal": [],
       "diagnostics": [
+        {
+          "code": "calendar_unverified"
+        },
         {
           "code": "dated_cost_assumptions_missing"
         },
