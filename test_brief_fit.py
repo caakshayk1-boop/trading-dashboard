@@ -98,15 +98,14 @@ def _():
     assert "ESSENTIAL" in out and "DETAIL" in out
 
 
-@check("careers reports the counts in every slot, rows or no rows")
+@check("the brief carries no careers section")
 def _():
-    # The counts ARE the answer to "what happened to new and existing roles".
-    # Rows are a nice-to-have; losing them is fine, losing the answer is not.
+    # 2026-12-11: the job search moved to a private repository. This brief is
+    # also published to data/daily_brief.json in this public repo, so a
+    # careers section here would make the search public again.
     for slot in ("morning", "evening"):
         b = D.build_section_brief(slot)
-        assert "CAREERS" in b, f"{slot} lost the careers section entirely"
-        assert ("NEW today" in b), f"{slot} careers lost its new-roles count"
-        assert "Standing pipeline" in b, f"{slot} careers lost the live count"
+        assert "CAREERS" not in b, f"{slot} brief still has a careers section"
 
 
 # ── Every link goes to alpha ──────────────────────────────────────────────
