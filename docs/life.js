@@ -1,9 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════════════
-   life.js — the fifteen sections of life.askakshay.com.
+   life.js — the fourteen sections of life.askakshay.com.
 
    Same machinery as news.askakshay.com (v2-core.js), same design system,
    different subject. Everything here reads /today.json's `desk` block, which
-   the daily build already writes, plus /jobs.json for the careers board.
+   the daily build already writes. The careers board was removed on
+   2026-12-29 when the job feed moved to a private repo.
 
    The desk block is twenty keys of prepared content — chess, wisdom, book,
    way, quote, lesson, case, fpna, cfo, money_hack, dubai, daughter,
@@ -63,69 +64,6 @@ function prose(host, items, opts) {
 function readFilter() {
   return { label: "Read", accent: true, options: [{ label: "Short", value: "short" }, { label: "Full", value: "full" }] };
 }
-
-// ══════════════════════════════════════════════════════════════════════
-// 01 · FINANCE CAREERS
-// ══════════════════════════════════════════════════════════════════════
-section({
-  id: "careers", nav: "Careers", title: "Finance Careers", highlight: true,
-  needs: [],
-  lede: "Senior FP&A and finance roles in the Gulf and Malaysia, scraped daily. The board is 713KB, so it loads when you ask for it.",
-  filters: [
-    { label: "Board", accent: true, options: [
-      { label: "On demand", value: "off" }, { label: "Load roles", value: "on" }
-    ], onPick: function (v) { if (v === "on" && DATA.jobs === undefined && !FAILED.jobs) load("jobs", "/jobs.json"); } },
-    { label: "Where", options: [{ label: "All", value: "all" }, { label: "Dubai / UAE", value: "ae" }, { label: "Malaysia", value: "my" }] },
-    { label: "Tier", options: [{ label: "Any", value: "all" }, { label: "S-tier only", value: "S" }] }
-  ],
-  render: function (host) {
-    var f = this.filters;
-    if (f[0].value === "off") {
-      setCount(this, "not loaded");
-      host.appendChild(el("p", "empty", "Press “Load roles” to pull the board. Kept behind a click because it is 713KB and nothing above it should wait on a job feed."));
-      return;
-    }
-    if (FAILED.jobs) { setCount(this, "unavailable"); host.appendChild(el("p", "empty", "The careers board did not load: " + FAILED.jobs)); return; }
-    if (DATA.jobs === undefined) { setCount(this, "loading"); host.appendChild(el("p", "loading", "Loading the board…")); return; }
-    var J = DATA.jobs, all = (J.jobs || []).filter(function (j) { return j.visible !== false; });
-    var rows = all.filter(function (j) {
-      var loc = txt(j.location || j.city).toLowerCase();
-      if (f[1].value === "ae" && !/dubai|abu dhabi|uae|emirat/.test(loc)) return false;
-      if (f[1].value === "my" && !/malaysia|kuala|kl\b|selangor/.test(loc)) return false;
-      if (f[2].value === "S" && txt(j.tier).toUpperCase() !== "S") return false;
-      return true;
-    });
-    setCount(this, rows.length + " of " + all.length);
-    if (!rows.length) { host.appendChild(el("p", "empty", "No role matches. The board holds " + all.length + " visible roles from " + ((J.stats || {}).sources_ok || "?") + " sources.")); return; }
-    var list = el("div", "rows");
-    rows.slice(0, 40).forEach(function (j) {
-      list.appendChild(makeRow({
-        main: function (m) {
-          if (txt(j.tier).toUpperCase() === "S") m.appendChild(el("span", "rtag", "S-tier"));
-          m.appendChild(el("span", "rsym", clip(j.title, 62)));
-          m.appendChild(el("span", "rmeta", txt(j.company)));
-        },
-        nums: function (x) {
-          x.appendChild(el("span", "rnum", clip(j.location || j.city, 22)));
-          x.appendChild(el("span", "rmeta", txt(j.source)));
-        },
-        detail: function (d) {
-          d.appendChild(cells([["Company", txt(j.company)], ["Location", txt(j.location || j.city)],
-            ["Source", txt(j.source)], ["Posted", txt(j.posted || j.date)],
-            ["Tier", txt(j.tier) || "—"], ["Salary", txt(j.salary) || "not stated"]]));
-          if (j.summary) d.appendChild(el("p", "dbody", clip(j.summary, 420)));
-          if (j.link || j.url) {
-            var a = el("a", null, "Open the posting →");
-            a.href = j.link || j.url; a.target = "_blank"; a.rel = "noopener";
-            var p = el("p", "dnote"); p.appendChild(a); d.appendChild(p);
-          }
-        }
-      }));
-    });
-    host.appendChild(list);
-    if (rows.length > 40) host.appendChild(el("p", "empty", "Showing the first 40 of " + rows.length + "."));
-  }
-});
 
 // 02 · CFO TRACK
 section({
@@ -536,13 +474,12 @@ function masthead() {
   kr.innerHTML = "";
   var grid = keyGrid([
     ["Rebuilt", txt(D.date_str || D.date) || "—", "every morning"],
-    ["Sections", "15", "career, learning, practice, mind"],
+    ["Sections", "14", "learning, practice, mind"],
     // `days` is TOTAL days since birth (243 at eight months), not a remainder,
     // so months and days cannot be concatenated — "8m 243d" reads as fourteen
     // months. Months lead; the day count is the subtitle it actually is.
     ["Her age", dg.months != null ? dg.months + " months" : "—",
-      dg.days != null ? dg.days + " days old" : txt(dg.band)],
-    ["Roles tracked", DATA.jobs ? String((DATA.jobs.jobs || []).length) : "on demand", "Gulf and Malaysia"]
+      dg.days != null ? dg.days + " days old" : txt(dg.band)]
   ]);
   while (grid.firstChild) kr.appendChild(grid.firstChild);
   if (D.date_str) document.getElementById("stamp").textContent = "The fourth pillar · " + txt(D.date_str);
