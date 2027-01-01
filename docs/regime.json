@@ -1,18 +1,18 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T20:43:01+00:00",
+  "generated_at": "2027-01-01T21:03:03+00:00",
   "today": {
     "regime": "calm_trend",
-    "close": 25078.65,
-    "vol_ann_pct": 8.7,
-    "vol_pctile": 27.0,
-    "drawdown_pct": 4.75,
+    "close": 25309.9,
+    "vol_ann_pct": 9.1,
+    "vol_pctile": 29.8,
+    "drawdown_pct": 3.87,
     "above_200dma": true,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "t": "Calm and trending",
     "d": "Volatility below its own norm and the index above its 200-day. The condition trend-following was designed for."
   },
-  "run_days": 6,
+  "run_days": 7,
   "last_year": {
     "calm_trend": 44,
     "calm_range": 106,
@@ -145,10 +145,6 @@
     "A cell needs 8 closed trades before any figure is shown, and the site's actual bar for trusting one is 30 closed at t >= 2.0. Most cells will not clear either, and the page says so rather than printing a multiplier nothing supports."
   ],
   "history": [
-    {
-      "date": "2024-12-20",
-      "regime": "highvol_mr"
-    },
     {
       "date": "2024-12-23",
       "regime": "highvol_mr"
@@ -2143,6 +2139,10 @@
     },
     {
       "date": "2026-12-30",
+      "regime": "calm_trend"
+    },
+    {
+      "date": "2026-12-31",
       "regime": "calm_trend"
     }
   ]
