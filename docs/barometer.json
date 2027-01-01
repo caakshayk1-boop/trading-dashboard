@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T20:42:34+00:00",
+  "generated_at": "2027-01-01T21:01:41+00:00",
   "weights": {
     "trend": 30,
     "breadth": 30,
@@ -9,7 +9,7 @@
     "highs": 10
   },
   "today": {
-    "score": 46,
+    "score": 49,
     "band": {
       "k": "mixed",
       "t": "Mixed",
@@ -19,37 +19,37 @@
       {
         "key": "trend",
         "label": "Where the index sits",
-        "score": 69.1,
+        "score": 74.6,
         "weight": 30,
-        "detail": "Nifty is 69% up its own 52-week range, 4.9% below the high"
+        "detail": "Nifty is 75% up its own 52-week range, 4.0% below the high"
       },
       {
         "key": "breadth",
         "label": "Names above their 200-day",
-        "score": 36.9,
+        "score": 38.1,
         "weight": 30,
-        "detail": "368 of 998 hold their 200-day average"
+        "detail": "380 of 998 hold their 200-day average"
       },
       {
         "key": "participation",
         "label": "Advancing today",
-        "score": 25.2,
+        "score": 28.0,
         "weight": 15,
-        "detail": "251 of 998 advanced"
+        "detail": "279 of 998 advanced"
       },
       {
         "key": "volatility",
         "label": "Volatility",
         "score": 70,
         "weight": 15,
-        "detail": "India VIX at 13.39, normal"
+        "detail": "India VIX at 13.37, normal"
       },
       {
         "key": "highs",
         "label": "Names at a 52-week high",
-        "score": 2.0,
+        "score": 0.0,
         "weight": 10,
-        "detail": "1 of 998 at a 52-week high"
+        "detail": "0 of 998 at a 52-week high"
       }
     ],
     "coverage": {
@@ -66,12 +66,12 @@
       "c": ""
     },
     "counted": 998,
-    "nifty": 25078.650390625,
-    "drawdown_pct": 4.91,
-    "above_200dma_pct": 36.9,
-    "vix": 13.390000343322754,
-    "nifty_date": "2026-12-30",
-    "vix_date": "2026-12-30"
+    "nifty": 25309.900390625,
+    "drawdown_pct": 4.03,
+    "above_200dma_pct": 38.1,
+    "vix": 13.369999885559082,
+    "nifty_date": "2026-12-31",
+    "vix_date": "2026-12-31"
   },
   "history": [
     {
@@ -1102,6 +1102,21 @@
       "drawdown_pct": 4.91,
       "above_200dma_pct": 36.9,
       "vix": 13.390000343322754
+    },
+    {
+      "date": "2027-01-01",
+      "score": 49,
+      "band": "mixed",
+      "stage": {
+        "k": "none",
+        "t": "Nothing on sale",
+        "c": ""
+      },
+      "nifty": 25309.900390625,
+      "nifty_date": "2026-12-31",
+      "drawdown_pct": 4.03,
+      "above_200dma_pct": 38.1,
+      "vix": 13.369999885559082
     }
   ],
   "outcomes": {
@@ -1118,7 +1133,7 @@
     },
     "none": {
       "label": "Nothing on sale",
-      "readings": 32,
+      "readings": 33,
       "m3": null,
       "m6": null,
       "m12": null
