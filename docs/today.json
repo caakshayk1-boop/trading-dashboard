@@ -1,5 +1,5 @@
 {
- "build_id": "20270101T090235",
+ "build_id": "20270101T102450",
  "date": "2027-01-01",
  "date_str": "Friday, January 01 2027",
  "picks": [
@@ -1067,10 +1067,29 @@
    "shows": 20,
    "source": "each channel's public Atom feed",
    "built_on": "2027-01-01",
-   "age_days": 0.0,
+   "age_days": 0.1,
    "is_fallback": false
   },
   "smart_reads": [
+   {
+    "source": "Livemint",
+    "cat": "money",
+    "title": "KVP interest rate January-March 2027: 7.5% return retained; check when your investment will double and maturity period",
+    "link": "https://www.livemint.com/money/personal-finance/kvp-interest-rate-january-march-2027-government-keeps-7-5-unchanged-know-when-your-money-will-double-11798766460505.html",
+    "summary": "The government has retained the Kisan Vikas Patra interest rate at 7.5% for January-March 2027. Find out when your investment doubles, the maturity period, tax implications and key features of the government-backed savings scheme.",
+    "date": "Jan 01, 2027",
+    "_sort": "2027-01-01T01:36:41+00:00",
+    "smart": {
+     "what_happened": [
+      "The government retained the Kisan Vikas Patra (KVP) interest rate at 7.5% for the January\u2011March 2027 quarter.",
+      "The article outlines how the 7.5% rate determines the investment doubling time, maturity period, tax treatment and key features of the scheme."
+     ],
+     "why_it_matters": "Keeping the KVP rate at 7.5% preserves the expected return on a widely used, government\u2011backed savings instrument, allowing investors to plan for the time needed to double their capital and understand the tax implications, which influences household savings behavior and demand for low\u2011risk assets.",
+     "what_to_watch": "The next KVP interest rate announcement for the April\u2011June 2027 period.",
+     "headline": "Kisan Vikas Patra rate held at 7.5% for Jan\u2011Mar 2027",
+     "read_seconds": 20
+    }
+   },
    {
     "source": "Livemint Opinion",
     "cat": "money",
@@ -1081,23 +1100,14 @@
     "_sort": "2026-12-31T23:30:13+00:00",
     "smart": {
      "what_happened": [
-      "Governments scrambled to respond by spending more to cushion price shocks.",
-      "Central banks, whose primary purpose is to keep inflation under control, have come under unprecedented scrutiny."
+      "Governments scrambled to spend more to cushion price shocks.",
+      "Central banks came under unprecedented scrutiny for keeping inflation under control."
      ],
-     "why_it_matters": "The surge in government fiscal support highlights the tension between immediate price\u2011shock relief and the longer\u2011term mandate of central banks to contain inflation. As policymakers balance these competing priorities, the credibility and effectiveness of monetary policy are being tested, which could influence inflation expectations and economic stability.",
-     "what_to_watch": "Monitor the next central bank policy announcement for any shift in inflation\u2011targeting stance.",
-     "headline": "Governments increase spending as central banks face scrutiny amid price shocks",
+     "why_it_matters": "The clash between expanded fiscal support and heightened scrutiny of monetary policy highlights the challenges of managing inflation without stifling growth, influencing both fiscal and monetary coordination and shaping expectations for future policy actions.",
+     "what_to_watch": "Monitor the next central bank policy statement for any shift in emphasis on inflation control.",
+     "headline": "Governments increase spending as central banks face scrutiny over inflation control",
      "read_seconds": 20
     }
-   },
-   {
-    "source": "Livemint",
-    "cat": "money",
-    "title": "Paytm Payments Bank's Atal Pension Yojana registration cancelled: What existing subscribers should know",
-    "link": "https://www.livemint.com/money/paytm-payments-banks-atal-pension-yojana-registration-cancelled-what-existing-subscribers-should-know-11798740543596.html",
-    "summary": "PFRDA\u2019s decision follows the Reserve Bank of India\u2019s (RBI) move to cancel Paytm Payments Bank\u2019s banking licence on April 24, 2026. Before the licence cancellation, the central bank had barred the lender from accepting fresh deposits, credits and top-ups in customer accounts from early 2024.",
-    "date": "Dec 31, 2026",
-    "_sort": "2026-12-31T18:27:55+00:00"
    },
    {
     "source": "Economic Times",
@@ -1109,12 +1119,12 @@
     "_sort": "2026-12-31T03:39:41+00:00",
     "smart": {
      "what_happened": [
-      "The article outlines seven money habits aimed at people in their 20s and 30s.",
-      "Those habits cover saving, early investing, debt management, insurance, and financial planning."
+      "The article outlines seven money habits that successful individuals practice in their 20s and 30s.",
+      "These habits include saving, early investing, managing debt, obtaining insurance, and financial planning."
      ],
-     "why_it_matters": "Adopting these habits early can help individuals build wealth over time, as the article emphasizes that consistent saving, investing, and managing financial risks are foundational steps toward long\u2011term financial security.",
-     "what_to_watch": "Watch for the publisher's next personal\u2011finance guide that expands on implementing these habits.",
-     "headline": "Seven Money Habits for 20- and 30-Year-Olds",
+     "why_it_matters": "Adopting these habits early can compound wealth over time, reduce financial stress, and improve long\u2011term financial security, making them critical building blocks for individuals aiming to achieve financial independence before mid\u2011life.",
+     "what_to_watch": "Watch the next Federal Reserve quarterly report on household saving rates for the 25\u201134 age group to see if adoption of these habits is reflected in higher savings balances.",
+     "headline": "Financially successful people adopt seven money habits in their 20s and 30s",
      "read_seconds": 20
     }
    },
@@ -1125,7 +1135,17 @@
     "link": "https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html",
     "summary": "Holiday overindulging can lead to gastrointestinal discomfort. A variety of over-the-counter medications can help relieve the distress.",
     "date": "Dec 29, 2026",
-    "_sort": "2026-12-29T10:01:02+00:00"
+    "_sort": "2026-12-29T10:01:02+00:00",
+    "smart": {
+     "what_happened": [
+      "Holiday overindulging can cause gastrointestinal discomfort.",
+      "Over-the-counter medications are available to relieve the distress."
+     ],
+     "why_it_matters": "Seasonal spikes in gastrointestinal discomfort drive consumer demand for over-the-counter remedies, influencing sales volumes for pharmaceutical retailers and manufacturers. This uptick can affect quarterly revenue figures for companies that market digestive health products, making it a notable factor in consumer health spending trends.",
+     "what_to_watch": "Watch for the upcoming retail sales data on over-the-counter gastrointestinal medications in the next monthly consumer spending report.",
+     "headline": "Overindulgence during holidays can cause gastrointestinal discomfort, OTC meds may help",
+     "read_seconds": 20
+    }
    },
    {
     "source": "The Marginalian",
@@ -1143,17 +1163,7 @@
     "link": "https://peterattiamd.com/magnesium/",
     "summary": "\u201cThe more deficient you are in magnesium, the more you will be helped by supplementing magnesium.\u201d \u2014Peter Attia\nThe post Magnesium: risks of deficiency, how to correct it, supplement options, potential cognitive and sleep benefits, and more (AMA #54 rebroadcast) appeared first on Peter Attia MD.",
     "date": "Dec 21, 2026",
-    "_sort": "2026-12-21T05:15:00+00:00",
-    "smart": {
-     "what_happened": [
-      "The AMA #54 rebroadcast covered risks of magnesium deficiency, ways to correct it, and supplement options.",
-      "Attia stated, \"The more deficient you are in magnesium, the more you will be helped by supplementing magnesium.\""
-     ],
-     "why_it_matters": "Magnesium is essential for many physiological functions, and deficiency can impact health; understanding the risks and benefits of supplementation helps readers assess whether they might need to address low magnesium levels, especially given potential cognitive and sleep improvements highlighted in the discussion.",
-     "what_to_watch": "Monitor upcoming publications or guidelines from Peter Attia MD for any new recommendations on magnesium dosing or specific supplement formulations.",
-     "headline": "Peter Attia discusses magnesium deficiency and supplementation in AMA rebroadcast",
-     "read_seconds": 24
-    }
+    "_sort": "2026-12-21T05:15:00+00:00"
    },
    {
     "source": "Scott Young",
@@ -1514,7 +1524,7 @@
   },
   "lichess_puzzle": {
    "pid": "XNDYY",
-   "rating": 1812,
+   "rating": 1828,
    "level": "\ud83d\udd34 stretch",
    "themes": "Long \u00b7 Mate In3 \u00b7 Endgame",
    "tip": "Three-move combination. The first move must be forcing.",
